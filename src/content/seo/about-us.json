@@ -1,0 +1,6 @@
+{
+  "page": "about-us",
+  "title": "About NuLife Fitness Camp | Cleveland Fitness Bootcamp",
+  "description": "Meet the coaches behind NuLife Fitness Camp on Waterloo Road in Cleveland. Since 2006, we have helped thousands of members lose weight and get stronger.",
+  "jsonld": "{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Organization\",\n \"name\": \"NuLife Fitness Camp\",\n \"url\": \"https://www.nulifefitnesscamp.com\",\n \"logo\": \"https://www.nulifefitnesscamp.com/logo.png\",\n \"description\": \"NuLife Fitness Camp is a Cleveland-based fitness community focused on transformation, accountability, strength training, cycling, and sustainable wellness.\",\n \"sameAs\": [\n  \"https://www.facebook.com/nulifefitness/\",\n  \"https://www.instagram.com/nulifefitnesscamp/\"\n ]\n}"
+}

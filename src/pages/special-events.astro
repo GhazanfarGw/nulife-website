@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { reader, list, pageSeo } from '../lib/content';
+const s = await pageSeo('special-events');
+const site = (await reader.singletons.site.read())!;
+const ev = await list('events');
+const up = ev.filter((e) => e.entry.upcoming), past = ev.filter((e) => !e.entry.upcoming);
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="events">
+ <PageHero image="/img/trainers2.webp" crumb="Special events" title="Community, wellness and celebration" text="NuLife is more than workouts. Here's what's coming up and what we've done together." />
+ {up.length > 0 && <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Upcoming</p><div class="nl-cards3">{up.map((e) => <div class="nl-cbx lav nlr">{e.entry.image && <img src={e.entry.image} alt="" loading="lazy">}<span class="n">{e.entry.when}</span><h3>{e.entry.title}</h3><p>{e.entry.text}</p>{e.entry.url && <a class="nl-pill pu" style="margin-top:18px" href={e.entry.url} target="_blank" rel="noopener">Get tickets <i>→</i></a>}</div>)}</div></div></section>}
+ <section class="nl-sec cr"><div class="nl-wrap"><p class="nl-kick">Community events</p><h2 class="nl-h2 nlr">More than workouts</h2><div class="nl-cards3">{past.map((e) => <div class="nl-cbx nlr"><span class="n">{e.entry.when}</span><h3>{e.entry.title}</h3><p>{e.entry.text}</p></div>)}</div>
+ {up.length === 0 && <p style="margin-top:18px;color:#6f6a6a;font-size:14px">No events are scheduled right now. Follow <a href={site.instagram} target="_blank" rel="noopener"><b>@nulifefitnesscamp</b></a> for the next one.</p>}</div></section>
+</Base>

@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { pageSeo } from '../lib/content';
+const s = await pageSeo('gym-rules');
+const R = [['Respect & community', ['Treat all members, guests and staff with respect.', 'Harassment, discrimination, threatening behavior or intimidation will not be tolerated.', 'Keep language and behavior appropriate for a shared fitness space.']],
+ ['Safety first', ['Use equipment only as intended and train within your limits.', 'Follow posted safety instructions and staff guidance.', 'Unsure how to use equipment? Ask for help during staffed hours.']],
+ ['Equipment & facility care', ['Re-rack weights and return equipment after use.', 'Wipe down equipment and dispose of trash properly.', 'Report damaged equipment or hazards to staff right away.']],
+ ['Access & security', ['Entry is for active members only.', "Don't share access codes or key fobs, or let non-members in (no tailgating).", "Don't prop doors open. Guests aren't allowed during unstaffed hours unless authorized."]],
+ ['Conduct during training', ['Share equipment respectfully during busy times.', 'Keep personal items out of walkways and training areas.', "Photos and videos must respect other members' privacy."]],
+ ['Cleanliness & hygiene', ['Wear workout attire and closed-toe athletic shoes.', 'Use towels as needed and keep good hygiene.', 'Clean up after yourself in all areas.']]];
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld}>
+ <PageHero image="/img/strength-svc.webp" crumb="Gym rules" title="Gym rules & code of conduct" text="To keep NuLife safe, respectful and results-focused, all members agree to the following." />
+ <section class="nl-sec"><div class="nl-wrap"><div class="nl-cards3">{R.map(([t, l], i) => <div class="nl-cbx cr nlr"><span class="n">0{i + 1}</span><h3>{t}</h3><ul class="nl-tick">{(l as string[]).map((x) => <li>{x}</li>)}</ul></div>)}</div>
+ <p style="margin-top:24px;color:#6f6a6a;font-size:14px">NuLife may suspend or end membership for unsafe behavior, harassment, property damage or unauthorized access. Policies may change without notice.</p></div></section>
+</Base>

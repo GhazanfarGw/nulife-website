@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { reader, list, pageSeo } from '../lib/content';
+const s = await pageSeo('personal-training');
+const site = (await reader.singletons.site.read())!;
+const pts = (await list('coaches')).filter((c) => c.entry.personalTraining);
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="training">
+ <PageHero image="/img/dsc0518.webp" crumb="Personal training" title="Train one-on-one with a NuLife coach" text="Personal training, nutrition and wellness with coaches who meet you where you are." />
+ <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Choose your coach</p><h2 class="nl-h2 nlr">Personal trainers</h2>
+  <div class="nl-cgrid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">{pts.map((c) => c.entry.link
+    ? <a class="nl-ccard nlr" href={c.entry.link} target="_blank" rel="noopener"><img src={c.entry.photo!} alt={c.entry.name} loading="lazy"><div><h3>Train with {c.entry.name}</h3><small>{c.entry.ptNote} →</small></div></a>
+    : <article class="nl-ccard nlr"><img src={c.entry.photo!} alt={c.entry.name} loading="lazy"><div><h3>Train with {c.entry.name}</h3><small>{c.entry.ptNote}</small></div></article>)}</div>
+  <p style="margin-top:24px;color:#6f6a6a">Questions about personal training? Call <a href={`tel:${site.phoneHref}`}><b>{site.phone}</b></a> or email <a href={`mailto:${site.email}`}><b>{site.email}</b></a>.</p></div></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

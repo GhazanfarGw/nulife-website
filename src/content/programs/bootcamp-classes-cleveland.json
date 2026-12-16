@@ -1,0 +1,42 @@
+{
+  "title": "Bootcamp",
+  "order": 1,
+  "cardImage": "/img/nucamp-home.webp",
+  "sideImage": "/img/dsc0396.webp",
+  "short": "High-energy group training designed to burn fat and build strength.",
+  "headline": "Cleveland fitness bootcamp built for real results",
+  "intro": [
+    "Bootcamp (NuCamp) is our signature program, designed to help you lose weight, build strength and stay consistent through structured, coach-led sessions.",
+    "NuCamp is a high-energy group fitness program built around structured workouts and real coaching. Every session is designed to challenge you, improve your fitness and keep you progressing week after week. You're not guessing what to do. You're following a system that works."
+  ],
+  "highlights": [
+    "Structured, coach-led sessions",
+    "Weekly weigh-ins & body fat tracking",
+    "Scalable for every fitness level"
+  ],
+  "forTitle": "This is for you if",
+  "forList": [
+    "You've struggled to stay consistent on your own",
+    "You need structure and accountability",
+    "You want real results, not quick fixes",
+    "You're ready to push yourself in a supportive environment"
+  ],
+  "whatTitle": "What is bootcamp?",
+  "whatText": "Each session combines strength, cardio and conditioning to give you a complete workout. You'll train in a group setting that keeps energy high and motivation strong, while coaches guide you through every movement.",
+  "priceNote": "Included in the NuYou Special ($70/mo) and Unlimited Pay-as-you-go ($89/mo). Drop in for $10 a class.",
+  "classes": [
+    "NuCamp",
+    "NuCamp Hip Hop Cardio",
+    "Total Body Burn",
+    "Row Burn"
+  ],
+  "cta": {
+    "label": "See pricing",
+    "url": "/membership-options"
+  },
+  "seo": {
+    "title": "Bootcamp Fitness Classes Cleveland | NuLife Fitness Camp",
+    "description": "Join NuLife Fitness Camp bootcamp classes in Cleveland featuring group workouts, strength training, accountability, and scalable fitness programs for all levels.",
+    "jsonld": "{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Service\",\n \"name\": \"Bootcamp Fitness Classes\",\n \"serviceType\": \"Group Fitness Bootcamp\",\n \"provider\": {\n  \"@type\": \"Gym\",\n  \"name\": \"NuLife Fitness Camp\",\n  \"url\": \"https://www.nulifefitnesscamp.com\"\n },\n \"areaServed\": {\n  \"@type\": \"City\",\n  \"name\": \"Cleveland\"\n },\n \"description\": \"NuLife Fitness Camp offers bootcamp fitness classes in Cleveland focused on strength, endurance, accountability, and scalable workouts for all fitness levels.\",\n \"url\": \"https://www.nulifefitnesscamp.com/bootcamp\",\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"availability\": \"https://schema.org/InStock\",\n  \"priceCurrency\": \"USD\"\n }\n}"
+  }
+}

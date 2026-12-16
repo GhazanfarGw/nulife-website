@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Pricing from '../components/Pricing.astro';
+import Cta from '../components/Cta.astro';
+import { pageSeo } from '../lib/content';
+const s = await pageSeo('membership-options');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="pricing" image="/img/banner.webp">
+ <PageHero image="/img/banner.webp" crumb="Pricing" title="Membership options that get results" text="No contracts. No excuses. Just real results. Try your first class for just $10." />
+ <section style="padding:18px 0"><Pricing /></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

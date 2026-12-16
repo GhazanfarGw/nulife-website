@@ -1,0 +1,187 @@
+{
+  "heading": "Flexible Pricing For You",
+  "tabs": [
+    {
+      "label": "Memberships",
+      "plans": [
+        {
+          "name": "NuYou Special",
+          "price": "$70",
+          "unit": "/mo",
+          "badge": "Most popular",
+          "features": [
+            "Unlimited NuLife group classes",
+            "Bootcamp + strength training",
+            "Weekly body composition tracking",
+            "Infrared sauna access",
+            "Smoothie & juice bar access",
+            "Locker rooms & showers"
+          ],
+          "note": "Renews monthly until cancelled · excludes Live and Cycling",
+          "ctaLabel": "Join now",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/membership/475972215723dff9064a331749b0f061"
+        },
+        {
+          "name": "Unlimited Pay-as-you-go",
+          "price": "$89",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Unlimited classes (excluding cycling)",
+            "Same full access as membership",
+            "No recurring payments"
+          ],
+          "note": "Pay as you go · no auto-renew",
+          "ctaLabel": "Join now",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/membership/1a6809c911d50b2ed13e2be362a80aa3"
+        },
+        {
+          "name": "Single Class",
+          "price": "$10",
+          "unit": "/class",
+          "badge": "",
+          "features": [
+            "Access to any group class",
+            "Full gym experience",
+            "Sauna & amenities included"
+          ],
+          "note": "Great for your first visit",
+          "ctaLabel": "Book a class",
+          "ctaUrl": "/schedules"
+        },
+        {
+          "name": "Free Day Pass",
+          "price": "$0",
+          "unit": "/day",
+          "badge": "",
+          "features": [
+            "Try multiple group classes in one day",
+            "Meet the coaches",
+            "No commitment"
+          ],
+          "note": "New members only",
+          "ctaLabel": "Get my free pass",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/signup/details/22a568d5bbafd4c02668d4231ea0f4c4"
+        }
+      ]
+    },
+    {
+      "label": "Cycling",
+      "plans": [
+        {
+          "name": "Unlimited Cycling",
+          "price": "$70",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Unlimited Hip Hop Cycling classes",
+            "Infrared sauna access",
+            "Locker rooms & showers"
+          ],
+          "note": "Auto-renews monthly · 1-month minimum",
+          "ctaLabel": "Let's ride",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/signup/details/81c6e51d1847146e317a160320eb14e5"
+        },
+        {
+          "name": "Single Ride",
+          "price": "$15",
+          "unit": "/ride",
+          "badge": "",
+          "features": [
+            "One Hip Hop Cycling class",
+            "Infrared sauna",
+            "Showers"
+          ],
+          "note": "No commitment",
+          "ctaLabel": "Let's ride",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/signup/details/0bf28c7d6e4ffd82c81cd267a7e12814"
+        }
+      ]
+    },
+    {
+      "label": "Burn Zone",
+      "plans": [
+        {
+          "name": "Single Session",
+          "price": "$20",
+          "unit": "/session",
+          "badge": "",
+          "features": [
+            "One Burn Zone session",
+            "Small group, max 10",
+            "Strength + HIIT programming"
+          ],
+          "note": "Not ready to commit? Start here",
+          "ctaLabel": "Apply now",
+          "ctaUrl": "https://form.jotform.com/nulifeadmin/burn-zone-wave-application"
+        },
+        {
+          "name": "8 Sessions",
+          "price": "$160",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "8 monthly sessions",
+            "Monthly 3D Body Scan",
+            "Progressive programming",
+            "Daily accountability checks"
+          ],
+          "note": "8-week waves · apply to join",
+          "ctaLabel": "Apply now",
+          "ctaUrl": "https://form.jotform.com/nulifeadmin/burn-zone-wave-application"
+        },
+        {
+          "name": "Unlimited",
+          "price": "$220",
+          "unit": "/mo",
+          "badge": "Best value",
+          "features": [
+            "Unlimited sessions",
+            "Free Burn Zone T-shirt",
+            "Monthly 3D Body Scan",
+            "Custom nutritional strategy"
+          ],
+          "note": "8-week waves · apply to join",
+          "ctaLabel": "Apply now",
+          "ctaUrl": "https://form.jotform.com/nulifeadmin/burn-zone-wave-application"
+        }
+      ]
+    },
+    {
+      "label": "Livestream",
+      "plans": [
+        {
+          "name": "NuLife Live",
+          "price": "$39.99",
+          "unit": "/mo",
+          "badge": "$19.99 first 60 days",
+          "features": [
+            "Live group fitness classes",
+            "Live Hip Hop Cycling (bike at home)",
+            "Cancel anytime"
+          ],
+          "note": "Billed monthly through the NuLife member portal",
+          "ctaLabel": "Start streaming",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/membership/07b1a4b877a16ffeac521d0b38a0e33b"
+        },
+        {
+          "name": "NuLife TV",
+          "price": "$19.99",
+          "unit": "/mo",
+          "badge": "On demand",
+          "features": [
+            "Unlimited 24/7 access to NuLife TV workouts",
+            "Train anywhere"
+          ],
+          "note": "Recurring auto pay",
+          "ctaLabel": "Subscribe",
+          "ctaUrl": "{wix}/nulifetv"
+        }
+      ]
+    }
+  ],
+  "footnotes": [
+    "✔ 24/7 gym access available",
+    "No contracts. No excuses. Just real results."
+  ]
+}

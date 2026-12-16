@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { reader, list, pageSeo } from '../lib/content';
+const s = await pageSeo('faq');
+const site = (await reader.singletons.site.read())!;
+const faqs = await list('faqs');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="faq">
+ <PageHero image="/img/banner.webp" crumb="FAQ" title="Frequently asked questions" text="Memberships, classes and what to expect before you join." />
+ <section class="nl-sec"><div class="nl-wrap" style="max-width:900px">
+  {faqs.map((f) => <details class="nl-faq nlr"><summary>{f.entry.question}</summary><p>{f.entry.answer}</p></details>)}
+  <p style="margin-top:26px;color:#6f6a6a">Still have a question? Call <a href={`tel:${site.phoneHref}`}><b>{site.phone}</b></a>.</p>
+ </div></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { list, pageSeo, WIX_BASE } from '../lib/content';
+const s = await pageSeo('shop');
+const products = await list('products');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="shop" image="/img/dsc0367.webp">
+ <PageHero image="/img/dsc0367.webp" crumb="NuLife Fit Gear" title="Rep the NuLife community" text="Gear and essentials used by our community." />
+ <section class="nl-sec"><div class="nl-wrap">
+  <div class="nl-shop">{products.map((p) => <a class="nl-prod nlr" href={`${WIX_BASE}${p.entry.wixPath}`}><img src={p.entry.image!} alt={p.entry.name} loading="lazy" decoding="async"><div><h3>{p.entry.name}</h3><span>{p.entry.regular && <s>{p.entry.regular}</s>}<b>{p.entry.price}</b></span></div></a>)}</div>
+  <div class="nl-btns" style="justify-content:center;margin-top:40px"><a class="nl-pill dk" href={`${WIX_BASE}/shop`}>Shop all products <i>→</i></a></div>
+ </div></section>
+</Base>

@@ -1,0 +1,108 @@
+{
+  "heroLines": [
+    "Train Hard.",
+    "Stay Strong.",
+    "Live NuLife."
+  ],
+  "heroNote": "Classes 7 days a week, from 5 AM.\nTraining Cleveland since 2006.",
+  "heroImage": "/img/nucamp-home.webp",
+  "heroVideo": "",
+  "heroAvatars": [
+    "/img/c-miesha.webp",
+    "/img/c-jarrett.webp",
+    "/img/c-kianna.webp",
+    "/img/c-arvell.webp"
+  ],
+  "heroButton": {
+    "label": "Start now",
+    "url": "/membership-options"
+  },
+  "heroLink": {
+    "label": "Meet our coaches",
+    "url": "/coaches"
+  },
+  "badge": {
+    "show": false,
+    "rating": "",
+    "text": "Google rating"
+  },
+  "intro": "NuLife Fitness Camp is more than a gym. It's a transformation experience built right here in Cleveland, helping members lose weight, build strength and change their lifestyle.",
+  "introBody": "Located on Waterloo Road since 2006, NuLife offers high-energy group training, strength conditioning and cardio-focused workouts, all built around accountability and a community that keeps you showing up.",
+  "introImages": [
+    "/img/nulife2169.webp",
+    "/img/trainers2.webp"
+  ],
+  "stats": [
+    {
+      "value": "2006",
+      "label": "Serving Cleveland since"
+    },
+    {
+      "value": "200,000+",
+      "label": "Pounds lost by members"
+    },
+    {
+      "value": "7 days",
+      "label": "Classes every week"
+    },
+    {
+      "value": "24/7",
+      "label": "Gym access available"
+    }
+  ],
+  "definition": "A mental, physical or spiritual transformation of being. The beginning of a new era in one's journey, the end of an old chapter. Emergence from the past, start of a new. A disconnection from the old to create a new experience.",
+  "lookVideo": "",
+  "lookPoster": "/img/look-poster.webp",
+  "discoverImages": [
+    "/img/dsc0396.webp",
+    "/img/strength3.webp",
+    "/img/c-miesha.webp",
+    "/img/cycling.webp",
+    "/img/nulife6.webp",
+    "/img/dsc0518.webp",
+    "/img/livestream.webp",
+    "/img/cyc-3.webp",
+    "/img/square-trainer.webp",
+    "/img/why.webp"
+  ],
+  "social": [
+    {
+      "image": "/img/ch-team.webp",
+      "url": "https://www.instagram.com/nulifefitnesscamp/",
+      "alt": "28 Day team challenge"
+    },
+    {
+      "image": "/img/ch-sept.webp",
+      "url": "https://www.instagram.com/nulifefitnesscamp/",
+      "alt": "60 Day challenge"
+    },
+    {
+      "image": "/img/nulife2.webp",
+      "url": "https://www.instagram.com/nulifefitnesscamp/",
+      "alt": "Members training"
+    },
+    {
+      "image": "/img/cyc-2.webp",
+      "url": "https://www.instagram.com/nulifefitnesscamp/",
+      "alt": "Hip hop cycling"
+    }
+  ],
+  "results": [
+    {
+      "image": "/img/r-kc.webp",
+      "caption": "KC · Real progress"
+    },
+    {
+      "image": "/img/r-titi.webp",
+      "caption": "Titi · Real progress"
+    },
+    {
+      "image": "/img/r-joi.webp",
+      "caption": "Joi · Real progress"
+    },
+    {
+      "image": "/img/r-frank.webp",
+      "caption": "Frank · Real progress"
+    }
+  ]
+}

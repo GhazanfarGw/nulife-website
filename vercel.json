@@ -1,0 +1,496 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/event-details/:slug/form",
+      "destination": "https://members.nulifefitnesscamp.com/event-details/:slug/form",
+      "statusCode": 301
+    },
+    {
+      "source": "/28-day-challenge",
+      "destination": "/28-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/28-day-challenge-new",
+      "destination": "/28-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/28-day-upload-new",
+      "destination": "https://members.nulifefitnesscamp.com/28-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/60-day-challene-uploads",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/60-day-challenge-uploads",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/60-day-upload-new",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/60daychallenge",
+      "destination": "/60-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us-new",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/blank",
+      "destination": "/schedules",
+      "statusCode": 301
+    },
+    {
+      "source": "/challenges-new",
+      "destination": "/challenges",
+      "statusCode": 301
+    },
+    {
+      "source": "/coming-soon-03",
+      "destination": "/burn-zone",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us-new",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-28-day-challenge",
+      "destination": "/28-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-28-day-challenge-rebuild",
+      "destination": "/60-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-28-day-upload-challenge-photo",
+      "destination": "https://members.nulifefitnesscamp.com/28-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-28-day-upload-challenge-photo-1",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-about-rebuild",
+      "destination": "/fitness-classes-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-about-rebuild-1",
+      "destination": "/24-hour-gym-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-all-classes-rebuild",
+      "destination": "/bootcamp-classes-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-bootcamp-rebuild",
+      "destination": "/indoor-cycling-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-bootcamp-rebuild-1",
+      "destination": "/online-fitness-classes",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-challenges",
+      "destination": "/challenges",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-contact-us",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-cyclying-rebuild",
+      "destination": "/strength-training-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-events-calendar",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-f-a-q",
+      "destination": "/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-home-rebuild",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-january-2022-challenge-media",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-join",
+      "destination": "/join-nulife",
+      "statusCode": 301
+    },
+    {
+      "source": "/copy-of-pricing",
+      "destination": "/membership-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq-new",
+      "destination": "/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/jan-23-challenge-media",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/join",
+      "destination": "/join-nulife",
+      "statusCode": 301
+    },
+    {
+      "source": "/sept-22-challenge-media",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/sept-23-challenge-media",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/team-4",
+      "destination": "/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/upload-challenge-photos",
+      "destination": "https://members.nulifefitnesscamp.com/28-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-join-nulife",
+      "destination": "/join-nulife",
+      "statusCode": 301
+    },
+    {
+      "source": "/joinold",
+      "destination": "/join-nulife",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-membership-options",
+      "destination": "/membership-options",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/old-28-day-challenge",
+      "destination": "/28-day-transformation-challenge",
+      "statusCode": 301
+    },
+    {
+      "source": "/247-gym-access",
+      "destination": "/24-hour-gym-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/24-7-access",
+      "destination": "/24-hour-gym-cleveland",
+      "statusCode": 301
+    },
+    {
+      "source": "/testing-code-for-class-calendar",
+      "destination": "/schedules",
+      "statusCode": 301
+    },
+    {
+      "source": "/reference-page",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/challenges-1",
+      "destination": "/challenges",
+      "statusCode": 301
+    },
+    {
+      "source": "/loyalty",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/nulife-covid-19",
+      "destination": "/faq",
+      "statusCode": 301
+    },
+    {
+      "source": "/instagram",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/app-download",
+      "destination": "/join-nulife",
+      "statusCode": 301
+    },
+    {
+      "source": "/cruisedetails",
+      "destination": "/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/fundraiser-details",
+      "destination": "/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/step-101-challenge",
+      "destination": "/challenges",
+      "statusCode": 301
+    },
+    {
+      "source": "/inquiry-services-page",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/events-calendar",
+      "destination": "/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/nulife-fit-gear",
+      "destination": "/shop",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-details/:slug",
+      "destination": "/special-events",
+      "statusCode": 301
+    },
+    {
+      "source": "/account/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/account/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/members-area/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/members-area/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/profile/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/profile/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-page/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/product-page/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/category/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/cart",
+      "destination": "https://members.nulifefitnesscamp.com/cart",
+      "statusCode": 301
+    },
+    {
+      "source": "/cart-page",
+      "destination": "https://members.nulifefitnesscamp.com/cart-page",
+      "statusCode": 301
+    },
+    {
+      "source": "/checkout/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/checkout/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/thank-you-page/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/thank-you-page/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/book-online",
+      "destination": "https://members.nulifefitnesscamp.com/book-online",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-page/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/service-page/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-calendar/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/booking-calendar/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-form/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/booking-form/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/nulifetv",
+      "destination": "https://members.nulifefitnesscamp.com/nulifetv",
+      "statusCode": 301
+    },
+    {
+      "source": "/nulife-monthly-tv",
+      "destination": "https://members.nulifefitnesscamp.com/nulife-monthly-tv",
+      "statusCode": 301
+    },
+    {
+      "source": "/nulifetv-f-a-q",
+      "destination": "https://members.nulifefitnesscamp.com/nulifetv-f-a-q",
+      "statusCode": 301
+    },
+    {
+      "source": "/the-body-collection",
+      "destination": "https://members.nulifefitnesscamp.com/the-body-collection",
+      "statusCode": 301
+    },
+    {
+      "source": "/28-day-upload",
+      "destination": "https://members.nulifefitnesscamp.com/28-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/60-day-upload",
+      "destination": "https://members.nulifefitnesscamp.com/60-day-upload",
+      "statusCode": 301
+    },
+    {
+      "source": "/28-day-uploads",
+      "destination": "https://members.nulifefitnesscamp.com/28-day-uploads",
+      "statusCode": 301
+    },
+    {
+      "source": "/ebooks",
+      "destination": "https://members.nulifefitnesscamp.com/ebooks",
+      "statusCode": 301
+    },
+    {
+      "source": "/post/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/post/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/meal-sheet",
+      "destination": "https://members.nulifefitnesscamp.com/meal-sheet",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "https://members.nulifefitnesscamp.com/privacy-policy",
+      "statusCode": 301
+    },
+    {
+      "source": "/website-terms-conditions",
+      "destination": "https://members.nulifefitnesscamp.com/website-terms-conditions",
+      "statusCode": 301
+    },
+    {
+      "source": "/_files/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/_files/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/challenge-page/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/challenge-page/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/pricing-plans/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/pricing-plans/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/plans-pricing",
+      "destination": "https://members.nulifefitnesscamp.com/plans-pricing",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-info/:path*",
+      "destination": "https://members.nulifefitnesscamp.com/event-info/:path*",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}

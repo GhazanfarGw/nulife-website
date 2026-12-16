@@ -1,0 +1,64 @@
+// Contact form -> existing Wix Forms -> Wix CRM (contact + submission + the form's own automations).
+// Needs (Vercel env vars):
+//   WIX_CLIENT_ID          Headless OAuth client ID (Wix dashboard > Settings > Headless settings)
+//   WIX_CONTACT_FORM_ID    ID of the Wix form to submit into
+//   WIX_CONTACT_FIELD_MAP  JSON mapping our field names to the Wix form's field keys, e.g.
+//                          {"firstName":"first_name_abcd","lastName":"last_name_efgh","email":"email_ijkl","phone":"phone_mnop","interest":"interest","message":"message"}
+// Optional fallback if Wix is not configured or fails:
+//   RESEND_API_KEY + CONTACT_TO (+ CONTACT_FROM)  -> emails the lead to NuLife
+import type { APIRoute } from 'astro';
+
+export const prerender = false;
+
+const json = (status: number, body: Record<string, unknown>) =>
+  new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+
+const env = (k: string) => (import.meta.env[k] ?? process.env[k] ?? '') as string;
+
+async function toWix(d: Record<string, string>) {
+  const clientId = env('WIX_CLIENT_ID'), formId = env('WIX_CONTACT_FORM_ID');
+  if (!clientId || !formId) return { ok: false, reason: 'not-configured' };
+  const map: Record<string, string> = JSON.parse(env('WIX_CONTACT_FIELD_MAP') || '{}');
+  const tok = await fetch('https://www.wixapis.com/oauth2/token', {
+    method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ clientId, grantType: 'anonymous' }),
+  });
+  if (!tok.ok) return { ok: false, reason: `token ${tok.status}` };
+  const { access_token } = await tok.json();
+  const submissions: Record<string, string> = {};
+  for (const [ours, theirs] of Object.entries(map)) if (d[ours]) submissions[theirs] = d[ours];
+  const res = await fetch('https://www.wixapis.com/form-submission-service/v4/submissions', {
+    method: 'POST', headers: { 'content-type': 'application/json', authorization: access_token },
+    body: JSON.stringify({ submission: { formId, submissions } }),
+  });
+  if (!res.ok) return { ok: false, reason: `submit ${res.status} ${(await res.text()).slice(0, 300)}` };
+  return { ok: true };
+}
+
+async function toEmail(d: Record<string, string>) {
+  const key = env('RESEND_API_KEY'), to = env('CONTACT_TO');
+  if (!key || !to) return { ok: false };
+  const lines = Object.entries(d).map(([k, v]) => `${k}: ${v}`).join('\n');
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: env('CONTACT_FROM') || 'NuLife website <onboarding@resend.dev>', to: [to], reply_to: d.email, subject: `Website enquiry from ${d.firstName || 'visitor'}`, text: lines }),
+  });
+  return { ok: res.ok };
+}
+
+export const POST: APIRoute = async ({ request }) => {
+  let d: Record<string, string>;
+  try { d = await request.json(); } catch { return json(400, { message: 'Invalid request.' }); }
+  if (d.website) return json(200, { ok: true }); // honeypot: bots fill the hidden field
+  d = Object.fromEntries(Object.entries(d).map(([k, v]) => [k, String(v ?? '').trim().slice(0, 2000)]));
+  if (!d.firstName || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email || '')) return json(400, { message: 'Please add your name and a valid email.' });
+  delete d.website;
+
+  try {
+    const w = await toWix(d);
+    if (w.ok) return json(200, { ok: true });
+    console.error('Wix form submit failed:', w.reason);
+  } catch (e) { console.error('Wix form submit error', e); }
+  try { if ((await toEmail(d)).ok) return json(200, { ok: true }); } catch (e) { console.error('Email fallback error', e); }
+  return json(503, { message: 'Sorry, the form is not available right now. Please call (844) 685-4331 or email info@nulifefitnesscamp.com.' });
+};

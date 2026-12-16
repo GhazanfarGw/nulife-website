@@ -1,0 +1,29 @@
+{
+  "phone": "(844) 685-4331",
+  "phoneHref": "+18446854331",
+  "email": "info@nulifefitnesscamp.com",
+  "address1": "15430 Waterloo Rd",
+  "address2": "Cleveland, OH 44110",
+  "mapsUrl": "https://maps.app.goo.gl/bKMKHbvBkQnaEd8MA",
+  "hours": "Mon – Fri: 11:30 AM – 8 PM\nSaturday: 7:30 – 10:30 AM\nSunday: 8:15 – 10:30 AM",
+  "instagram": "https://www.instagram.com/nulifefitnesscamp/",
+  "facebook": "https://www.facebook.com/nulifefitness/",
+  "youtube": "https://www.youtube.com/@nulifefitnesscamp",
+  "promo": {
+    "enabled": false,
+    "text": "",
+    "linkLabel": "",
+    "url": ""
+  },
+  "firstClass": "Try your first class for just $10. No pressure. Just results.",
+  "memberLogin": "{wix}/account/my-account",
+  "gymLogin": "https://nulifefitness.gymmasteronline.com/portal/login",
+  "cta": {
+    "heading": "Start your NuLife today!",
+    "text": "Take the first step toward real results with a community that keeps you accountable. Try your first class for just $10. No pressure. Just results.",
+    "button": {
+      "label": "Start now",
+      "url": "/membership-options"
+    }
+  }
+}

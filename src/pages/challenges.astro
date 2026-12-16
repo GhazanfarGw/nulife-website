@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { reader, list, pageSeo, wix } from '../lib/content';
+const s = await pageSeo('challenges');
+const site = (await reader.singletons.site.read())!;
+const ch = await list('challenges');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="challenges">
+ <PageHero image="/img/ch-team.webp" crumb="Fitness challenges" title="Real results in weeks, not months" text="Kickstart your transformation with a structured 28-day or 60-day program. Work out in the gym or at home.">
+  <div class="nl-btns"><a class="nl-pill pu" href="/28-day-transformation-challenge">28 Day Challenge <i>→</i></a><a class="nl-pill" href="/60-day-transformation-challenge">60 Day Challenge <i>→</i></a><a class="nl-pill" href={wix('{wix}/28-day-upload')}>Upload your photos <i>→</i></a></div>
+ </PageHero>
+ <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Challenges</p><h2 class="nl-h2 nlr">Current & recent challenges</h2>
+  <div class="nl-cards3">{ch.map((c) => (
+   <div class={`nl-cbx nlr ${c.entry.status === 'open' ? 'lav' : 'cr'}`}>
+    {c.entry.image && <img src={c.entry.image} alt={c.entry.title} loading="lazy">}
+    <span class="n">{c.entry.status === 'open' ? 'Now running' : 'Past'}</span><h3>{c.entry.title}</h3><p>{c.entry.text} {c.entry.when}</p>
+    {c.entry.status === 'open' && c.entry.registerUrl && <a class="nl-pill pu" style="margin-top:18px" href={c.entry.registerUrl} target="_blank" rel="noopener">Register <i>→</i></a>}
+   </div>))}</div>
+  <p style="margin-top:18px;color:#6f6a6a;font-size:14px">New challenges open every few months. Follow <a href={site.instagram} target="_blank" rel="noopener"><b>@nulifefitnesscamp</b></a> for the next start date.</p></div></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

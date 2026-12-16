@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Cta from '../../components/Cta.astro';
+import { reader, renderMarkdoc } from '../../lib/content';
+export async function getStaticPaths() { return (await reader.collections.posts.list()).map((slug) => ({ params: { slug } })); }
+const { slug } = Astro.params as { slug: string };
+const p = (await reader.collections.posts.read(slug))!;
+const html = await renderMarkdoc(p.content);
+const date = p.date ? new Date(p.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.title, datePublished: p.date, image: p.cover ? new URL(p.cover, Astro.site).href : undefined, publisher: { '@type': 'Organization', name: 'NuLife Fitness Camp' } });
+---
+<Base title={p.seo.title || `${p.title} | NuLife Fitness Camp`} description={p.seo.description || p.excerpt} jsonld={p.seo.jsonld || ld} nav="blog" image={p.cover || undefined}>
+ <PageHero image={p.cover || undefined} crumb={`<a href="/blog">News</a> · ${date}`} title={p.title} text={p.excerpt} short />
+ <section class="nl-sec"><div class="nl-wrap nl-prose" set:html={html} /></section>
+ <section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><Cta /></div></section>
+</Base>

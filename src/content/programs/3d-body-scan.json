@@ -1,0 +1,37 @@
+{
+  "title": "3D Body Scan",
+  "order": 6,
+  "cardImage": "/img/scan.webp",
+  "sideImage": "/img/dsc0518.webp",
+  "short": "See changes the scale can't show.",
+  "headline": "3D body scanning in Cleveland",
+  "intro": [
+    "Get a complete 360° view of your body with advanced 3D scanning technology, so you can see real changes over time, not just weight.",
+    "Track your progress with precise measurements, body fat analysis and real visual results, and use the data to guide your fitness decisions."
+  ],
+  "highlights": [
+    "Full body composition analysis",
+    "Track fat loss, muscle gain & measurements",
+    "Visual progress tracking over time"
+  ],
+  "forTitle": "What you get",
+  "forList": [
+    "Full body composition analysis",
+    "Track fat loss, muscle gain and measurements",
+    "Visual progress tracking over time",
+    "Data to guide your fitness decisions"
+  ],
+  "whatTitle": "Who it's for",
+  "whatText": "Anyone who wants proof of progress. Burn Zone members get a 3D Body Scan every month, and it pairs perfectly with a 28 or 60 Day Challenge.",
+  "priceNote": "From $69. A monthly scan is included with Burn Zone.",
+  "classes": [],
+  "cta": {
+    "label": "Book a scan",
+    "url": "{wix}/book-online"
+  },
+  "seo": {
+    "title": "3D Body Scan | NuLife Fitness Camp",
+    "description": "See the NuLife Fitness Camp class schedule in Cleveland: bootcamp, cycling, strength and livestream classes. Book your spot and get started.",
+    "jsonld": ""
+  }
+}

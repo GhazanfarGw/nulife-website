@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { list, pageSeo } from '../lib/content';
+const s = await pageSeo('coaches');
+const coaches = await list('coaches');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="coaches">
+ <PageHero image="/img/dsc0518.webp" crumb="Meet your coaches" title="Real people. Real coaching. Real accountability." />
+ <section class="nl-sec dk"><div class="nl-wrap"><div class="nl-cgrid">{coaches.map((c) => <article class="nl-ccard"><img src={c.entry.photo!} alt={`${c.entry.name}, ${c.entry.role}`} loading="lazy" decoding="async"><div><h3>{c.entry.name}</h3><small>{c.entry.role}</small></div></article>)}</div></div></section>
+</Base>

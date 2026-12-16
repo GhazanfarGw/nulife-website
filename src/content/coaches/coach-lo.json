@@ -1,0 +1,9 @@
+{
+  "name": "Coach Lo",
+  "role": "NuLife Coach",
+  "photo": "/img/c-lo.webp",
+  "order": 8,
+  "personalTraining": true,
+  "ptNote": "Personal training",
+  "link": "https://www.instagram.com/erf_resultsfast/"
+}

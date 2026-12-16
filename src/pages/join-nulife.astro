@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { reader, pageSeo } from '../lib/content';
+const s = await pageSeo('join-nulife');
+const site = (await reader.singletons.site.read())!;
+const steps = [['Questionnaire', 'Complete the online questionnaire, including a short health history.'], ['Pick a membership', 'Select a membership and pay. Your receipt is emailed right away.'], ['Watch a 5-minute video', "You'll get an email to view a short orientation video (bring headphones)."], ['Get your login', 'A welcome email gives you access to the NuLife Member Portal and app.'], ['First class', 'Arrive 15 minutes early for your key tag, paperwork, weigh-in and photos.']];
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="pricing">
+ <PageHero image="/img/nulife2169.webp" crumb="How to join" title="Start your NuLife transformation today" text="98% of registration happens online. Here is exactly what to expect.">
+  <div class="nl-btns"><a class="nl-pill pu" href="/membership-options">Choose a membership <i>→</i></a><a class="nl-pill" href={site.gymLogin}>Rejoin / member portal <i>→</i></a></div>
+ </PageHero>
+ <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Online orientation</p><h2 class="nl-h2 nlr">5 simple steps</h2>
+  <div class="nl-cards3">{steps.map(([t, d], i) => <div class="nl-cbx cr nlr"><span class="n">0{i + 1}</span><h3>{t}</h3><p>{d}</p></div>)}</div>
+  <div class="nl-btns" style="margin-top:34px"><a class="nl-pill pu" href="/membership-options">See memberships <i>→</i></a><a class="nl-pill dk" href="/free-day-pass">Free day pass <i>→</i></a><a class="nl-pill dk" href="/faq">Read the FAQ <i>→</i></a></div>
+  <p style="margin-top:18px;color:#6f6a6a;font-size:14px">Returning member? You can skip orientation, register online and arrive 10 minutes early to reactivate your key tag.</p></div></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

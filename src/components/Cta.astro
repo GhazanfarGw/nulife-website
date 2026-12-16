@@ -1,0 +1,5 @@
+---
+import { reader, wix } from '../lib/content';
+const site = (await reader.singletons.site.read())!;
+---
+<div class="nl-cta nlr"><div><h2>{site.cta.heading}</h2><p>{site.cta.text}</p></div><a class="nl-pill" href={wix(site.cta.button.url)}>{site.cta.button.label} <i>→</i></a></div>

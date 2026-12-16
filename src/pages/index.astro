@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+import Pricing from '../components/Pricing.astro';
+import { reader, list, pageSeo, wix } from '../lib/content';
+
+const site = (await reader.singletons.site.read())!;
+const h = (await reader.singletons.home.read())!;
+const seo = await pageSeo('home');
+const programs = await list('programs');
+const coaches = await list('coaches');
+const stories = await list('stories');
+const last = h.heroLines.length - 1;
+const lastWords = (h.heroLines[last] || '').split(' ');
+---
+<Base title={seo.title} description={seo.description} jsonld={seo.jsonld} home nav="home" image={h.heroImage || undefined}>
+<section class="nl-hero" aria-label="Welcome">
+  <div class="nl-hpar" id="hpar">
+    {h.heroVideo
+      ? <video class="nl-hvid" autoplay muted loop playsinline preload="auto" poster={h.heroImage || undefined} aria-label="NuLife group class"><source src={h.heroVideo} type="video/mp4"></video>
+      : <img class="nl-himg" src={h.heroImage!} alt="" fetchpriority="high">}
+  </div>
+  <div class="nl-hin">
+    <div class="nl-avs"><div>{h.heroAvatars.map((a) => <img src={a!} alt="">)}</div><span set:html={h.heroNote.replace(/\n/g, '<br>')} /></div>
+    <h1>{h.heroLines.map((l, i) => i === last
+      ? <span><i>{lastWords.slice(0, -1).join(' ')} <em>{lastWords.slice(-1)}</em></i></span>
+      : <span><i>{l}</i></span>)}</h1>
+    <div class="nl-hbtm"><a class="nl-pill pu" href={wix(h.heroButton.url)}>{h.heroButton.label} <i>→</i></a><a class="nl-ul" href={wix(h.heroLink.url)}>{h.heroLink.label}</a></div>
+  </div>
+  {h.badge.show && <div class="nl-badge"><span class="nl-stars">★★★★★</span><b>{h.badge.rating}</b><small>{h.badge.text}</small></div>}
+</section>
+
+<section class="nl-intro">
+  <div class="nl-wrap">
+    <p class="nl-words" data-words>{h.intro}</p>
+    <div class="nl-introgrid">
+      <div class="nlr"><p>{h.introBody}</p><a class="nl-ul" href="/about-us">Our story</a></div>
+      <div class="nl-twopic">{h.introImages.map((im, i) => <img class={`nlr d${i + 1}`} src={im!} alt="Training at NuLife" loading="lazy" decoding="async">)}</div>
+    </div>
+    <div class="nl-stats">{h.stats.map((s, i) => <div class={`nlr${i ? ' d' + i : ''}`}><b>{s.value}</b><span>{s.label}</span></div>)}</div>
+  </div>
+</section>
+
+<section class="nl-svc">
+  <div class="nl-wrap">
+    <div class="nl-dbox"><span class="nl-bigw" aria-hidden="true">NULIFE</span>
+      <div class="nl-dtxt nlr"><p class="nl-mlab">Definition · Nu·Life / n(o͞o-līf) / noun</p><p class="nl-mdef">{h.definition}</p></div></div>
+    <div class="nl-vwrap nlr">
+      {h.lookVideo
+        ? <><video id="lookvid" class="nl-look" muted loop playsinline preload="none" poster={h.lookPoster || undefined} aria-label="A look inside NuLife Fitness Camp"><source src={h.lookVideo} type="video/mp4"></video><button class="nl-snd" id="sndbtn" type="button">🔇 Sound on</button></>
+        : <img class="nl-look" src={h.lookPoster!} alt="A look inside NuLife Fitness Camp" loading="lazy">}
+    </div>
+    <p class="nl-lookcap nlr">A look inside NuLife</p>
+  </div>
+</section>
+
+<section class="nl-progs" aria-label="Programs" id="progstack">
+  <div class="nl-pstick" id="pgrow">
+    <div class="nl-pword" id="pword" aria-hidden="true"><div>{Array.from({ length: 8 }).map(() => <span>Services</span>)}</div></div>
+    <div class="nl-pcard"><img src={programs[0].entry.cardImage!} alt={`${programs[0].entry.title} at NuLife`} decoding="async"><h3>{programs[0].entry.title}</h3><p>{programs[0].entry.short}</p><a class="nl-kx" href={`/${programs[0].slug}`}>Keep Exploring</a><i class="nl-shade"></i></div>
+  </div>
+  <div class="nl-pspace" id="pspace"></div>
+  {programs.slice(1).map((p, i) => (
+    <div class="nl-pslot" style={`z-index:${i + 2}`}><div class="nl-pcard"><img src={p.entry.cardImage!} alt={`${p.entry.title} at NuLife`} loading="lazy" decoding="async"><h3>{p.entry.title}</h3><p>{p.entry.short}</p><a class="nl-kx" href={`/${p.slug}`}>Keep Exploring</a><i class="nl-shade"></i></div></div>
+  ))}
+  <div class="nl-pend"></div>
+</section>
+
+<section class="nl-disc" id="disc" aria-label="Discover strength">
+  <div class="nl-dstick">
+    <div class="nl-dw a">Discover</div>
+    <div class="nl-dinfo"><a class="nl-dpb f" href={`tel:${site.phoneHref}`}>{site.phone}</a><a class="nl-dpb" href={`mailto:${site.email}`}>Email us</a></div>
+    <div class="nl-dimg" id="dimg">{h.discoverImages.map((im, i) => <img src={im!} alt="" loading={i ? 'lazy' : undefined} decoding="async" class={i ? '' : 'on'}>)}</div>
+    <div class="nl-djoin"><div class="nl-dcirc">{h.social.map((s) => <a href={s.url} target="_blank" rel="noopener"><img src={s.image!} alt={s.alt} loading="lazy"></a>)}</div><a class="nl-pill dk" href={site.instagram} target="_blank" rel="noopener">Follow us <i>→</i></a></div>
+    <div class="nl-dw b">Strength</div>
+  </div>
+</section>
+
+<section class="nl-coach" id="coach" aria-label="Coaches">
+  <div class="nl-cstick">
+    <div class="nl-wrap nl-chead"><div><p class="nl-kick">Real people. Real coaching.</p><h2 class="nl-h2">Expert Coaches</h2></div><a class="nl-ul" href="/coaches">View all team</a></div>
+    <div class="nl-crow" id="crow">{coaches.map((c) => <article class="nl-ccard"><img src={c.entry.photo!} alt={`${c.entry.name}, ${c.entry.role}`} loading="lazy" decoding="async"><div><h3>{c.entry.name}</h3><small>{c.entry.role}</small></div></article>)}</div>
+  </div>
+</section>
+
+<section class="nl-story" aria-label="Success stories">
+  <div class="nl-wrap">
+    <h2 class="nl-h2 nlr">Success Stories</h2><img class="nl-slogo" src="/img/logo.webp" alt="NuLife Fitness Camp" loading="lazy">
+    <div class="nl-qwrap">{stories.map((q, i) => <blockquote class={`nl-q${i ? '' : ' act'}`}><p>“{q.entry.quote}”</p><small><b>{q.entry.name}</b> · {q.entry.source}</small></blockquote>)}</div>
+    <div class="nl-qdots" id="qdots">{stories.map((q, i) => <button type="button" class={i ? '' : 'act'} aria-label={`Story from ${q.entry.name}`}><i>{q.entry.name[0]}</i><span>{q.entry.name}<small>{q.entry.source}</small></span></button>)}</div>
+    <div class="nl-res">{h.results.map((r, i) => <figure class={`nlr${i ? ' d' + i : ''}`}><img src={r.image!} alt={r.caption} loading="lazy" decoding="async"><figcaption>{r.caption}</figcaption></figure>)}</div>
+  </div>
+</section>
+
+<section style="padding:clamp(14px,1.4vw,18px) 0;background:#fff" aria-label="Pricing"><Pricing /></section>
+
+<section class="nl-calc" aria-label="Calorie calculator">
+  <div class="nl-wrap">
+    <h2 class="nl-h2" id="calch">Fit Calculator</h2>
+    <div class="nl-cbox nlr">
+      <h3>Find out how many calories you need</h3>
+      <form class="nl-cf" id="calc" novalidate>
+        <label>Age<input name="age" type="number" min="15" max="90" required placeholder="35"></label>
+        <label>Gender<select name="sex"><option value="f">Female</option><option value="m">Male</option></select></label>
+        <label>Height (ft)<input name="ft" type="number" min="4" max="7" required placeholder="5"></label>
+        <label>Height (in)<input name="in" type="number" min="0" max="11" required placeholder="6"></label>
+        <label class="full">Weight (lbs)<input name="lb" type="number" min="80" max="600" required placeholder="180"></label>
+        <label class="full">Activity level<select name="act"><option value="1.2">Little or no exercise</option><option value="1.375">Light: 1–3 classes a week</option><option value="1.55" selected>Moderate: 3–5 classes a week</option><option value="1.725">Very active: 6–7 classes a week</option></select></label>
+        <button class="nl-pill full" type="submit" style="justify-content:space-between">Calculate <i>→</i></button>
+      </form>
+      <div class="nl-cres" id="cres" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</Base>

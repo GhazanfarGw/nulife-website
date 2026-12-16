@@ -1,0 +1,849 @@
+{
+ "/": {
+  "title": "Cleveland Fitness | NuLife Fitness Camp",
+  "description": "As Cleveland, OH's Premiere Weight Management facility, NuLife Fitness Camp has successfully helped thousands of members lose over 200,000 lbs in the last twelve years. Not only have members lost the weight, but have implemented the knowledge learned at NuLife to successfully manage their weight and health.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org/",
+    "@type": "LocalBusiness",
+    "name": "NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com",
+    "image": "https://static.wixstatic.com/media/9b3f8d_0b3c28793b4841e2b49b1edcee073a3d~mv2.png",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "US",
+     "addressLocality": "Cleveland",
+     "addressRegion": "OH",
+     "postalCode": "44110",
+     "streetAddress": "15430 Waterloo Road"
+    },
+    "telephone": "844-685-4331"
+   },
+   {
+    "@context": "https://schema.org/",
+    "@type": "WebSite",
+    "name": "NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Gym",
+    "name": "NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com",
+    "telephone": "+1-844-685-4331",
+    "email": "info@nulifefitnesscamp.com",
+    "description": "NuLife Fitness Camp is a Cleveland-based fitness and weight management facility offering bootcamp classes, strength training, cycling, livestream workouts, nutrition coaching, and wellness services focused on transformation, accountability, and community.",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "15430 Waterloo Road",
+     "addressLocality": "Cleveland",
+     "addressRegion": "OH",
+     "postalCode": "44110",
+     "addressCountry": "US"
+    },
+    "areaServed": [
+     "Cleveland",
+     "Lakewood",
+     "Westlake",
+     "North Olmsted",
+     "Rocky River",
+     "Avon"
+    ],
+    "sameAs": [
+     "https://www.facebook.com/nulifefitness/",
+     "https://www.instagram.com/nulifefitnesscamp/"
+    ],
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Fitness Services",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Bootcamp Fitness Classes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Strength Training"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Indoor Cycling"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Nutrition Coaching"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "text": "Train Hard\n.\nStay Strong.\nLive NuLife.\nJoin Now\nSchedule\nNortheast Ohio’s Premier Fitness Camp for Strength, Cardio & Results\nNuLife Fitness Camp in Northeast Ohio offers high-energy group training, strength conditioning, and cardio-focused workouts designed to help you burn fat, build muscle, and stay consistent. Whether you’re looking for bootcamp classes, cycling sessions, or personalized fitness programs, NuLife provides a results-driven environment for all fitness levels.\nBootcamp\nHigh-energy group training designed to burn fat and build strength.\nLivestream\nNo gym? No problem. Train live from home with real coaching, real intensity, and real results.\nStrength\nLift heavier. Get stronger. See results. Strength training that pushes you every session.\nCycling\nTurn it up. Ride it out. High-energy cycling driven by hip hop and nonstop intensity.\n24/7 Access\nTrain on your schedule with 24/7 gym access. Whether it’s early mornings, late nights, or any time in between, NuLife gives you the freedom to stay consistent and committed to your goals............\nMore Information.\n3\nD\nBODY SCAN\nGet a complete 360° view of your body with advanced\n3D scanning\ntechnology. Track your progress with precise measurements, body fat analysis, and real visual results so you can see changes the scale can’t show........\nMore Information.\nBURN ZONE\nDesigned for members looking to push their workouts to the next level through high-energy, calorie-burning training. Combining strength, cardio, and endurance-based movements, Burn Zone creates an intense but supportive atmosphere that helps members improve conditioning, build confidence, and stay motivated alongside a community focused on results............\nMore Information.\nAccountability That\nDrives\nReal Results\nAt\nNuLife\n, you’re not doing it alone. Our members consistently highlight the accountability, coaching, and support that keep them showing up and pushing forward.\n​\nWith structured workouts and a community that keeps you on track,\nNuLife\nhelps you stay consistent, reach your goals, and see real weight loss results.\n⭐ ⭐ ⭐ ⭐ ⭐\n\"Great place to work out! The classes are fun fun fun and the people become friends very quickly. It's a welcome environment. You are motivated to show up and reach your goals. Great place to be.\" - Treva\nStart Now\nMembership Options That Get\nResults\nTrain with purpose. Burn fat, build strength, and stay accountable in a results-driven environment built for real transformation.\n$70/\nmo\nNuYou Special\n(Recurring Auto Pay)\nFeatures:\nUnlimited group fitness classes\nBootcamp + Strength training\nWeekly weigh-ins & body fat tracking\nInfrared sauna access\nSmoothie & juice bar access\nLocker rooms & showers\nSmall Note:\nExcludes cycling & livestream classes\n$79/\nmo\nMonth-to-Month\nFeatures:\nUnlimited classes\nSame full access as membership\n\"No Contract\" flexibility\n​\n​\n​\n​\n​\n​\n$10/\nclass\nDrop-In Class\nFeatures:\nAccess to any class\nFull gym experience\nSauna & amenities included\n​\nBootcamp or Strength Training\n​\n​​​​​​\n$70/\nmo\nCycling\n(Recurring Auto Pay)\nFeatures:\nUnlimited\nHip Hop Cycling classes\nInfrared sauna access\nLocker rooms & showers\n​\n​\n​\n​\n​\n✔ 24/7 Gym Access Available\nNo contracts. No excuses. Just real results.\nStart Now\nRestock Alert!\nNuLife is Cleveland Hoodie\nPrice\n$40.00\nAdd to Cart\nFeatured\nNuLife 20 Year Anniversary Tee\nPrice\n$25.00\nAdd to Cart\nPre Order Today\nNuLife Est 2006 Shirt\nRegular Price\n$24.99\nSale Price\n$20.00\nAdd to Cart\nRestock Alert!\nWaist Snatcher\nRegular Price\n$60.00\nSale Price\n$55.00\nAdd to Cart\nRestocked\nMidnight Stallion\nRegular Price\n$74.99\nSale Price\n$39.99\nAdd to Cart\nMake A Statement\nPurpose In Pink\nRegular Price\n$65.99\nSale Price\n$33.00\nAdd to Cart\nCute with a Jean Jacket!\nOh Nikki Tank Set\nRegular Price\n$64.99\nSale Price\n$26.00\nAdd to Cart\nClearance Sale\nHey Jessie Set\nRegular Price\n$25.00\nSale Price\n$17.50\nAdd to Cart\nBest Seller\nArmy Girl Strong Set- Now Available in XL\nRegular Price\n$74.99\nSale Price\n$37.50\nAdd to Cart\nRuns Small\nTrack Star Camo Set\nRegular Price\n$51.99\nSale Price\n$16.99\nAdd to Cart\nRuns Small\nStripe Me Down Bra Set\nRegular Price\n$64.99\nSale Price\n$45.49\nAdd to Cart\nClearance Sale\nSummer Me\nRegular Price\n$30.00\nSale Price\n$21.00\nAdd to Cart\nClearance Sale\nHigh Lite Me - Black Only\nRegular Price\n$52.99\nSale Price\n$37.09\nAdd to Cart\nGlenville Heights Bra Set\nRegular Price\n$55.95\nSale Price\n$39.17\nOut of Stock\nGreat Stretch\nJohhny Appleseed Set\nRegular Price\n$50.99\nSale Price\n$35.69\nAdd to Cart\nBack In Stock\nNuLife Head Scarf\nRegular Price\n$15.00\nSale Price\n$10.50\nAdd to Cart\nNuLife Rally Towel\nRegular Price\n$10.00\nSale Price\n$7.00\nAdd to Cart\nNuLife Basic Logo Tee\nRegular Price\n$25.00\nSale Price\n$17.50\nAdd to Cart\nNew Item Alert\nThey'll Never Know Hat\nRegular Price\n$84.99\nSale Price\n$40.80\nAdd to Cart\nNew Arrival\nPlay Date Set - 1 Set Left (Med Top/Large Bottom)\nRegular Price\n$64.88\nSale Price\n$45.42\nOut of Stock\nSupport your workouts with supplements, gear, and recovery essentials used by our community.\nTop Products To Fuel Your Results\nShop Now!\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $10. No pressure. Just results."
+ },
+ "/about-us": {
+  "title": "About NuLife Fitness Camp | Cleveland Fitness Bootcamp",
+  "description": "Meet the coaches behind NuLife Fitness Camp on Waterloo Road in Cleveland. Since 2006, we have helped thousands of members lose weight and get stronger.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com",
+    "logo": "https://www.nulifefitnesscamp.com/logo.png",
+    "description": "NuLife Fitness Camp is a Cleveland-based fitness community focused on transformation, accountability, strength training, cycling, and sustainable wellness.",
+    "sameAs": [
+     "https://www.facebook.com/nulifefitness/",
+     "https://www.instagram.com/nulifefitnesscamp/"
+    ]
+   }
+  ],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nJoin Now\nSchedule\nNuLife\nFitness Camp is more than a gym. It’s a transformation experience built right here in Cleveland.\nLocated on Waterloo Road, NuLife has helped thousands of members lose weight, build strength, and completely change their lifestyle through high-energy group fitness and accountability-driven programs.\nIf you’re ready to take control of your health and see real results, this is where it starts.\nThis Isn’t Your Typical Gym\nNuLife isn’t for everyone. And that’s the point.  This is for people who are ready to make a change and actually follow through.\nThis Is For You If:\n✔ You’ve tried gyms before but never stayed consistent\n✔ You want structure instead of guessing what to do\n✔ You’re ready to lose weight and build strength\n✔ You want accountability, not just access\n✔ You’re tired of starting over\nWhat You Won’t Find Here\n✔\nNo wandering around wondering what to do next\n✔\nNo quick fixes or crash programs\n✔\nNo pressure to be perfect\n✔\nJust a clear system, real coaching, and people pushing toward the same goal\nMeet Your Coaches\nReal people. Real coaching. Real accountability.\nAccountability\nYou’re not doing this alone.\nWe track progress, check in regularly, and make sure you stay on track. That’s what turns effort into real results.\nWhy NuLife\nWorks\nThis is why people don’t just start. They stay.\nMost people don’t fail because they can’t work out.\nThey fail because they don’t have a system.\nNuLife\nis built to remove the guesswork and keep you moving forward.\n​\n⭐ ⭐ ⭐ ⭐ ⭐\n\"Best workout in town! Always great energy ,with great results and smoothies afterwards!\" - Tenience\nCome see why people don't just start at Nulife; they stay.\nStart Now\nResults\nEvery session has a purpose.\nYou’ll train with a mix of:\nStrength\nCardio\nConditioning\nNo guessing. No wasted time. Just effective training.\nNutrition\nYou don’t need a complicated diet.\nWe focus on real food and sustainable habits that support your goals without burning you out.\nCommunity\nYou’re surrounded by people working toward the same goal.\nThat energy matters.\nIt keeps you showing up even on the days you don’t feel like it.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/contact-us": {
+  "title": "Contact NuLife Fitness Camp | Cleveland Fitness Center",
+  "description": "Contact NuLife Fitness Camp on Waterloo Road in Cleveland. Call 844-685-4331 or email us with questions about memberships, classes and personal training.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com/contact",
+    "description": "Contact NuLife Fitness Camp in Cleveland, Ohio for memberships, fitness classes, wellness services, and scheduling information.",
+    "mainEntity": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "telephone": "+1-844-685-4331",
+     "email": "info@nulifefitnesscamp.com",
+     "url": "https://www.nulifefitnesscamp.com",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "15430 Waterloo Road",
+      "addressLocality": "Cleveland",
+      "addressRegion": "OH",
+      "postalCode": "44110",
+      "addressCountry": "US"
+     }
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.nulifefitnesscamp.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Contact",
+      "item": "https://www.nulifefitnesscamp.com/contact"
+     }
+    ]
+   }
+  ],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nEmail us\nCall Us\nCONTACT US\nReady to join but still have questions? Give us a call or stop by today and check out the gym!\nI want to subscribe to receive NuLife Updates!\nSubmit\nYou're In! 🔥\nThanks for reaching out to NuLife Fitness Camp.\nWe’ve got your message and someone from our team will be contacting you soon. Get ready to take the next step in your fitness journey.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/faq": {
+  "title": "NuLife Fitness Camp FAQ | Memberships, Classes & Services",
+  "description": "Have questions about NuLife Fitness Camp? Get answers on memberships, class schedules, services, and what to expect before you join. Start your fitness journey with confidence",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "How do I become a member?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "New and prospective clients complete the online orientation process, select a membership, process payment, watch a short orientation video, and receive access to the NuLife Member Portal."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you have contracts?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife does not require standard contracts, though some specials may require automatic recurring payments."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you have beginners' classes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife does not offer beginner-only classes, but most classes are designed for all fitness levels with modification options available."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How long are your classes?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife classes are 30 minutes long."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do I have to weigh in?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Clients initially weigh in weekly as part of NuLife's accountability-based weight management program."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you have to be a member to take a cycling class?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "No. Non-members may book a cycling class or purchase an unlimited cycling package."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can kids join?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife allows children to join starting at age 9."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you offer personal training?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife does not currently offer personal training."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How do I book a class?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Classes can be booked through the NuLife app, where members can also check in, update their profile, and manage class activity."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is a no-show fee?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "If a booked class is not canceled at least one hour before the scheduled start time, a $5 no-show fee may apply."
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.nulifefitnesscamp.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "FAQ",
+      "item": "https://www.nulifefitnesscamp.com/nulifetv-f-a-q"
+     }
+    ]
+   }
+  ],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nJoin Now\nSchedule\nFrequently Asked Questions\nNuLife Fitness Camp\nNuLifeLive\nNuLife TV\nNuLife Shop\n01\nHow do I become a member?\nAll new and prospective clients must complete the online orientation process. The NuLife online orientation process allows you to compete 98% of the registration process online. Please allow 10-15 minutes to complete the entire online process. How does the online orientation process work?\nComplete the online Questionnaire which includes a short health history\nSelect a membership and process the payment (Receipt emailed immediately)\nOnce NuLife receives the confirmation email, you will receive an email to complete the final part of the online process of viewing a short 5 minute video (Headphones will be needed)\nAfter viewing the video, you will receive a Welcome email that includes your information to log into the NuLife Member Portal\nOnce you book your first class, please arrive at least 15 minutes before the scheduled class to receive a key tag, paperwork, get weighed, and take photos.\nClick\nHERE\nto join!\n02\nDo you have contracts?\nNo. NuLife does offer memberships that require agreeing to automatic reoccurring payments.\n03\nWhat is your cancellation Policy?\nClients can cancel their membership at anytime in the Gymmaster Member App.\n04\nDo you have beginners' classes?\nNo we do not, BUT most of our classes are designed for ALL fitness levels. Options for modifications are always available in most of our classes.\nWe encourage you to come, even if you have never worked out before. It is important to let the instructor or customer service representative know if you have an injury or condition that requires special modifications.\n05\nHow long are your classes?\nClasses are 30 minutes.\n06\nDo I have to weigh-in?\nYes. Each client must initially weigh-in weekly. As you progress through the program by meeting your weight goals you are rewarded and weigh-in less.\n07\nDo you have a program that does not require weigh-ins?\nNo. Our weight management program is based on accountability. You can subscribe to NulifeTV, which does not require weighing in or you can participate in drop-in classes. We have also added NuLife Live that does not require accountability unless selected.\n08\nDo you have to be a member to take a Cycling Class?\nNO. Non-members may book a cycling class for $15/class or an Unlimited cycling package for $70. Purchase\nhere\n.\n09\nCan kids join?\nOur program allow children at the age of 9 years old.\n10\nDo you offer personal training?\nNo, not at this time.\n11\nI am a previous member, how do I return to NuLife?\nIf you are a previous member of NuLife, you are not required to complete this process. You may register online by clicking\nHERE\n. Please arrive at least 10 minutes before the scheduled class to receive a new key tag or reactivate your old key tag, receive paperwork, get weighed, and take photos.\n12\nHow do I book a class?\nDownload our app and you can book classes, check-in for classes by scanning your phone, update your profile and much more. Download the app\nhere\n.\n13\nWhat is a NO-SHOW fee?\nDue to limited class sizes, if you book a class and do not cancel at least an hour before the scheduled class time, you will be charged a $5 No-Show fee.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/membership-options": {
+  "title": "NuLife Fitness Pricing | Gym Memberships & Classes Cleveland",
+  "description": "Explore NuLife Fitness Camp pricing for gym access, classes, livestream workouts, body scans, and fitness programs in Cleveland.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "NuLife Membership Options",
+    "url": "https://www.nulifefitnesscamp.com/membership-options",
+    "description": "NuLife Fitness Camp membership pricing for group fitness, cycling, livestream workouts, and class passes in Cleveland, Ohio.",
+    "mainEntity": {
+     "@type": "OfferCatalog",
+     "name": "NuLife Fitness Memberships",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "name": "Flexible Month-to-Month Membership",
+       "price": "89",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Unlimited Group Fitness Classes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Commitment Membership",
+       "price": "70",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Unlimited Group Fitness Classes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Class Pass",
+       "price": "10",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Single Group Fitness Class"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Hip Hop Cycling Membership",
+       "price": "70",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Unlimited Hip Hop Cycling Classes"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "Single Cycling Pass",
+       "price": "15",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Single Hip Hop Cycling Class"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "NuLife Live Unlimited",
+       "price": "39.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Unlimited Livestream Fitness Workouts"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nJoin Now\nSchedule\nGROUP TRAINING MEMBERSHIPS\n$89/mo\nFlexible Month-to-Month\nNo long-term commitment\nFlexible billing options\nJoin Now\n$70/mo\nMember Commitment Rate\nCommitment rate\nAutomatic monthly renewal\nJoin Now\n$10/\nclass\nSingle Class\nTry a session\nZero commitments\nJoin Now\nNo contracts. No excuses. Just real results.\n✔ 24/7 Gym Access Available\nTrain with purpose. Burn fat, build strength, and transform your body in a motivating group environment designed for real results.\nGROUP TRAINING MEMBERSHIPS INCLUDE:\n🔥 Unlimited Bootcamp & Strength Classes\n📊 Weekly Body Composition Tracking\n🔥 Infrared Sauna Recovery\n🥤 Smoothie & Juice Bar Access\n🚿 Showers & Locker Rooms\nHIP HOP CYCLING\nHigh-energy rhythm cycling classes designed to burn calories, boost endurance, and keep you moving.\n$70/mo\nCycling\nIncludes unlimited Hip Hop Cycling classes\nInfrared Saunas\nShowers\nLet's Ride\n$15/ride\nSingle Ride\nIncludes 1 unlimited Hip Hop Cycling class\n​Infrared Saunas\nShowers ​\nLet's Ride\nNot Ready to Join?\nTry a Free Day Class Pass first.\nGrab a Free Day Class Pass and experience a multiple Group Fitness class, in one day, on us.\nGet My Free Class\nPRICING: LIVE\nNULIFE LIVESTREAM PRICING\nTrain from anywhere with NuLife's live virtual workouts.\n$39/mo\nCycling\n1 MONTH LIVE UNLIMITED\n​\n​\nBootcamp  - Strength - Cycling\n​\nStart Streaming\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/schedules": {
+  "title": "Schedules | NuLife Fitness Camp",
+  "description": "See the NuLife Fitness Camp class schedule in Cleveland: bootcamp, cycling, strength and livestream classes. Book your spot and get started.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nJoin Now\nClasses\nNo contracts. No excuses. Just real results.\n✔ 24/7 Gym Access Available\nFREE DAY PASS\nSchedules: HTML Embed\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/fitness-classes-cleveland": {
+  "title": "Fitness Classes Cleveland | Bootcamp, Cycling & Strength",
+  "description": "Explore NuLife Fitness Camp classes in Cleveland, including bootcamp, strength training, cycling, livestream workouts, and group fitness options.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Fitness Classes at NuLife Fitness Camp",
+    "url": "https://www.nulifefitnesscamp.com/classes",
+    "description": "Explore fitness classes at NuLife Fitness Camp in Cleveland, including bootcamp, strength training, cycling, livestream workouts, and group fitness training.",
+    "mainEntity": {
+     "@type": "ItemList",
+     "name": "NuLife Fitness Classes",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Bootcamp Classes",
+       "url": "https://www.nulifefitnesscamp.com/bootcamp"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Strength Training",
+       "url": "https://www.nulifefitnesscamp.com/strength"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Cycling Classes",
+       "url": "https://www.nulifefitnesscamp.com/cycling"
+      },
+      {
+       "@type": "ListItem",
+       "position": 4,
+       "name": "Livestream Fitness Classes",
+       "url": "https://www.nulifefitnesscamp.com/nulife-tv"
+      }
+     ]
+    }
+   }
+  ],
+  "text": "Fitness Classes in Cleveland That Get Results\nJoin Now\nSchedule\nNuLife\nFitness Camp offers high-energy fitness classes built for real results right here in Cleveland.\nFrom bootcamp-style training to cycling and strength sessions, every class is designed to help you stay consistent, push your limits, and see real progress.\n​\nIf you’re looking for fitness classes in Cleveland that deliver structure, accountability, and results, you’re in the right place.\nThis Is For\nYou\nIf\n✔ You want structured workouts, not guesswork\n✔ You’re ready to stay consistent\n✔ You want real results, not quick fixes\n✔ You need accountability to stay on track\n​\nNo matter where you’re starting, there’s a class here for you.\nYou’re not just showing up to work out. You’re stepping into a system designed to help you improve week after week.\n​\nEvery class is guided by real coaching, so you always know what to do and how to push yourself safely and effectively. The high-energy group environment keeps you motivated, while built-in accountability helps you stay consistent even on the days you don’t feel like it.\nThis is what turns effort into real progress.\nTraining at\nNuLife\nExplore Our Classes\nBootcamp\nOur signature program built for fat loss, strength, and accountability.\nLivestream\nTrain from anywhere with real-time coaching and structure.\nStrength\nFocused workouts designed to build muscle and improve performance.\nCycling\nHigh-energy cardio sessions driven by music and movement.\nWhy\nNuLife\nWorks\nMost workouts fail because there’s no structure or accountability. At\nNuLife\n, every class is built around a system designed to keep you consistent and moving forward. You’re not guessing what to do—you’re following a plan, guided by coaches and surrounded by people working toward the same goal. That’s what turns effort into real results.\n⭐ ⭐ ⭐ ⭐ ⭐\n\"\nI enjoy the workout classes, the motivation, the music gets you moving as well as the good people. It's fun\n\" - Vanessa\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $10. No pressure. Just results."
+ },
+ "/bootcamp-classes-cleveland": {
+  "title": "Bootcamp Fitness Classes Cleveland | NuLife Fitness Camp",
+  "description": "Join NuLife Fitness Camp bootcamp classes in Cleveland featuring group workouts, strength training, accountability, and scalable fitness programs for all levels.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Bootcamp Fitness Classes",
+    "serviceType": "Group Fitness Bootcamp",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Cleveland"
+    },
+    "description": "NuLife Fitness Camp offers bootcamp fitness classes in Cleveland focused on strength, endurance, accountability, and scalable workouts for all fitness levels.",
+    "url": "https://www.nulifefitnesscamp.com/bootcamp",
+    "offers": {
+     "@type": "Offer",
+     "availability": "https://schema.org/InStock",
+     "priceCurrency": "USD"
+    }
+   }
+  ],
+  "text": "Cleveland Fitness Bootcamp Built for Real Results\nJoin Now\nSchedule\nNuLife\nFitness Camp offers high-energy bootcamp training built for real results right here in Cleveland.\nBootcamp is our signature program designed to help you lose weight, build strength, and stay consistent through structured, coach-led sessions.\n​\nIf you’re looking for a fitness bootcamp in Cleveland that delivers accountability, intensity, and real progress, you’re in the right place.\nThis Is For\nYou\nIf\n✔ You’ve struggled to stay consistent on your own\n✔ You need structure and accountability\n✔ You want real results, not quick fixes\n✔ ou’re ready to push yourself in a supportive environment\n​\nThis is where most members start.\nNuCamp is a high-energy group fitness program built around structured workouts and real coaching.​\nEvery session is designed to challenge you, improve your fitness, and keep you progressing week after week.\nYou’re not guessing what to do. You’re following a system that works.\nWhat is Bootcamp?\nEach session combines strength, cardio, and conditioning to give you a complete workout.\n​You’ll train in a group setting that keeps energy high and motivation strong, while coaches guide you through every movement so you get the most out of each class.\n​This balance of structure and intensity is what drives results.\nWhat to Expect?\nResults\nThat Speak for Themselves\nReal people. Real progress. Real change.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/indoor-cycling-cleveland": {
+  "title": "Indoor Cycling Classes Cleveland | NuLife Fitness Camp",
+  "description": "Join NuLife Fitness Camp indoor cycling classes in Cleveland featuring high-energy rides, hip hop cycling, beginner-friendly workouts, and group fitness motivation.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "thumbnailUrl": "https://static.wixstatic.com/media/fd3c8b_0c98b36622074f62bfb32ae0c7308b20f002.jpg/v1/fill/w_330,h_330,enc_auto/file.jpeg",
+    "name": "ef3222e53fc94f2aab34ebdaef3d0533",
+    "description": "ef3222e53fc94f2aab34ebdaef3d0533",
+    "uploadDate": "2026-12-16T14:52:40.756Z",
+    "duration": "PT33S",
+    "contentUrl": "https://gcp-repackager.wixmp.com/video.wixstatic.com/video/fd3c8b_0c98b36622074f62bfb32ae0c7308b20/,360p,480p,/mp4/file.mp4.urlset/master.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2aWRlb19pZCI6ImZkM2M4Yl8wYzk4YjM2NjIyMDc0ZjYyYmZiMzJhZTBjNzMwOGIyMCIsImlzX2NsaXAiOmZhbHNlLCJpYXQiOjEwMDAsImV4cCI6MjAwMCwiaXNzIjoiYXBwOnZvZCIsInN1YiI6InVzZXI6dm9kIn0.hYgm4_DwFNXs-uuf7RwY64EOhDSawbRM6wCegjE57O4"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Indoor Cycling Classes",
+    "serviceType": "Indoor Cycling and Spin Classes",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Cleveland"
+    },
+    "description": "NuLife Fitness Camp offers indoor cycling and hip hop cycling classes in Cleveland focused on cardio, endurance, energy, and community-driven fitness.",
+    "url": "https://www.nulifefitnesscamp.com/cycling",
+    "offers": {
+     "@type": "Offer",
+     "availability": "https://schema.org/InStock",
+     "priceCurrency": "USD"
+    }
+   }
+  ],
+  "text": "Cleveland Fitness Cycling Built for Real Results\nJoin Now\nSchedule\nPlay Video\nNuLife\nFitness Camp offers high-energy cycling classes built for endurance and real results right here in Cleveland.\nCycling is a high-energy, coach-led class designed to help you burn calories, build endurance, and stay consistent through structured, rhythm-driven sessions.\n​\nIf you’re looking for a cycling class in Cleveland that delivers accountability, intensity, and real progress, you’re in the right place.\nThis Is For\nYou\nIf:\n✔ You want a high-energy cardio workout\n✔ You’re looking to improve endurance\n✔ You want to burn calories and stay consistent\n✔ You enjoy fast-paced, group training environments\n​\nThis is where cardio meets structure.\nCycling is a high-energy cardio class designed to keep you moving, pushing, and improving every session.\n​Each workout is built around structured intervals and intensity, creating an experience that challenges your endurance and keeps you engaged.\n​You’re not just riding—you’re training with purpose.\nWhat is Cycling?\nWhat to Expect?\nYou’ll ride through a mix of intervals, climbs, and high-energy pushes designed to challenge your endurance and build strength.\n​The pace changes, the energy stays high, and the group environment keeps you locked in from start to finish.\n​This is cardio that keeps you coming back.\nWhy It Works\nMost cardio routines fail because they get repetitive and easy to skip. ​Cycling keeps things structured, engaging, and challenging so you stay consistent and continue to improve.\n​That’s what turns effort into real results.\nSchedule\nReady to\nRide\n?\nYou don’t need to have everything figured out to get started. Just show up, take the first step, and we’ll guide you from there. Whether your goal is to lose weight, build strength, or stay consistent, NuLife gives you the structure, support, and accountability to make it happen.\nStart Now"
+ },
+ "/strength-training-cleveland": {
+  "title": "Strength Training Cleveland | Group Fitness & Coaching",
+  "description": "Build strength, endurance, and confidence with NuLife Fitness Camp strength training classes in Cleveland featuring guided workouts and scalable coaching for all levels.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Strength Training Classes",
+    "serviceType": "Group Strength Training",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Cleveland"
+    },
+    "description": "NuLife Fitness Camp offers group strength training classes in Cleveland focused on functional fitness, endurance, accountability, and scalable coaching for all experience levels.",
+    "url": "https://www.nulifefitnesscamp.com/strength-training",
+    "offers": {
+     "@type": "Offer",
+     "availability": "https://schema.org/InStock",
+     "priceCurrency": "USD"
+    }
+   }
+  ],
+  "text": "Cleveland Strength Training That Builds Real Results\nJoin Now\nSchedule\nNuLife\nStrength Training Builds Real Results in Cleveland\nStrength training at NuLife Fitness Camp is built around structure, progression, and real accountability. Every session is designed to help you build muscle, improve performance, and stay consistent.\n​\nIf you’re looking for strength training in Cleveland that delivers we offer both Group and Personal Training classes\nWHO IT’S FOR:\nStrength training at NuLife isn’t just for experienced lifters.\nIt’s for anyone who wants to get stronger, feel better, and build a body that holds up in real life. Whether you're just getting started, getting back into it, or looking to take things further, this class meets you where you are.\n​\nNo intimidation. No guesswork. Just a clear path forward.\nTRAINING SYSTEM\nWHAT TO EXPECT\n✔ Guided strength workouts focused on proper form and steady progression\n✔ A mix of compound lifts and functional movements that translate to real life\n✔ Hands-on coaching to keep you moving safely and effectively\n✔ Scalable workouts that meet you at your current fitness level\n✔ A structured approach so you always know what you’re working toward\nWHY IT WORKS\nStrength training works when it’s consistent and intentional.\n​\n​\n​\nAt NuLife, you’re not bouncing between random workouts. You’re building on previous sessions, improving technique, and getting stronger over time. We offer a personal trainer that works with your goal.\n​\nThat consistency is what leads to real results you can see and feel.\nMost people don’t see results from strength training because they don’t follow a plan. ​At NuLife, every session is structured with purpose. You’re not just lifting weights, you’re following a system designed to progressively build strength, improve movement, and prevent plateaus.\n​\nWith coach guidance and consistent programming, you’ll know exactly what to do and why you’re doing it. That’s what turns effort into measurable progress.\nStart Building\nStrength\nThat Lasts\nWhether your goal is muscle, performance, or just feeling stronger day to day, this is where it starts. Show up, follow the plan, and see what happens.\nStart Now"
+ },
+ "/24-hour-gym-cleveland": {
+  "title": "24 Hour Gym Access & 3D Body Scan Cleveland | NuLife Fitness Camp",
+  "description": "Get 24-hour gym access and advanced 3D body scanning at NuLife Fitness Camp in Cleveland with fitness tracking and wellness support.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "24 Hour Gym Access and 3D Body Scanning",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "areaServed": {
+     "@type": "City",
+     "name": "Cleveland"
+    },
+    "description": "NuLife Fitness Camp offers 24-hour gym access and 3D body composition scanning in Cleveland with fitness tracking and wellness support.",
+    "url": "https://www.nulifefitnesscamp.com/services",
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "NuLife Fitness Services",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "name": "24 Hour Gym Access",
+       "availability": "https://schema.org/InStock",
+       "priceCurrency": "USD",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "24/7 Gym Membership Access"
+       }
+      },
+      {
+       "@type": "Offer",
+       "name": "3D Body Scan",
+       "availability": "https://schema.org/InStock",
+       "priceCurrency": "USD",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "3D Body Composition Scan"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Does NuLife offer 24 hour gym access?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. NuLife Fitness Camp offers 24-hour gym access for qualifying memberships."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What does a 3D body scan measure?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The 3D body scan measures body composition, circumference measurements, progress tracking, and wellness metrics."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do I need to be a member to get a 3D body scan?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Select body scan services may be available without a full gym membership."
+      }
+     }
+    ]
+   }
+  ],
+  "text": "More than workouts. Tools, access, and systems designed to help you see real results.\nAt NuLife Fitness Camp, everything we offer is built around one goal—helping you stay consistent and make progress. From 24/7 gym access to advanced body tracking, you’ll have everything you need to take control of your fitness.\n3D Body Scan\nOur 3D Body Scan gives you a detailed breakdown of your body composition so you can see real changes over time not just weight.\nWhat You Get:\n✔ Full body composition analysis\n✔ Track fat loss, muscle gain, and measurements\n✔ Visual progress tracking over time\n✔Data to guide your fitness decisions\nBook Online\nBurn Zone\nBurn Zone is built for members who want to push harder, sweat more, and level up their fitness in a high-energy group environment designed to challenge your strength and endurance.\n24/7 Gym Access\nTrain on your time, not someone else’s schedule. Whether you're an early riser, late-night grinder, or fitting workouts in between a busy day, NuLife gives you full access to the gym whenever it works for you.\nWhat You Get:\n✔ Unlimited access to the facility\n✔ Train anytime, day or night\n✔ Full use of equipment and training space\n✔ Freedom to follow your own routine or supplement classes\nWhat You Get:\n✔ High-intensity calorie-burning workouts\n✔ Strength and cardio training combined\n✔ Fast-paced, motivating group atmosphere\n✔ Designed to improve endurance and conditioning\n✔ Workouts scalable for all fitness levels\n✔ A community that keeps you accountable and pushing forward\nBook Online\nAccountability\nThat Keeps You Consistent\nYou’re not doing this alone.\nWe track progress, check in regularly, and make sure you stay on track. That’s what turns effort into real results.\nWhy NuLife\nWorks\nThis is why people don’t just start. They stay.\nMost people don’t fail because they can’t work out.\nThey fail because they don’t have a system.\nNuLife\nis built to remove the guesswork and keep you moving forward.\n​\n⭐ ⭐ ⭐ ⭐ ⭐\n\"Best workout in town! Always great energy ,with great results and smoothies afterwards!\" - Tenience\nCome see why people don't just start at Nulife; they stay.\nStart Now\nResults\nThat Speak for Themselves\nEvery session has a purpose.\nYou’ll train with a mix of:\nStrength\nCardio\nConditioning\nNo guessing. No wasted time. Just effective training.\nNutrition\nThat You Can Stick To\nYou don’t need a complicated diet.\nWe focus on real food and sustainable habits that support your goals without burning you out.\nCommunity\nThat Pushes You Forward\nYou’re surrounded by people working toward the same goal.\nThat energy matters.\nIt keeps you showing up even on the days you don’t feel like it.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/online-fitness-classes": {
+  "title": "Livestream Fitness Classes | NuLife TV Online Workouts",
+  "description": "Stream live and on-demand NuLife Fitness Camp workouts from anywhere with bootcamp, strength, HIIT, cycling, and cardio classes online.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "NuLife TV Livestream Fitness Classes",
+    "serviceType": "Online Fitness Classes",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "description": "NuLife TV offers livestream and on-demand online fitness classes including cardio, HIIT, strength training, cycling, and bootcamp workouts accessible from anywhere.",
+    "url": "https://www.nulifefitnesscamp.com/nulifetv",
+    "offers": [
+     {
+      "@type": "Offer",
+      "name": "Monthly NuLife TV Subscription",
+      "price": "19.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+     },
+     {
+      "@type": "Offer",
+      "name": "Weekly NuLife TV Pass",
+      "price": "9.99",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+     }
+    ]
+   }
+  ],
+  "text": "Train Live From Home. Real Work. Real Results.\nJoin Now\nSchedule\nLivestream\nFitness Classes You Can Do Anywhere\nTrain with NuLife coaches in real time from home, the gym, or on the go. Stay consistent, stay accountable, and keep making progress, no matter where you are.\nThis is for people who:\n✔ Can’t always make it to the gym\n✔ Travel or have unpredictable schedules\n✔ Want structure without commuting\n✔ Need accountability to stay consistent\n​\n​You don’t need a full gym setup. You don’t need hours of free time. You just need a plan and a coach guiding you through it.\nHOW IT WORKS\nNuLife Livestream classes bring the same structure and coaching you’d get in person—just in a more flexible format. You log in, follow along in real time, and get guided through a full workout designed to keep you progressing.\n​\nEach session is built with intention. You’re not guessing what to do or trying to piece together workouts on your own. You’re following a system that’s designed to help you stay consistent and improve over time.\nEven from home, you’re part of something. You’re showing up, putting in the work, and staying connected to a program that keeps you moving forward.\nWHAT YOU GET\n✔ Live, coach-led workouts you can follow anywhere\n✔ Structured programming (no guesswork)\n✔ Workouts designed for all fitness levels\n✔ Minimal equipment options available\n✔ Flexible access when you can’t make it in person\n✔ A system that keeps you consistent\nWHY IT WORKS\nMost people fall off because life gets in the way. Schedules change. Work gets busy. Motivation drops.\n​\nThat’s where Livestream changes things.\nYou remove the barrier of getting to the gym, but keep the structure, coaching, and accountability that actually drive results.\nIt’s not about doing random workouts at home.\nIt’s about staying locked into a system that keeps you moving forward—even on your busiest days.\nSTREAM ANYTIME. TRAIN ANYWHERE.\nGet full access to NuLife’s virtual training experience with flexible subscription options designed to fit your schedule.\n$19.99/\nmo\nMonthly\n(Recurring Auto Pay)\nFeatures:\nUnlimited 24/7 access to all NuLife TV workouts and livestream classes\n$9.99/\nmo\nWeekly\nFeatures:\nFull access with no long-term commitment\nNo contracts. No excuses. Just real results.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re at home, traveling, or just need flexibility in your schedule, NuLife Livestream gives you a way to stay on track without losing momentum.\nStart Now"
+ },
+ "/challenges": {
+  "title": "Fitness Challenges Cleveland | NuLife Fitness Camp",
+  "description": "Join NuLife Fitness Camp fitness challenges in Cleveland including 28-day and 60-day transformation programs focused on accountability, strength, wellness, and results.",
+  "ogImage": "https://static.wixstatic.com/media/a9e7fd_f0cc5d7104254396809f9135af0212f8~mv2.jpg/v1/fill/w_2500,h_3896,al_c/a9e7fd_f0cc5d7104254396809f9135af0212f8~mv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "NuLife Fitness Challenges",
+    "url": "https://www.nulifefitnesscamp.com/challenges",
+    "description": "Explore NuLife Fitness Camp fitness challenges including 28-day and 60-day transformation programs focused on accountability, wellness, strength training, and fitness progress.",
+    "mainEntity": {
+     "@type": "ItemList",
+     "name": "NuLife Challenge Programs",
+     "itemListElement": [
+      {
+       "@type": "Course",
+       "position": 1,
+       "name": "28 Day Challenge",
+       "description": "A 28-day fitness and accountability challenge focused on movement, consistency, and wellness progress.",
+       "provider": {
+        "@type": "Gym",
+        "name": "NuLife Fitness Camp"
+       },
+       "url": "https://www.nulifefitnesscamp.com/challenges"
+      },
+      {
+       "@type": "Course",
+       "position": 2,
+       "name": "60 Day Challenge",
+       "description": "A 60-day transformation challenge focused on fitness, accountability, wellness, and long-term lifestyle progress.",
+       "provider": {
+        "@type": "Gym",
+        "name": "NuLife Fitness Camp"
+       },
+       "url": "https://www.nulifefitnesscamp.com/challenges"
+      }
+     ]
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What fitness challenges does NuLife offer?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife Fitness Camp offers recurring 28-day and 60-day transformation challenges focused on accountability, wellness, movement, and fitness progress."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Are NuLife challenges beginner friendly?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. NuLife challenges are designed for multiple fitness levels with scalable workouts and coaching support."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What is included in a NuLife fitness challenge?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "NuLife challenges may include workouts, accountability, progress tracking, coaching, wellness support, and transformation-focused programming."
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.nulifefitnesscamp.com/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Challenges",
+      "item": "https://www.nulifefitnesscamp.com/challenges"
+     }
+    ]
+   }
+  ],
+  "text": "Fitness Challenges\nKickstart your transformation with a structured program designed to deliver real results in weeks, not months.\nWork out in the gym or at home.\n28 Day 3 Member Team Challenge\nChallenge starts Nov. 30, 2026. Register Today!\nSeptember'26 60 Day Challenge\nNo excuses...challenge fee is 50% off. Challenge start dates are September 7th and September 21, 2026\n28 DAY JUNE\nSpring into Summer with the June 28 Day challenge. Reset. Restart. Rejuvenate.\nStarts June 1, 2026 - Signup now!\nNuLife April 28 Day\nIt's Spring but it is still cold out, so take a break and get moving!\nMARCH 2026 28 DAY CHALLENGE\nTake a Break from the Winter Blues and get back to Moving with the 28 Day Challenge!\nStarts March 9, 2026.\nRegister Today!\nJAN 2026 60 DAY CHALLENGE\nChoose to start January 5th or January 12th.\n60 day challenge sept 25\nChallenge start dates are Sept. 1st & Sept. 25th, 2025! Sign-up Today!\nAugust 2025 Challenge\n28 Day Challenge\nStarts August 4, 2025.\nRegister Today!\n28 day Challenge April 7\nSpring into Strength with this 28 Day Jump Start !\nStarts April 7, 2025.\nRegister Today!\nShow More\nA Program Built for\nResults\nOur fitness challenges are designed to give you a clear plan, real accountability, and the structure most people are missing. Whether you're just starting out or trying to break through a plateau, this is where real progress happens\nHow It Works\n✔ Sign up for the challenge\n✔ Follow your structured program\n✔ Stay accountable with coaching\n✔ Track your progress\n✔ See real results\nGuided Success\n✔ Guided workouts\n✔ Accountability from coaches\n✔ Progress tracking + body scan insights\n✔ Support from the NuLife community\nIs This Right for You?\n✔ You want to lose weight and feel better\n✔ You need structure and accountability\n✔ You’ve struggled staying consistent\n✔ You’re ready to commit to change\nNo contracts. No excuses. Just real results.\n✔ 24/7 Gym Access Available\nNuLife\nRESULTS\nOur members consistently see measurable progress in just a few weeks. From weight loss to increased strength and energy, the results speak for themselves.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/28-day-transformation-challenge": {
+  "title": "28 Day Fitness Challenge Cleveland | NuLife Fitness Camp",
+  "description": "Join the NuLife 28 Day Fitness Challenge in Cleveland focused on accountability, consistency, movement, wellness, and sustainable fitness progress.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "28 Day Fitness Challenge",
+    "description": "A 28-day fitness and accountability challenge at NuLife Fitness Camp focused on wellness, movement, strength, and consistency.",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "url": "https://www.nulifefitnesscamp.com/challenges/28-day-fitness-challenge",
+    "offers": {
+     "@type": "Offer",
+     "availability": "https://schema.org/InStock",
+     "priceCurrency": "USD"
+    }
+   }
+  ],
+  "text": "Nulife\n28 Day Challenge\nOur fitness challenges are designed to give you a clear plan, real accountability, and the structure most people are missing. Whether you're just starting out or trying to break through a plateau, this is where real progress happens.\nChallenge Registration\n28 Day Challenge Fee\n28 Day Media Uploads\nA Program Built for\nResults\nHow It Works\n✔ Sign up for the challenge\n✔ Follow your structured program\n✔ Stay accountable with coaching\n✔ Track your progress\n✔ See real results\nGuided Success\n✔ Guided workouts\n✔ Accountability from coaches\n✔ Progress tracking + body scan insights\n✔ Support from the NuLife community\nIs This Right for You?\n✔ You want to lose weight and feel better\n✔ You need structure and accountability\n✔ You’ve struggled staying consistent\n✔ You’re ready to commit to change\nNo contracts. No excuses. Just real results.\n✔ 24/7 Gym Access Available\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nChallenges\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/60-day-transformation-challenge": {
+  "title": "60 Day Transformation Challenge Cleveland | NuLife Fitness Camp",
+  "description": "Join the NuLife 28 Day 4 Person Challenge. ",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "name": "60 Day Transformation Challenge",
+    "description": "A 60-day transformation-focused fitness challenge at NuLife Fitness Camp centered around accountability, strength, wellness, and measurable progress.",
+    "provider": {
+     "@type": "Gym",
+     "name": "NuLife Fitness Camp",
+     "url": "https://www.nulifefitnesscamp.com"
+    },
+    "url": "https://www.nulifefitnesscamp.com/challenges/60-day-transformation-challenge",
+    "offers": {
+     "@type": "Offer",
+     "availability": "https://schema.org/InStock",
+     "priceCurrency": "USD"
+    }
+   }
+  ],
+  "text": "NuLife\n60 Day Challenge\nOur fitness challenges are designed to give you a clear plan, real accountability, and the structure most people are missing. Whether you're just starting out or trying to break through a plateau, this is where real progress happens.\nChallenge Registration\n60 Day Challenge Fee\n60 Day Media Uploads\nA Program Built for\nResults\nHow It Works\n✔ Sign up for the challenge\n✔ Follow your structured program\n✔ Stay accountable with coaching\n✔ Track your progress\n✔ See real results\nGuided Success\n✔ Guided workouts\n✔ Accountability from coaches\n✔ Progress tracking + body scan insights\n✔ Support from the NuLife community\nIs This Right for You?\n✔ You want to lose weight and feel better\n✔ You need structure and accountability\n✔ You’ve struggled staying consistent\n✔ You’re ready to commit to change\nNo contracts. No excuses. Just real results.\n✔ 24/7 Gym Access Available\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nChallenges\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/burn-zone": {
+  "title": "Burn Zone Strength Training Cleveland | NuLife Fitness Camp",
+  "description": "HIIT Training",
+  "ogImage": "https://static.wixstatic.com/media/9b3f8d_83289e8eae0e47688ddeed53f859a5e0~mv2.png/v1/fill/w_2500,h_2366,al_c/9b3f8d_83289e8eae0e47688ddeed53f859a5e0~mv2.png",
+  "jsonld": [],
+  "text": "BURN ZONE: SMALL GROUP STRENGTH\nSTRENGTH\nBY DESIGN.\nProgressive training blocks. Serious strength work. High-intensity. Heavy lifting.\nWaves capped at 10 members for maximum accountability. Train with intent.\nAPPLY NOW\nWHAT MAKES\nBURN\nZONE\nDIFFERENT\nCOMMITMENT-BASED\nResults require consistency. We don't do drop-ins; we do transformations.\nSTRUCTURED PROGRESSION\nElite-level training phases that evolve as you do. Calculated programming.\nSTRENGTH & MUSCLE FOCUSED\nProgressive programming built around lifting heavier, building muscle, and moving with power.\nCOACHING & ACCOUNTABILITY\nSmall group dynamics with expert guidance and metric tracking.\nBURN ZONE\nBURN ZONE\nBURN ZONE\nBURN ZONE\n✔ Next-level track for committed lifters\n✔ Structured strength and HIIT programming\n✔ Small-group coaching focused on power and muscle\n✔ Designed for people ready to train with intent\n8 WEEK BURN ZONE:\nRESULTS GET SERIOUS\nSERIOUS STRENGTH. SERIOUS CONDITIONING. SERIOUS CHANGE.\nTHE TERMS\nEntry closes once waves are filled\nNo mid-wave admissions permitted\n​\nCORE OBJECTIVES\nBuild lean, powerful muscle\nIncrease strength and work capacity\nTrain like an athlete, not a casual gym-goer\n​\nTRAINING SLOTS\nMorning: M/W/F 7AM\n|\nT/TH 7:30 & 8:30AM\nEvening: M/W 7:15PM\n​\nINVESTMENT\n$20/SESSION: 1 Sessions\n$160/MONTH: 8 Monthly Sessions\n$220/MONTH: Unlimited Sessions + Free Burn Zone T-Shirt\n​\n​\nTHE PACKAGE\nMonthly 3D Body Scan\nProgressive Metabolic Programming\nDaily Accountability Checks\nCustom Nutritional Strategy\n​​\nAPPLY NOW\nBurn Zone registration is strictly limited to protect coaching intensity. Each application is reviewed. If you are not ready to put in the work and train with intent, please don't apply at this time. Are you ready?\nSIGN UP\nNot Ready to commit? Try a single session for $20.\nBOOK  A SESSION\nDo you have questions? Send an email.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/3d-body-scan": {
+  "title": "3D Body Scan | NuLife Fitness Camp",
+  "description": "See the NuLife Fitness Camp class schedule in Cleveland: bootcamp, cycling, strength and livestream classes. Book your spot and get started.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "STYKU 3D BODY SCAN & ASSESSMENT SERVICES\nNuLife has always been more than just a workout class! NuLife is a highly reputable WEIGHT MANAGEMENT facility, that has always focused on helping its members experience lasting lifestyle changes. NuLife has added  STYKU 3D BODY SCAN & ASSESSMENT SERVICES to its list of offerings!\nStyku, the revolutionary body scanner that customizes your health and fitness experience like never before.​Say goodbye to only measuring weight and body fat and hello to accurate body scans that give you a comprehensive 360-degree picture of your body. You will see a 3D image that tracks your body shape and provides precise body composition results. Prepare to be amazed as you receive a personalized report with detailed measurements, weight, inches, body fat percentage, and more!​ This will be a standalone service that can be purchased without being a member.\nSCHEDULE SCAN TODAY!\nStay in the know\nJoin our email list and get updated information on NuLife's 3D Body Scans\nFirst name\nEnter your email here\nLast name\nThank you for joining!\nSign Up"
+ },
+ "/join-nulife": {
+  "title": "Join NuLife Fitness Camp | Gym Memberships Cleveland",
+  "description": "Join NuLife Fitness Camp in Cleveland for bootcamp, cycling, strength training, livestream workouts, and wellness-focused fitness memberships.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "Start Your\nNuLife\nTransformation Today\nJoin Cleveland’s most results-driven fitness program with a system built for real change\nSTART YOUR JOURNEY\nVIEW SCHEDULE\nWHAT YOU'RE JOINING\n✔ High-energy bootcamp, strength, and cycling\n✔ Accountability with real weigh-ins\n✔ Proven system for real results\n✔ Community that pushes you forward\nHOW IT WORKS\nStart your NuLife journey\n1.\nCreate your\nmember account\n2.\nComplete a quick health questionnaire\n3.\nChoose your membership\n4.\nBook your first class\nSTART YOUR JOURNEY\nStart your NuLife journey in under 5 minutes.\nReturning to\nNuLife\n?\nIf you were previously a member, log in to your existing ac\ncount and purchase a new membership to reactivate your account.\nREJOIN\nWHY THE NULIFE SYSTEM WORKS\nNuLife isn’t just a gym, it’s a structured system designed to help you see real results. From guided workouts and strength training to built-in accountability and community support, everything is designed to keep you consistent and progressing. With a combination of proven training methods, nutrition guidance, and a results-driven environment, you’re not left guessing, you’re following a system that’s built to work.\nBootcamp\nHigh-energy group training designed to burn fat and build strength.\nLivestream\nNo gym? No problem. Train live from home with real coaching, real intensity, and real results.\nStrength\nLift heavier. Get stronger. See results. Strength training that pushes you every session.\nCycling\nTurn it up. Ride it out. High-energy cycling driven by hip hop and nonstop intensity.\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nNot ready to commit? Try a\nFREE DAY CLASS PASS\nfirst."
+ },
+ "/personal-training": {
+  "title": "Personal Training | NuLife Fitness Camp",
+  "description": "",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "TRAIN WITH JEVON\nPersonal Training, Nutrition & Welness\nContact Jevon\nPersonal Training: Arvell\nTRAIN WITH COACH LO\nContact Coach Lo"
+ },
+ "/free-day-pass": {
+  "title": "Free Day Pass | NuLife Fitness Camp",
+  "description": "",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": ""
+ },
+ "/gym-rules": {
+  "title": "Gym Rules | NuLife Fitness Camp",
+  "description": "",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "NuLife Fitness Camp\nGym Rules & Code of Conduct\nTo maintain a safe, respectful, and result-focused training environment, all members agree with the following:\nRespect & Community\nTreat all members, guests, and staff with respect.\nHarassment, discrimination, threatening behavior, or intimidation will not be tolerated.\nKeep language and behavior appropriate for a shared fitness environment.\nSafety First\nUse equipment only as intended and train within your personal limits.\nFollow all posted safety instructions and staff guidance.\nIf you are unsure how to use equipment, ask for assistance during staffed hours.\nDo not attempt unsafe lifting or high-risk movements without proper safety measures.\nEquipment & Facility Care\nRe-rack weights and return all equipment to its designated area after use.\nWipe down equipment after using and dispose of trash properly.\nReport damaged equipment or hazards to staff immediately.\nDo not drop or misuse equipment in a way that may cause damage or injury.\n​\nAccess & Security\nEntry is for active members only.\nDo not share access codes, key fobs, or allow non-members to enter the facility (“no tailgating”).\nDo not prop open doors or bypass security procedures.\nGuests are only permitted in accordance with NuLife policies and are not allowed during unstaffed hours unless authorized.\nConduct During Training\nBe mindful of others and share equipment respectfully during busy times.\nKeep personal items out of walkways and training areas.\nPhotography or video recording must respect the privacy of other members.\n​\nCleanliness & Hygiene\nWear appropriate workout attire and closed-toe athletic shoes.\nUse towels as needed and maintain personal hygiene.\nClean up after yourself in all areas of the facility.\n​\nPolicy Enforcement\nNuLife Fitness Camp reserves the right to suspend or terminate membership for violations of these rules, including but not limited to unsafe behavior, harassment, property damage, or unauthorized access.\n​\nBy participating at NuLife Fitness Camp, members agree to uphold these standards to protect the community and facility.\nNuLife Fitness Camp Management Team\n​\nEffective Date: February 2026 | Policies subject to change without prior notice.\n© 2026 NuLife Fitness Center, Inc. All rights reserved.\nThis document is the property of NuLife Fitness Camp and may not be reproduced, distributed, or shared without written permission.\nNuLife Gym Rules of Conduct.pdf"
+ },
+ "/special-events": {
+  "title": "Special Events | NuLife Fitness Camp",
+  "description": "",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "Special Events: Events\nNo events at the moment"
+ },
+ "/shop": {
+  "title": "Shop | NuLife Fitness Camp",
+  "description": "Shop NuLife Fit Gear: workout apparel, hoodies, tees and accessories from NuLife Fitness Camp in Cleveland. Look good in and out of the gym.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "SHOP NULIFE FIT GEAR\nLook good in and out of the Gym!\nShop: Headliner\nQuick View\nRestock Alert!\nNuLife is Cleveland Hoodie\nPrice\n$40.00\nAdd to Cart\nQuick View\nFeatured\nNuLife 20 Year Anniversary Tee\nPrice\n$25.00\nAdd to Cart\nQuick View\nPre Order Today\nNuLife Est 2006 Shirt\nRegular Price\n$24.99\nSale Price\n$20.00\nAdd to Cart\nQuick View\nRestock Alert!\nWaist Snatcher\nRegular Price\n$60.00\nSale Price\n$55.00\nAdd to Cart\nQuick View\nRestocked\nMidnight Stallion\nRegular Price\n$74.99\nSale Price\n$39.99\nAdd to Cart\nQuick View\nMake A Statement\nPurpose In Pink\nRegular Price\n$65.99\nSale Price\n$33.00\nAdd to Cart\nQuick View\nCute with a Jean Jacket!\nOh Nikki Tank Set\nRegular Price\n$64.99\nSale Price\n$26.00\nAdd to Cart\nQuick View\nClearance Sale\nHey Jessie Set\nRegular Price\n$25.00\nSale Price\n$17.50\nAdd to Cart\nQuick View\nBest Seller\nArmy Girl Strong Set- Now Available in XL\nRegular Price\n$74.99\nSale Price\n$37.50\nAdd to Cart\nQuick View\nRuns Small\nTrack Star Camo Set\nRegular Price\n$51.99\nSale Price\n$16.99\nAdd to Cart\nQuick View\nRuns Small\nStripe Me Down Bra Set\nRegular Price\n$64.99\nSale Price\n$45.49\nAdd to Cart\nQuick View\nClearance Sale\nSummer Me\nRegular Price\n$30.00\nSale Price\n$21.00\nAdd to Cart\nLoad More\nShop: Stores\nQuick View\nRestock Alert!\nNuLife is Cleveland Hoodie\nPrice\n$40.00\nQuick View\nFeatured\nNuLife 20 Year Anniversary Tee\nPrice\n$25.00\nQuick View\nPre Order Today\nNuLife Est 2006 Shirt\nRegular Price\n$24.99\nSale Price\n$20.00\nQuick View\nBack In Stock\nNuLife Head Scarf\nRegular Price\n$15.00\nSale Price\n$10.50\nQuick View\nNuLife Rally Towel\nRegular Price\n$10.00\nSale Price\n$7.00\nQuick View\nNuLife Basic Logo Tee\nRegular Price\n$25.00\nSale Price\n$17.50\nQuick View\nNew Item Alert\nThey'll Never Know Hat\nRegular Price\n$84.99\nSale Price\n$40.80\nQuick View\nRestocked\nMidnight Stallion\nRegular Price\n$74.99\nSale Price\n$39.99\nQuick View\nRestock Alert!\nWaist Snatcher\nRegular Price\n$60.00\nSale Price\n$55.00\nQuick View\nNew Item Alert\n24 Ounce Water Bottle\nPrice\n$14.99\nQuick View\nNow On Sale\nMy Gym Bag\nRegular Price\n$29.95\nSale Price\n$20.97\nQuick View\nMy Gym Shirt- Tank\nRegular Price\n$19.99\nSale Price\n$13.99\nQuick View\nClearance Sale\nHey Jessie Set\nRegular Price\n$25.00\nSale Price\n$17.50\nQuick View\nGreat Stretch\nJohhny Appleseed Set\nRegular Price\n$50.99\nSale Price\n$35.69\nQuick View\nNew Arrival\nPlay Date Set - 1 Set Left (Med Top/Large Bottom)\nOut of stock\nQuick View\nNew Arrival\nLong Sleeve Camo Cutie\nOut of stock\nStart Your\nNuLife\nToday!\nTake the first step toward real results with a community that keeps you accountable and workouts that push you forward. Whether you’re just getting started or ready to level up, NuLife gives you the structure, support, and energy to reach your goals and stay consistent.\nStart Now\nTry your first class for just $8. No pressure. Just results."
+ },
+ "/privacy-policy": {
+  "title": "Privacy Policy | NuLife Fitness Camp",
+  "description": "Read the NuLife Fitness Camp privacy policy to learn how we collect, use and protect your personal information on our website and apps.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": ""
+ },
+ "/website-terms-conditions": {
+  "title": "Website Terms & Conditions | NuLife Fitness Camp",
+  "description": "The terms and conditions for using the NuLife Fitness Camp website, online store, bookings and member services.",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": ""
+ },
+ "/blog": {
+  "title": "NuLife Fitness Camp",
+  "description": "",
+  "ogImage": "https://static.wixstatic.com/media/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/fd3c8b_1166f8a44ac548c5b4f15048baa86542%7Emv2.jpg",
+  "jsonld": [],
+  "text": "NuLife Fitness Camp"
+ }
+}

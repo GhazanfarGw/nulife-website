@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { pageSeo } from '../lib/content';
+const s = await pageSeo('about-us');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="about" image="/img/trainers2.webp">
+ <PageHero image="/img/trainers2.webp" crumb="About NuLife" title="More than a gym. A transformation experience." text="Since 2006, NuLife has helped thousands of members on Waterloo Road lose weight, build strength and completely change their lifestyle." />
+ <section class="nl-sec"><div class="nl-wrap nl-split">
+  <div><p class="nl-kick">Our story</p><h2 class="nl-h2 nlr" style="margin-bottom:20px">Built from pain into purpose</h2>
+   <p class="nlr">NuLife Fitness Camp was founded by Cleveland native Miesha Wilson, who found healing and discipline through health and wellness. What started as a personal transformation became a passion for helping others reclaim their lives.</p>
+   <p class="nlr">Today NuLife is a group fitness and weight management facility known for high-energy bootcamp workouts, indoor cycling, strength training and step classes. What sets it apart is the accountability, community and care.</p>
+   <p class="nlr">Miesha also founded Juicy Vegan, the plant-based restaurant next door, plus NuLife Charities and NuLife University, which bring wellness education and fitness certifications to young people in underserved communities.</p></div>
+  <img class="nlr" src="/img/c-miesha.webp" alt="Miesha Wilson, founder of NuLife Fitness Camp" loading="lazy" decoding="async">
+ </div></section>
+ <section class="nl-sec cr"><div class="nl-wrap">
+  <p class="nl-kick">This isn't your typical gym</p><h2 class="nl-h2 nlr">NuLife isn't for everyone. And that's the point.</h2>
+  <div class="nl-split" style="margin-top:40px;align-items:start">
+   <div><h3 style="font-size:20px;margin-bottom:14px">This is for you if:</h3><ul class="nl-tick"><li>You've tried gyms before but never stayed consistent</li><li>You want structure instead of guessing what to do</li><li>You're ready to lose weight and build strength</li><li>You want accountability, not just access</li><li>You're tired of starting over</li></ul></div>
+   <div><h3 style="font-size:20px;margin-bottom:14px">What you won't find here:</h3><ul class="nl-tick"><li>No wandering around wondering what to do next</li><li>No quick fixes or crash programs</li><li>No pressure to be perfect</li><li>Just a clear system, real coaching, and people pushing toward the same goal</li></ul></div>
+  </div>
+ </div></section>
+ <section class="nl-sec dk"><div class="nl-wrap">
+  <p class="nl-kick">Why NuLife works</p><h2 class="nl-h2 nlr">People don't just start. They stay.</h2>
+  <div class="nl-cards3">
+   <div class="nl-cbx nlr"><span class="n">01</span><h3>Accountability</h3><p>You're not doing this alone. We track progress, check in regularly and make sure you stay on track.</p></div>
+   <div class="nl-cbx nlr d1"><span class="n">02</span><h3>Results</h3><p>Every session has a purpose: strength, cardio and conditioning. No guessing. No wasted time.</p></div>
+   <div class="nl-cbx nlr d2"><span class="n">03</span><h3>Nutrition</h3><p>You don't need a complicated diet. Real food and sustainable habits that support your goals.</p></div>
+   <div class="nl-cbx nlr d3"><span class="n">04</span><h3>Community</h3><p>You're surrounded by people working toward the same goal. That energy keeps you showing up.</p></div>
+  </div>
+ </div></section>
+ <section class="nl-sec"><div class="nl-wrap"><Cta /></div></section>
+</Base>

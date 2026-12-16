@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { reader, pageSeo } from '../lib/content';
+const s = await pageSeo('schedules');
+const sc = (await reader.singletons.schedule.read())!;
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="schedule">
+ <PageHero image="/img/nucamp-home.webp" crumb="Class schedule" title="Book your class" text={sc.intro} />
+ <section class="nl-sec"><div class="nl-wrap">
+  <div class="nl-chead" style="margin-bottom:0"><div><p class="nl-kick">Live schedule</p><h2 class="nl-h2">This week's classes</h2></div><a class="nl-pill dk" href={sc.bookUrl} target="_blank" rel="noopener">Book online <i>→</i></a></div>
+  <iframe id="gmiframe" class="nl-cal gmiframe" src={sc.calendarUrl} title="NuLife class calendar"></iframe>
+  <script is:inline src="https://nulifefitness.gymmasteronline.com/portal/static/js/hostpage.js"></script>
+  <p style="margin-top:16px;color:#6f6a6a;font-size:14px">Classes and times change week to week. Booking opens in the NuLife member portal. <a href="/free-day-pass" style="text-decoration:underline">New here? Get a free day pass.</a></p>
+ </div></section>
+</Base>

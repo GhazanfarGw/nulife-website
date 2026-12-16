@@ -1,0 +1,40 @@
+{
+  "title": "Strength Training",
+  "order": 2,
+  "cardImage": "/img/strength3.webp",
+  "sideImage": "/img/nulife6.webp",
+  "short": "Lift heavier. Get stronger. See results.",
+  "headline": "Cleveland strength training that builds real results",
+  "intro": [
+    "Strength training at NuLife is built around structure, progression and real accountability. Every session is designed to help you build muscle, improve performance and stay consistent.",
+    "We offer both group and personal training. Most people don't see results because they don't follow a plan. At NuLife, every session is structured with purpose."
+  ],
+  "highlights": [
+    "Guided workouts focused on proper form",
+    "Compound lifts + functional movements",
+    "Personal training available"
+  ],
+  "forTitle": "What to expect",
+  "forList": [
+    "Guided strength workouts focused on proper form and steady progression",
+    "A mix of compound lifts and functional movements",
+    "Hands-on coaching to keep you moving safely",
+    "Scalable workouts that meet you at your level"
+  ],
+  "whatTitle": "Who it's for",
+  "whatText": "Strength training at NuLife isn't just for experienced lifters. It's for anyone who wants to get stronger, feel better and build a body that holds up in real life.",
+  "priceNote": "Strength training is included in the NuYou Special ($70/mo). Ask about personal training.",
+  "classes": [
+    "Weight Works",
+    "Burn Zone Training"
+  ],
+  "cta": {
+    "label": "See pricing",
+    "url": "/membership-options"
+  },
+  "seo": {
+    "title": "Strength Training Cleveland | Group Fitness & Coaching",
+    "description": "Build strength, endurance, and confidence with NuLife Fitness Camp strength training classes in Cleveland featuring guided workouts and scalable coaching for all levels.",
+    "jsonld": "{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Service\",\n \"name\": \"Strength Training Classes\",\n \"serviceType\": \"Group Strength Training\",\n \"provider\": {\n  \"@type\": \"Gym\",\n  \"name\": \"NuLife Fitness Camp\",\n  \"url\": \"https://www.nulifefitnesscamp.com\"\n },\n \"areaServed\": {\n  \"@type\": \"City\",\n  \"name\": \"Cleveland\"\n },\n \"description\": \"NuLife Fitness Camp offers group strength training classes in Cleveland focused on functional fitness, endurance, accountability, and scalable coaching for all experience levels.\",\n \"url\": \"https://www.nulifefitnesscamp.com/strength-training\",\n \"offers\": {\n  \"@type\": \"Offer\",\n  \"availability\": \"https://schema.org/InStock\",\n  \"priceCurrency\": \"USD\"\n }\n}"
+  }
+}

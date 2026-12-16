@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { list, pageSeo } from '../lib/content';
+const s = await pageSeo('programs');
+const programs = await list('programs');
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="programs">
+ <PageHero image="/img/livestream2.webp" crumb="Programs" title="Find the training that fits you" text="Bootcamp, strength, hip hop cycling, Burn Zone, livestream classes and 24/7 access, all under one roof on Waterloo Road." />
+ <section class="nl-sec"><div class="nl-wrap"><div class="nl-plist">{programs.map((p) => <a class="nl-plink nlr" href={`/${p.slug}`}><img src={p.entry.cardImage!} alt="" loading="lazy" decoding="async"><div><h3>{p.entry.title}</h3><p>{p.entry.short}</p></div></a>)}</div></div></section>
+ <section class="nl-sec cr"><div class="nl-wrap"><Cta /></div></section>
+</Base>

@@ -1,0 +1,121 @@
+Old URL (www.nulifefitnesscamp.com),After launch,Rule
+/28-day-challenge,/28-day-transformation-challenge,"Existing Wix redirect, flattened to one hop"
+/28-day-challenge-new,/28-day-transformation-challenge,"Existing Wix redirect, flattened to one hop"
+/28-day-upload-new,https://members.nulifefitnesscamp.com/28-day-upload,"Existing Wix redirect, flattened to one hop"
+/60-day-challene-uploads,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/60-day-challenge-uploads,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/60-day-upload-new,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/60daychallenge,/60-day-transformation-challenge,"Existing Wix redirect, flattened to one hop"
+/about-us-new,/about-us,"Existing Wix redirect, flattened to one hop"
+/blank,/schedules,"Existing Wix redirect, flattened to one hop"
+/challenges-new,/challenges,"Existing Wix redirect, flattened to one hop"
+/coming-soon-03,/burn-zone,"Existing Wix redirect, flattened to one hop"
+/contact-us-new,/contact-us,"Existing Wix redirect, flattened to one hop"
+/copy-of-28-day-challenge,/28-day-transformation-challenge,"Existing Wix redirect, flattened to one hop"
+/copy-of-28-day-challenge-rebuild,/60-day-transformation-challenge,"Existing Wix redirect, flattened to one hop"
+/copy-of-28-day-upload-challenge-photo,https://members.nulifefitnesscamp.com/28-day-upload,"Existing Wix redirect, flattened to one hop"
+/copy-of-28-day-upload-challenge-photo-1,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/copy-of-about-rebuild,/fitness-classes-cleveland,"Existing Wix redirect, flattened to one hop"
+/copy-of-about-rebuild-1,/24-hour-gym-cleveland,"Existing Wix redirect, flattened to one hop"
+/copy-of-all-classes-rebuild,/bootcamp-classes-cleveland,"Existing Wix redirect, flattened to one hop"
+/copy-of-bootcamp-rebuild,/indoor-cycling-cleveland,"Existing Wix redirect, flattened to one hop"
+/copy-of-bootcamp-rebuild-1,/online-fitness-classes,"Existing Wix redirect, flattened to one hop"
+/copy-of-challenges,/challenges,"Existing Wix redirect, flattened to one hop"
+/copy-of-contact-us,/contact-us,"Existing Wix redirect, flattened to one hop"
+/copy-of-cyclying-rebuild,/strength-training-cleveland,"Existing Wix redirect, flattened to one hop"
+/copy-of-events-calendar,/,"Existing Wix redirect, flattened to one hop"
+/copy-of-f-a-q,/faq,"Existing Wix redirect, flattened to one hop"
+/copy-of-home,/,"Existing Wix redirect, flattened to one hop"
+/copy-of-home-rebuild,/about-us,"Existing Wix redirect, flattened to one hop"
+/copy-of-january-2022-challenge-media,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/copy-of-join,/join-nulife,"Existing Wix redirect, flattened to one hop"
+/copy-of-pricing,/membership-options,"Existing Wix redirect, flattened to one hop"
+/faq-new,/faq,"Existing Wix redirect, flattened to one hop"
+/home,/,"Existing Wix redirect, flattened to one hop"
+/jan-23-challenge-media,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/join,/join-nulife,"Existing Wix redirect, flattened to one hop"
+/sept-22-challenge-media,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/sept-23-challenge-media,https://members.nulifefitnesscamp.com/60-day-upload,"Existing Wix redirect, flattened to one hop"
+/team-4,/special-events,"Existing Wix redirect, flattened to one hop"
+/upload-challenge-photos,https://members.nulifefitnesscamp.com/28-day-upload,"Existing Wix redirect, flattened to one hop"
+/old-join-nulife,/join-nulife,Retired or duplicate page
+/joinold,/join-nulife,Retired or duplicate page
+/old-membership-options,/membership-options,Retired or duplicate page
+/old-home,/,Retired or duplicate page
+/old-28-day-challenge,/28-day-transformation-challenge,Retired or duplicate page
+/247-gym-access,/24-hour-gym-cleveland,Retired or duplicate page
+/24-7-access,/24-hour-gym-cleveland,Retired or duplicate page
+/testing-code-for-class-calendar,/schedules,Retired or duplicate page
+/reference-page,/,Retired or duplicate page
+/challenges-1,/challenges,Retired or duplicate page
+/loyalty,/,Retired or duplicate page
+/nulife-covid-19,/faq,Retired or duplicate page
+/instagram,/,Retired or duplicate page
+/app-download,/join-nulife,Retired or duplicate page
+/cruisedetails,/special-events,Retired or duplicate page
+/fundraiser-details,/special-events,Retired or duplicate page
+/step-101-challenge,/challenges,Retired or duplicate page
+/inquiry-services-page,/contact-us,Retired or duplicate page
+/events-calendar,/special-events,Retired or duplicate page
+/nulife-fit-gear,/shop,Retired or duplicate page
+/event-details/:slug,/special-events,Retired or duplicate page
+/account/:path*,https://members.nulifefitnesscamp.com/account/:path*,"Stays on Wix (members subdomain, same path)"
+/members-area/:path*,https://members.nulifefitnesscamp.com/members-area/:path*,"Stays on Wix (members subdomain, same path)"
+/profile/:path*,https://members.nulifefitnesscamp.com/profile/:path*,"Stays on Wix (members subdomain, same path)"
+/product-page/:path*,https://members.nulifefitnesscamp.com/product-page/:path*,"Stays on Wix (members subdomain, same path)"
+/category/:path*,https://members.nulifefitnesscamp.com/category/:path*,"Stays on Wix (members subdomain, same path)"
+/cart,https://members.nulifefitnesscamp.com/cart,"Stays on Wix (members subdomain, same path)"
+/cart-page,https://members.nulifefitnesscamp.com/cart-page,"Stays on Wix (members subdomain, same path)"
+/checkout/:path*,https://members.nulifefitnesscamp.com/checkout/:path*,"Stays on Wix (members subdomain, same path)"
+/thank-you-page/:path*,https://members.nulifefitnesscamp.com/thank-you-page/:path*,"Stays on Wix (members subdomain, same path)"
+/book-online,https://members.nulifefitnesscamp.com/book-online,"Stays on Wix (members subdomain, same path)"
+/service-page/:path*,https://members.nulifefitnesscamp.com/service-page/:path*,"Stays on Wix (members subdomain, same path)"
+/booking-calendar/:path*,https://members.nulifefitnesscamp.com/booking-calendar/:path*,"Stays on Wix (members subdomain, same path)"
+/booking-form/:path*,https://members.nulifefitnesscamp.com/booking-form/:path*,"Stays on Wix (members subdomain, same path)"
+/nulifetv,https://members.nulifefitnesscamp.com/nulifetv,"Stays on Wix (members subdomain, same path)"
+/nulife-monthly-tv,https://members.nulifefitnesscamp.com/nulife-monthly-tv,"Stays on Wix (members subdomain, same path)"
+/nulifetv-f-a-q,https://members.nulifefitnesscamp.com/nulifetv-f-a-q,"Stays on Wix (members subdomain, same path)"
+/the-body-collection,https://members.nulifefitnesscamp.com/the-body-collection,"Stays on Wix (members subdomain, same path)"
+/28-day-upload,https://members.nulifefitnesscamp.com/28-day-upload,"Stays on Wix (members subdomain, same path)"
+/60-day-upload,https://members.nulifefitnesscamp.com/60-day-upload,"Stays on Wix (members subdomain, same path)"
+/28-day-uploads,https://members.nulifefitnesscamp.com/28-day-uploads,"Stays on Wix (members subdomain, same path)"
+/ebooks,https://members.nulifefitnesscamp.com/ebooks,"Stays on Wix (members subdomain, same path)"
+/post/:path*,https://members.nulifefitnesscamp.com/post/:path*,"Stays on Wix (members subdomain, same path)"
+/meal-sheet,https://members.nulifefitnesscamp.com/meal-sheet,"Stays on Wix (members subdomain, same path)"
+/privacy-policy,https://members.nulifefitnesscamp.com/privacy-policy,"Stays on Wix (members subdomain, same path)"
+/website-terms-conditions,https://members.nulifefitnesscamp.com/website-terms-conditions,"Stays on Wix (members subdomain, same path)"
+/_files/:path*,https://members.nulifefitnesscamp.com/_files/:path*,"Stays on Wix (members subdomain, same path)"
+/challenge-page/:path*,https://members.nulifefitnesscamp.com/challenge-page/:path*,"Stays on Wix (members subdomain, same path)"
+/pricing-plans/:path*,https://members.nulifefitnesscamp.com/pricing-plans/:path*,"Stays on Wix (members subdomain, same path)"
+/plans-pricing,https://members.nulifefitnesscamp.com/plans-pricing,"Stays on Wix (members subdomain, same path)"
+/event-details/:slug/form,https://members.nulifefitnesscamp.com/event-details/:slug/form,"Stays on Wix (members subdomain, same path)"
+/event-info/:path*,https://members.nulifefitnesscamp.com/event-info/:path*,"Stays on Wix (members subdomain, same path)"
+/,/,"Same URL, new design (no redirect)"
+/about-us,/about-us,"Same URL, new design (no redirect)"
+/contact-us,/contact-us,"Same URL, new design (no redirect)"
+/faq,/faq,"Same URL, new design (no redirect)"
+/membership-options,/membership-options,"Same URL, new design (no redirect)"
+/schedules,/schedules,"Same URL, new design (no redirect)"
+/fitness-classes-cleveland,/fitness-classes-cleveland,"Same URL, new design (no redirect)"
+/bootcamp-classes-cleveland,/bootcamp-classes-cleveland,"Same URL, new design (no redirect)"
+/indoor-cycling-cleveland,/indoor-cycling-cleveland,"Same URL, new design (no redirect)"
+/strength-training-cleveland,/strength-training-cleveland,"Same URL, new design (no redirect)"
+/24-hour-gym-cleveland,/24-hour-gym-cleveland,"Same URL, new design (no redirect)"
+/online-fitness-classes,/online-fitness-classes,"Same URL, new design (no redirect)"
+/challenges,/challenges,"Same URL, new design (no redirect)"
+/28-day-transformation-challenge,/28-day-transformation-challenge,"Same URL, new design (no redirect)"
+/60-day-transformation-challenge,/60-day-transformation-challenge,"Same URL, new design (no redirect)"
+/burn-zone,/burn-zone,"Same URL, new design (no redirect)"
+/3d-body-scan,/3d-body-scan,"Same URL, new design (no redirect)"
+/join-nulife,/join-nulife,"Same URL, new design (no redirect)"
+/personal-training,/personal-training,"Same URL, new design (no redirect)"
+/free-day-pass,/free-day-pass,"Same URL, new design (no redirect)"
+/gym-rules,/gym-rules,"Same URL, new design (no redirect)"
+/special-events,/special-events,"Same URL, new design (no redirect)"
+/shop,/shop,"Same URL, new design (no redirect)"
+/blog,/blog,"Same URL, new design (no redirect)"
+/programs,/programs,New page
+/coaches,/coaches,New page
+/blog/:slug,/blog/:slug,New page
+/keystatic,/keystatic,New page
+/api/contact,/api/contact,New page

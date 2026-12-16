@@ -1,0 +1,8 @@
+---
+interface Props { image?: string; crumb?: string; title: string; text?: string; short?: boolean }
+const { image, crumb, title, text, short } = Astro.props;
+---
+<section class="nl-ph" style={short ? 'min-height:44vh' : ''}>
+  {image && <img src={image} alt="" fetchpriority="high">}
+  <div class="nl-wrap">{crumb && <p class="nl-crumb" set:html={crumb} />}<h1>{title}</h1>{text && <p>{text}</p>}<slot /></div>
+</section>

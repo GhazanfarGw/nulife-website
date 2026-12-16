@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { reader, pageSeo } from '../lib/content';
+const s = await pageSeo('contact-us');
+const site = (await reader.singletons.site.read())!;
+---
+<Base title={s.title} description={s.description} jsonld={s.jsonld} nav="contact" image="/img/strength.webp">
+ <PageHero image="/img/strength.webp" crumb="Contact" title="Ready to join? Come see the gym." text="Still have questions? Give us a call or stop by today." />
+ <section class="nl-sec"><div class="nl-wrap nl-split" style="align-items:start">
+  <div class="nl-info">
+   <div><h4>Address</h4><p>{site.address1}<br>{site.address2}</p></div>
+   <div><h4>Phone</h4><a href={`tel:${site.phoneHref}`}>{site.phone}</a></div>
+   <div><h4>Email</h4><a href={`mailto:${site.email}`}>{site.email}</a></div>
+   <div><h4>Staffed hours</h4><p style="font-size:15px" set:html={site.hours.replace(/\n/g, '<br>') + '<br><span style="color:#6f6a6a">Members with 24/7 access can train any time.</span>'} /></div>
+   <div><a class="nl-pill dk" href={site.mapsUrl} target="_blank" rel="noopener">Get directions <i>→</i></a></div>
+  </div>
+  <form class="nl-form" data-contact novalidate aria-label="Contact NuLife">
+   <label>First name*<input name="firstName" required autocomplete="given-name"></label>
+   <label>Last name<input name="lastName" autocomplete="family-name"></label>
+   <label>Email*<input name="email" type="email" required autocomplete="email"></label>
+   <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+   <label class="full">Interested in<select name="interest"><option>Bootcamp / NuYou membership</option><option>Hip Hop Cycling</option><option>Burn Zone</option><option>Livestream / NuLife TV</option><option>Personal training</option><option>3D Body Scan</option><option>Something else</option></select></label>
+   <label class="full">Message<textarea name="message" rows="4"></textarea></label>
+   <label class="hp" aria-hidden="true">Leave empty<input name="website" tabindex="-1" autocomplete="off"></label>
+   <button class="nl-pill dk full" type="submit" style="justify-content:space-between">Send message <i>→</i></button>
+   <p class="nl-fmsg" role="status" aria-live="polite"></p>
+  </form>
+ </div></section>
+</Base>

@@ -1,0 +1,40 @@
+{
+  "title": "Livestream",
+  "order": 5,
+  "cardImage": "/img/livestream.webp",
+  "sideImage": "/img/livestream1.webp",
+  "short": "No gym? No problem. Train live from home with real coaching.",
+  "headline": "Train live from home. Real work. Real results.",
+  "intro": [
+    "Train with NuLife coaches in real time from home, the gym or on the go. Stay consistent, stay accountable and keep making progress, no matter where you are.",
+    "You log in, follow along in real time and get guided through a full workout. Even from home, you're part of something."
+  ],
+  "highlights": [
+    "Live, coach-led workouts anywhere",
+    "Minimal equipment options",
+    "NuLife TV on demand too"
+  ],
+  "forTitle": "What you get",
+  "forList": [
+    "Live, coach-led workouts you can follow anywhere",
+    "Structured programming (no guesswork)",
+    "Workouts for all fitness levels",
+    "Flexible access when you can't make it in person"
+  ],
+  "whatTitle": "Why it works",
+  "whatText": "Most people fall off because life gets in the way. Livestream removes the barrier of getting to the gym but keeps the structure, coaching and accountability that drive results.",
+  "priceNote": "NuLife Live: $39.99/mo ($19.99 for the first 60 days). NuLife TV on demand: $19.99/mo.",
+  "classes": [
+    "Virtual Class",
+    "Virtual Cycling Waterloo"
+  ],
+  "cta": {
+    "label": "Start streaming",
+    "url": "https://nulifefitness.gymmasteronline.com/portal/membership/07b1a4b877a16ffeac521d0b38a0e33b"
+  },
+  "seo": {
+    "title": "Livestream Fitness Classes | NuLife TV Online Workouts",
+    "description": "Stream live and on-demand NuLife Fitness Camp workouts from anywhere with bootcamp, strength, HIIT, cycling, and cardio classes online.",
+    "jsonld": "{\n \"@context\": \"https://schema.org\",\n \"@type\": \"Service\",\n \"name\": \"NuLife TV Livestream Fitness Classes\",\n \"serviceType\": \"Online Fitness Classes\",\n \"provider\": {\n  \"@type\": \"Gym\",\n  \"name\": \"NuLife Fitness Camp\",\n  \"url\": \"https://www.nulifefitnesscamp.com\"\n },\n \"description\": \"NuLife TV offers livestream and on-demand online fitness classes including cardio, HIIT, strength training, cycling, and bootcamp workouts accessible from anywhere.\",\n \"url\": \"https://www.nulifefitnesscamp.com/nulifetv\",\n \"offers\": [\n  {\n   \"@type\": \"Offer\",\n   \"name\": \"Monthly NuLife TV Subscription\",\n   \"price\": \"19.99\",\n   \"priceCurrency\": \"USD\",\n   \"availability\": \"https://schema.org/InStock\"\n  },\n  {\n   \"@type\": \"Offer\",\n   \"name\": \"Weekly NuLife TV Pass\",\n   \"price\": \"9.99\",\n   \"priceCurrency\": \"USD\",\n   \"availability\": \"https://schema.org/InStock\"\n  }\n ]\n}"
+  }
+}

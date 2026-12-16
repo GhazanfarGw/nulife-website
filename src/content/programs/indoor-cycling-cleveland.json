@@ -1,0 +1,40 @@
+{
+  "title": "Hip Hop Cycling",
+  "order": 3,
+  "cardImage": "/img/cycling.webp",
+  "sideImage": "/img/cyc-2.webp",
+  "short": "Turn it up. Ride it out. High-energy cycling driven by hip hop.",
+  "headline": "Hip hop cycling in the NuLife Cycling Studio",
+  "intro": [
+    "Turn it up. Ride it out. NuLife's cycling classes are high-energy rides driven by hip hop and nonstop intensity.",
+    "Drop in or join us at the NuLife Cycling Studio. Can't make it in? Live virtual cycling classes run alongside the studio rides."
+  ],
+  "highlights": [
+    "Unlimited cycling membership",
+    "Infrared sauna access",
+    "Live virtual rides too"
+  ],
+  "forTitle": "Cycling membership includes",
+  "forList": [
+    "Unlimited Hip Hop Cycling classes",
+    "Infrared sauna access",
+    "Locker rooms & showers",
+    "Live virtual cycling options"
+  ],
+  "whatTitle": "Who teaches it",
+  "whatText": "Rides are led by NuLife coaches including Jarrett Davis, Kianna Coggins and Miesha Wilson, with early-morning, weekend and evening rides through the week.",
+  "priceNote": "Unlimited cycling: $70/mo (auto-renew). Single ride: $15. Cycling is not included in the NuYou Special.",
+  "classes": [
+    "Hip Hop Cycling - Waterloo",
+    "Virtual Cycling Waterloo"
+  ],
+  "cta": {
+    "label": "Let's ride",
+    "url": "https://nulifefitness.gymmasteronline.com/portal/signup/details/81c6e51d1847146e317a160320eb14e5"
+  },
+  "seo": {
+    "title": "Indoor Cycling Classes Cleveland | NuLife Fitness Camp",
+    "description": "Join NuLife Fitness Camp indoor cycling classes in Cleveland featuring high-energy rides, hip hop cycling, beginner-friendly workouts, and group fitness motivation.",
+    "jsonld": "[\n {\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"VideoObject\",\n  \"thumbnailUrl\": \"https://static.wixstatic.com/media/fd3c8b_0c98b36622074f62bfb32ae0c7308b20f002.jpg/v1/fill/w_330,h_330,enc_auto/file.jpeg\",\n  \"name\": \"ef3222e53fc94f2aab34ebdaef3d0533\",\n  \"description\": \"ef3222e53fc94f2aab34ebdaef3d0533\",\n  \"uploadDate\": \"2026-12-16T14:52:40.756Z\",\n  \"duration\": \"PT33S\",\n  \"contentUrl\": \"https://gcp-repackager.wixmp.com/video.wixstatic.com/video/fd3c8b_0c98b36622074f62bfb32ae0c7308b20/,360p,480p,/mp4/file.mp4.urlset/master.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2aWRlb19pZCI6ImZkM2M4Yl8wYzk4YjM2NjIyMDc0ZjYyYmZiMzJhZTBjNzMwOGIyMCIsImlzX2NsaXAiOmZhbHNlLCJpYXQiOjEwMDAsImV4cCI6MjAwMCwiaXNzIjoiYXBwOnZvZCIsInN1YiI6InVzZXI6dm9kIn0.hYgm4_DwFNXs-uuf7RwY64EOhDSawbRM6wCegjE57O4\"\n },\n {\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"name\": \"Indoor Cycling Classes\",\n  \"serviceType\": \"Indoor Cycling and Spin Classes\",\n  \"provider\": {\n   \"@type\": \"Gym\",\n   \"name\": \"NuLife Fitness Camp\",\n   \"url\": \"https://www.nulifefitnesscamp.com\"\n  },\n  \"areaServed\": {\n   \"@type\": \"City\",\n   \"name\": \"Cleveland\"\n  },\n  \"description\": \"NuLife Fitness Camp offers indoor cycling and hip hop cycling classes in Cleveland focused on cardio, endurance, energy, and community-driven fitness.\",\n  \"url\": \"https://www.nulifefitnesscamp.com/cycling\",\n  \"offers\": {\n   \"@type\": \"Offer\",\n   \"availability\": \"https://schema.org/InStock\",\n   \"priceCurrency\": \"USD\"\n  }\n }\n]"
+  }
+}

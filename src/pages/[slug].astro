@@ -1,0 +1,62 @@
+---
+// One route for program pages (e.g. /bootcamp-classes-cleveland) and CMS pages (e.g. /28-day-transformation-challenge).
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Cta from '../components/Cta.astro';
+import { reader, list, wix, isExternal, renderMarkdoc } from '../lib/content';
+
+export async function getStaticPaths() {
+  const programs = await reader.collections.programs.list();
+  const pages = await reader.collections.pages.list();
+  return [...programs.map((slug) => ({ params: { slug }, props: { kind: 'program' } })), ...pages.map((slug) => ({ params: { slug }, props: { kind: 'page' } }))];
+}
+const { slug } = Astro.params as { slug: string };
+const { kind } = Astro.props as { kind: 'program' | 'page' };
+const ext = (u: string) => (isExternal(u) ? { target: '_blank', rel: 'noopener' } : {});
+let p: any = null, pg: any = null, html = '', others: any[] = [];
+if (kind === 'program') {
+  p = await reader.collections.programs.read(slug);
+  others = (await list('programs')).filter((x: any) => x.slug !== slug).slice(0, 3);
+} else {
+  pg = await reader.collections.pages.read(slug);
+  html = await renderMarkdoc(pg.content);
+}
+const s = (p || pg).seo;
+---
+{p && (
+<Base title={s.title || `${p.title} | NuLife Fitness Camp`} description={s.description} jsonld={s.jsonld} nav="programs" image={p.cardImage}>
+  <PageHero image={p.cardImage} crumb={`<a href="/programs">Programs</a> / ${p.title}`} title={p.headline} text={p.short} />
+  <section class="nl-sec"><div class="nl-wrap nl-split">
+    <div>
+      <p class="nl-kick">{p.title}</p><h2 class="nl-h2 nlr" style="margin-bottom:20px">{p.short}</h2>
+      {p.intro.map((x: string) => <p class="nlr">{x}</p>)}
+      <ul class="nl-tick nlr" style="margin-top:18px">{p.highlights.map((x: string) => <li>{x}</li>)}</ul>
+      <div class="nl-btns">
+        {p.cta?.url && <a class="nl-pill pu" href={wix(p.cta.url)} {...ext(p.cta.url)}>{p.cta.label} <i>→</i></a>}
+        <a class="nl-pill dk" href="/schedules">See schedule <i>→</i></a>
+      </div>
+    </div>
+    <img class="nlr" src={p.sideImage} alt={`${p.title} at NuLife`} loading="lazy" decoding="async">
+  </div></section>
+  <section class="nl-sec cr"><div class="nl-wrap nl-split" style="align-items:start">
+    <div><h2 class="nl-h2 nlr" style="font-size:clamp(26px,3vw,40px);margin-bottom:20px">{p.forTitle}</h2><ul class="nl-tick">{p.forList.map((x: string) => <li>{x}</li>)}</ul></div>
+    <div><h2 class="nl-h2 nlr" style="font-size:clamp(26px,3vw,40px);margin-bottom:20px">{p.whatTitle}</h2><p style="color:#5d5858">{p.whatText}</p>
+      <div class="nl-cbx" style="margin-top:24px"><span class="n">Pricing</span><p style="color:#3d3939;font-size:15px">{p.priceNote}</p></div>
+      {p.classes.length > 0 && <p style="margin-top:18px;color:#6f6a6a;font-size:14px">Classes: {p.classes.join(' · ')}</p>}
+    </div>
+  </div></section>
+  <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Keep exploring</p>
+    <div class="nl-plist" style="margin-top:14px">{others.map((o) => <a class="nl-plink" href={`/${o.slug}`}><img src={o.entry.cardImage} alt="" loading="lazy" decoding="async"><div><h3>{o.entry.title}</h3><p>{o.entry.short}</p></div></a>)}</div>
+    <div style="margin-top:60px"><Cta /></div>
+  </div></section>
+</Base>
+)}
+{pg && (
+<Base title={s.title || `${pg.title} | NuLife Fitness Camp`} description={s.description} jsonld={s.jsonld} image={pg.heroImage || undefined}>
+  <PageHero image={pg.heroImage || undefined} crumb={pg.crumb} title={pg.title} text={pg.intro}>
+    {pg.buttons.length > 0 && <div class="nl-btns">{pg.buttons.map((b: any, i: number) => <a class={`nl-pill${i ? '' : ' pu'}`} href={wix(b.url)} {...ext(b.url)}>{b.label} <i>→</i></a>)}</div>}
+  </PageHero>
+  <section class="nl-sec"><div class="nl-wrap nl-prose" set:html={html} /></section>
+  {pg.showCta && <section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><Cta /></div></section>}
+</Base>
+)}

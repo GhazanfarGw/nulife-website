@@ -1,0 +1,39 @@
+{
+  "title": "Burn Zone",
+  "order": 4,
+  "cardImage": "/img/livestream2.webp",
+  "sideImage": "/img/bz-person.webp",
+  "short": "Small group strength. Progressive training blocks. Heavy lifting.",
+  "headline": "Burn Zone: strength by design",
+  "intro": [
+    "Burn Zone is NuLife's small-group strength track: progressive training blocks, serious strength work, high intensity and heavy lifting.",
+    "Waves are capped at 10 members for maximum accountability. It's a next-level track for committed lifters."
+  ],
+  "highlights": [
+    "Small groups capped at 10 members",
+    "Structured strength + HIIT programming",
+    "Monthly 3D Body Scan"
+  ],
+  "forTitle": "The 8-week package",
+  "forList": [
+    "Monthly 3D Body Scan",
+    "Progressive metabolic programming",
+    "Daily accountability checks",
+    "Custom nutritional strategy"
+  ],
+  "whatTitle": "What makes it different",
+  "whatText": "Commitment-based: no mid-wave admissions, and entry closes once waves fill. Registration is limited and every application is reviewed.",
+  "priceNote": "$20 per session · $160/month for 8 sessions · $220/month unlimited + free Burn Zone T-shirt.",
+  "classes": [
+    "Burn Zone Training"
+  ],
+  "cta": {
+    "label": "Apply now",
+    "url": "https://form.jotform.com/nulifeadmin/burn-zone-wave-application"
+  },
+  "seo": {
+    "title": "Burn Zone Strength Training Cleveland | NuLife Fitness Camp",
+    "description": "Burn Zone at NuLife Fitness Camp in Cleveland: small-group strength training in 8-week waves, capped at 10 members, with monthly 3D body scans.",
+    "jsonld": ""
+  }
+}

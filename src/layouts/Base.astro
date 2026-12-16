@@ -1,0 +1,221 @@
+---
+import '../styles/site.css';
+import { reader, wix } from '../lib/content';
+
+interface Props {
+  title: string;
+  description?: string;
+  jsonld?: string;
+  image?: string;
+  nav?: string;
+  home?: boolean;
+  noindex?: boolean;
+}
+const { title, description = '', jsonld = '', image = '/img/hero-poster.webp', nav = '', home = false, noindex = false } = Astro.props;
+const site = (await reader.singletons.site.read())!;
+const canonical = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site).href;
+const ogImage = new URL(image, Astro.site).href;
+let ld: string[] = [];
+if (jsonld?.trim()) {
+  try { ld = [JSON.stringify(JSON.parse(jsonld))]; } catch { ld = []; }
+}
+const menu = [
+  ['Home', '/', 'home'], ['About', '/about-us', 'about'], ['Programs', '/programs', 'programs'], ['Coaches', '/coaches', 'coaches'],
+  ['Schedule', '/schedules', 'schedule'], ['Pricing', '/membership-options', 'pricing'], ['Classes', '/fitness-classes-cleveland', 'classes'],
+  ['Training', '/personal-training', 'training'], ['Challenges', '/challenges', 'challenges'], ['Events', '/special-events', 'events'],
+  ['News', '/blog', 'blog'], ['FAQ', '/faq', 'faq'], ['Shop', '/shop', 'shop'], ['Contact', '/contact-us', 'contact'],
+];
+---
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+{description && <meta name="description" content={description}>}
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex">}
+<meta property="og:title" content={title}>
+{description && <meta property="og:description" content={description}>}
+<meta property="og:url" content={canonical}>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NuLife Fitness Camp">
+<meta property="og:image" content={ogImage}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="Oghsx2Pz3mte8sy7-seKvFe7eUfRvPOjKia3NIFEDlI">
+<link rel="icon" href="/img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+{ld.map((s) => <script type="application/ld+json" set:html={s} />)}
+<script is:inline>document.documentElement.classList.remove('no-js')</script>
+{import.meta.env.PUBLIC_GA_ID && (
+  <>
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${import.meta.env.PUBLIC_GA_ID}`}></script>
+    <script is:inline define:vars={{ id: import.meta.env.PUBLIC_GA_ID }}>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',id);</script>
+  </>
+)}
+</head>
+<body>
+{site.promo?.enabled && site.promo.text && (
+  <div class="nl-promo">{site.promo.text} {site.promo.url && <a href={wix(site.promo.url)}>{site.promo.linkLabel || 'Learn more'}</a>}</div>
+)}
+<header class="nl-top">
+  <a class="nl-logo" href="/" aria-label="NuLife Fitness Camp home"><img src="/img/logo.webp" alt="NuLife Fitness Camp logo" width="400" height="302"></a>
+  <div class="nl-tright">
+    <a class="nl-login" href={wix(site.memberLogin)}>MEMBER LOGIN</a>
+    <button class="nl-mbtn" id="mbtn" aria-expanded="false" aria-controls="menu">MENU <span><b></b></span></button>
+  </div>
+</header>
+<div class="nl-menu" id="menu" aria-hidden="true">
+  <nav aria-label="Main">
+    {menu.map(([l, h, k]) => <a href={h} class={nav === k ? 'cur' : ''}>{l}</a>)}
+    <a href={wix(site.memberLogin)}>Member login</a><a href={site.gymLogin}>Gym portal</a>
+  </nav>
+  <aside>
+    <div><h4>Visit</h4>{site.address1}<br>{site.address2}</div>
+    <div><h4>Call / email</h4><a href={`tel:${site.phoneHref}`}>{site.phone}</a><br><a href={`mailto:${site.email}`}>{site.email}</a></div>
+    <div><h4>Try a class</h4>{site.firstClass}</div>
+  </aside>
+</div>
+
+<main class={home ? 'home' : ''}>
+  <slot />
+</main>
+
+<footer class="nl-foot">
+  <img src="/img/strength.webp" alt="" loading="lazy" decoding="async">
+  <div class="nl-wrap">
+    <div class="nl-fgrid">
+      <div>
+        <img src="/img/logo.webp" alt="NuLife Fitness Camp" style="height:104px;width:auto;margin-bottom:22px" loading="lazy">
+        <p>Cleveland's results-driven fitness camp since 2006. Bootcamp, strength, hip hop cycling and a community that keeps you accountable.</p>
+        <p>Ready to start? <a href="/membership-options" class="nl-ul" style="font-size:11px">Try your first class for $10</a></p>
+        <div class="nl-soc">
+          <a href={site.instagram} target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href={site.facebook} target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v7h4v-7h3l1-4h-4V8.5c0-.4.3-.5.6-.5z"/></svg></a>
+          <a href={site.youtube} target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Footer"><a href="/about-us">About</a><a href="/programs">Programs</a><a href="/coaches">Coaches</a><a href="/schedules">Schedule</a><a href="/membership-options">Pricing</a></nav>
+      <nav aria-label="More"><a href="/fitness-classes-cleveland">Classes</a><a href="/personal-training">Personal training</a><a href="/challenges">Challenges</a><a href="/special-events">Events</a><a href="/join-nulife">How to join</a></nav>
+      <nav aria-label="Help"><a href="/faq">FAQ</a><a href="/gym-rules">Gym rules</a><a href="/shop">Shop</a><a href="/contact-us">Contact</a><a href="/privacy-policy">Privacy</a><a href="/website-terms-conditions">Terms</a></nav>
+    </div>
+    <p class="nl-faddr">{site.address1}, {site.address2} · <a href={`tel:${site.phoneHref}`}>{site.phone}</a> · <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    <div class="nl-fbot"><span>© {new Date().getFullYear()} NuLife Fitness Center, Inc. All rights reserved.</span><span>Website by <a href="https://www.siteswitchs.com/" target="_blank" rel="noopener" style="text-decoration:underline">SiteSwitch</a></span></div>
+  </div>
+</footer>
+
+<script>
+  const $ = (s: string, r: ParentNode = document) => r.querySelector(s) as HTMLElement | null;
+  const $$ = (s: string, r: ParentNode = document) => [...r.querySelectorAll(s)] as HTMLElement[];
+  const cl = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+  // menu
+  const mb = $('#mbtn')!, mn = $('#menu')!;
+  const setMenu = (o: boolean) => { document.body.classList.toggle('menu-open', o); mb.setAttribute('aria-expanded', String(o)); mn.setAttribute('aria-hidden', String(!o)); mb.firstChild!.textContent = o ? 'CLOSE ' : 'MENU '; };
+  mb.onclick = (e) => { e.stopPropagation(); setMenu(!document.body.classList.contains('menu-open')); };
+  document.addEventListener('click', (e) => { if (document.body.classList.contains('menu-open') && !mn.contains(e.target as Node)) setMenu(false); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+  // reveal on scroll
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  $$('.nlr').forEach((e) => io.observe(e));
+
+  // pricing tabs
+  $$('[data-ptabs]').forEach((box) => {
+    const btns = $$('.nl-ptabs button', box), grids = $$('.nl-pgrid', box);
+    btns.forEach((b, i) => (b.onclick = () => { btns.forEach((x) => x.classList.toggle('act', x === b)); grids.forEach((g, j) => g.classList.toggle('act', i === j)); }));
+  });
+
+  // stories rotator
+  const qs = $$('.nl-q'), dots = $$('#qdots button');
+  if (qs.length) {
+    let qi = 0;
+    const show = (i: number) => { qi = i; qs.forEach((e, j) => e.classList.toggle('act', j === i)); dots.forEach((e, j) => e.classList.toggle('act', j === i)); };
+    const qt = setInterval(() => show((qi + 1) % qs.length), 6000);
+    dots.forEach((b, i) => (b.onclick = () => { show(i); clearInterval(qt); }));
+  }
+
+  // "look inside" video: play only when visible
+  const lv = $('#lookvid') as HTMLVideoElement | null;
+  if (lv) {
+    new IntersectionObserver((es) => es.forEach((e) => (e.isIntersecting ? lv.play().catch(() => {}) : lv.pause())), { threshold: 0.35 }).observe(lv);
+    const sb = $('#sndbtn');
+    if (sb) sb.onclick = () => { lv.muted = !lv.muted; if (!lv.muted) lv.play(); sb.textContent = lv.muted ? '🔇 Sound on' : '🔊 Sound off'; };
+  }
+
+  // calorie calculator
+  const calc = $('#calc') as HTMLFormElement | null;
+  calc?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = calc, r = $('#cres')!, v = (n: string) => +(f.elements.namedItem(n) as HTMLInputElement).value;
+    if (!f.checkValidity()) { r.className = 'nl-cres on'; r.innerHTML = '<small>Please fill in age, height and weight.</small>'; return; }
+    const kg = v('lb') * 0.4536, cm = (v('ft') * 12 + v('in')) * 2.54;
+    const sex = (f.elements.namedItem('sex') as HTMLSelectElement).value;
+    const bmr = 10 * kg + 6.25 * cm - 5 * v('age') + (sex === 'm' ? 5 : -161);
+    const t = Math.round((bmr * +(f.elements.namedItem('act') as HTMLSelectElement).value) / 10) * 10;
+    r.className = 'nl-cres on';
+    r.innerHTML = `<small>Estimated calories to maintain your weight</small><b>${t.toLocaleString()} kcal / day</b><small>A general estimate (Mifflin-St Jeor). For a plan built around you, ask a NuLife coach about nutrition coaching and a 3D Body Scan.</small>`;
+  });
+
+  // contact form -> /api/contact -> Wix Forms (CRM)
+  $$('form[data-contact]').forEach((form) => {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = form as HTMLFormElement, m = $('.nl-fmsg', f)!, btn = $('button[type=submit]', f) as HTMLButtonElement;
+      if (!f.checkValidity()) { m.textContent = 'Please add your name and a valid email.'; return; }
+      btn.disabled = true; m.textContent = 'Sending…';
+      try {
+        const res = await fetch('/api/contact', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f))) });
+        const j = await res.json().catch(() => ({}));
+        if (res.ok) { m.textContent = 'Thanks! Your message was sent. We will get back to you soon.'; f.reset(); }
+        else m.textContent = j.message || 'Sorry, that did not send. Please call us instead.';
+      } catch { m.textContent = 'Sorry, that did not send. Please call us instead.'; }
+      btn.disabled = false;
+    });
+  });
+
+  // word-by-word reveal
+  $$('[data-words]').forEach((p) => { p.innerHTML = (p.textContent || '').trim().split(/\s+/).map((w) => `<span>${w}</span>`).join(' '); });
+
+  // scroll effects
+  let tick = false, ly = 0;
+  function onScroll() {
+    tick = false;
+    const H = innerHeight, W = innerWidth, mob = W < 900, y = scrollY, top = $('.nl-top')!;
+    if (!document.body.classList.contains('menu-open')) {
+      if (y > H * 0.6 && y > ly + 4) top.classList.add('hid'); else if (y < ly - 4 || y < H * 0.6) top.classList.remove('hid');
+    }
+    ly = y; top.classList.toggle('solid', y > 60);
+    const hp = $('#hpar'); if (hp) hp.style.transform = `translateY(${y * 0.45}px)`;
+    $$('[data-words]').forEach((p) => {
+      const r = p.getBoundingClientRect(), s = $$('span', p), pr = cl((H * 0.85 - r.top) / (r.height + H * 0.35)), n = Math.round(pr * s.length);
+      s.forEach((x, i) => x.classList.toggle('lit', i < n));
+    });
+    const g = $('#pgrow');
+    if (g) {
+      const gp = cl(-$('#progstack')!.getBoundingClientRect().top / $('#pspace')!.offsetHeight), c0 = $('.nl-pcard', g)!;
+      const e = cl((gp - 0.1) / 0.75), ease = e < 0.5 ? 2 * e * e : 1 - Math.pow(-2 * e + 2, 2) / 2, w0 = mob ? 0.8 : 0.48, h0 = mob ? 0.42 : 0.47;
+      c0.style.width = `calc(${(w0 + (1 - w0) * ease) * 100}vw - ${ease * 20}px)`; c0.style.height = `calc(${(h0 + (1 - h0) * ease) * 100}vh - ${ease * 20}px)`;
+      $('#pword')!.style.opacity = String(1 - cl((e - 0.6) / 0.3));
+      $('a.nl-kx', c0)!.style.opacity = String(cl((e - 0.85) / 0.15));
+      const cards = [c0, ...$$('.nl-pslot .nl-pcard')];
+      $$('.nl-pslot').forEach((sl, i) => { const p = cl(1 - sl.getBoundingClientRect().top / H), prev = cards[i]; prev.style.transform = `scale(${1 - 0.08 * p})`; $('.nl-shade', prev)!.style.opacity = String(p * 0.5); });
+    }
+    const d = $('#disc');
+    if (d) {
+      const dr = d.getBoundingClientRect(), dp = cl(-dr.top / (dr.height - H)), imgs = $$('#dimg img'), k = Math.min(imgs.length - 1, Math.floor(dp * imgs.length));
+      imgs.forEach((im, i) => im.classList.toggle('on', i === k));
+      $('.nl-dw.a')!.style.transform = `translateX(${(dp - 0.5) * -6}vw)`; $('.nl-dw.b')!.style.transform = `translateX(${(dp - 0.5) * 6}vw)`;
+    }
+    const co = $('#coach');
+    if (co) { const cr = co.getBoundingClientRect(), cp = cl(-cr.top / (cr.height - H)), row = $('#crow')!; row.style.transform = `translateX(${-cp * Math.max(0, row.scrollWidth - W)}px)`; }
+    const ch = $('#calch'); if (ch) ch.style.opacity = String(0.15 + 0.85 * cl((H - ch.getBoundingClientRect().top) / (H * 0.6)));
+  }
+  addEventListener('scroll', () => { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
+  addEventListener('resize', onScroll);
+  onScroll();
+  requestAnimationFrame(() => document.body.classList.add('go'));
+</script>
+</body>
+</html>

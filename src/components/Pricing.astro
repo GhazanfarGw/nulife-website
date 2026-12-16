@@ -1,0 +1,24 @@
+---
+import { reader, wix, isExternal } from '../lib/content';
+const pr = (await reader.singletons.pricing.read())!;
+---
+<div class="nl-price" data-ptabs>
+  <div class="nl-wrap">
+    <div class="nl-phead"><div><p class="nl-kick">Choose your plan</p><h2 class="nl-h2">{pr.heading}</h2></div>
+      <div class="nl-ptabs" role="tablist">{pr.tabs.map((t, i) => <button type="button" class={i ? '' : 'act'}>{t.label}</button>)}</div></div>
+    {pr.tabs.map((t, i) => (
+      <div class={`nl-pgrid${i ? '' : ' act'}`}>
+        {t.plans.map((p) => (
+          <div class={`nl-plan${p.badge ? '' : ' out'}`}>
+            <header><h3>{p.name}</h3>{p.badge && <span class="nl-tag">{p.badge}</span>}</header>
+            <div class="nl-amt">{p.price} <small>{p.unit}</small></div>
+            <ul>{p.features.map((f) => <li>{f}</li>)}</ul>
+            <a class="nl-pill" href={wix(p.ctaUrl)} {...(isExternal(p.ctaUrl) ? { rel: 'noopener' } : {})}>{p.ctaLabel} <i>→</i></a>
+            {p.note && <em>{p.note}</em>}
+          </div>
+        ))}
+      </div>
+    ))}
+    <div class="nl-pnote">{pr.footnotes.map((n) => <span>{n}</span>)}</div>
+  </div>
+</div>

@@ -1,0 +1,37 @@
+{
+  "title": "24/7 Access",
+  "order": 7,
+  "cardImage": "/img/strength-svc.webp",
+  "sideImage": "/img/square-trainer.webp",
+  "short": "Train on your time, not someone else's schedule.",
+  "headline": "24 hour gym access in Cleveland",
+  "intro": [
+    "Whether you're an early riser, a late-night grinder or fitting workouts in between a busy day, NuLife gives you full access to the gym whenever it works for you.",
+    "Everything at NuLife is built around one goal: helping you stay consistent and make progress. 24/7 access removes the last excuse."
+  ],
+  "highlights": [
+    "Unlimited access to the facility",
+    "Full use of equipment and space",
+    "Follow your own routine or add classes"
+  ],
+  "forTitle": "What you get",
+  "forList": [
+    "Unlimited access to the facility",
+    "Train anytime, day or night",
+    "Full use of equipment and training space",
+    "Freedom to follow your own routine or add classes"
+  ],
+  "whatTitle": "Amenities",
+  "whatText": "Members also get infrared sauna access, locker rooms and showers, and the smoothie & juice bar.",
+  "priceNote": "24/7 gym access is available with membership. See the Pricing page or call (844) 685-4331.",
+  "classes": [],
+  "cta": {
+    "label": "See pricing",
+    "url": "/membership-options"
+  },
+  "seo": {
+    "title": "24 Hour Gym Access & 3D Body Scan Cleveland | NuLife Fitness Camp",
+    "description": "Get 24-hour gym access and advanced 3D body scanning at NuLife Fitness Camp in Cleveland with fitness tracking and wellness support.",
+    "jsonld": "[\n {\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Service\",\n  \"name\": \"24 Hour Gym Access and 3D Body Scanning\",\n  \"provider\": {\n   \"@type\": \"Gym\",\n   \"name\": \"NuLife Fitness Camp\",\n   \"url\": \"https://www.nulifefitnesscamp.com\"\n  },\n  \"areaServed\": {\n   \"@type\": \"City\",\n   \"name\": \"Cleveland\"\n  },\n  \"description\": \"NuLife Fitness Camp offers 24-hour gym access and 3D body composition scanning in Cleveland with fitness tracking and wellness support.\",\n  \"url\": \"https://www.nulifefitnesscamp.com/services\",\n  \"hasOfferCatalog\": {\n   \"@type\": \"OfferCatalog\",\n   \"name\": \"NuLife Fitness Services\",\n   \"itemListElement\": [\n    {\n     \"@type\": \"Offer\",\n     \"name\": \"24 Hour Gym Access\",\n     \"availability\": \"https://schema.org/InStock\",\n     \"priceCurrency\": \"USD\",\n     \"itemOffered\": {\n      \"@type\": \"Service\",\n      \"name\": \"24/7 Gym Membership Access\"\n     }\n    },\n    {\n     \"@type\": \"Offer\",\n     \"name\": \"3D Body Scan\",\n     \"availability\": \"https://schema.org/InStock\",\n     \"priceCurrency\": \"USD\",\n     \"itemOffered\": {\n      \"@type\": \"Service\",\n      \"name\": \"3D Body Composition Scan\"\n     }\n    }\n   ]\n  }\n },\n {\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n   {\n    \"@type\": \"Question\",\n    \"name\": \"Does NuLife offer 24 hour gym access?\",\n    \"acceptedAnswer\": {\n     \"@type\": \"Answer\",\n     \"text\": \"Yes. NuLife Fitness Camp offers 24-hour gym access for qualifying memberships.\"\n    }\n   },\n   {\n    \"@type\": \"Question\",\n    \"name\": \"What does a 3D body scan measure?\",\n    \"acceptedAnswer\": {\n     \"@type\": \"Answer\",\n     \"text\": \"The 3D body scan measures body composition, circumference measurements, progress tracking, and wellness metrics.\"\n    }\n   },\n   {\n    \"@type\": \"Question\",\n    \"name\": \"Do I need to be a member to get a 3D body scan?\",\n    \"acceptedAnswer\": {\n     \"@type\": \"Answer\",\n     \"text\": \"Select body scan services may be available without a full gym membership.\"\n    }\n   }\n  ]\n }\n]"
+  }
+}
