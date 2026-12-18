@@ -3,7 +3,7 @@
 //   WIX_CLIENT_ID          Headless OAuth client ID (Wix dashboard > Settings > Headless settings)
 //   WIX_CONTACT_FORM_ID    ID of the Wix form to submit into
 //   WIX_CONTACT_FIELD_MAP  JSON mapping our field names to the Wix form's field keys, e.g.
-//                          {"firstName":"first_name_abcd","lastName":"last_name_efgh","email":"email_ijkl","phone":"phone_mnop","interest":"interest","message":"message"}
+//                          {"firstName":"first_name_261a","lastName":"last_name_36fa","email":"email_a185","phone":"phone_a943","interest":"short_answer_6e2d","message":"long_answer_c7a8"}
 // Optional fallback if Wix is not configured or fails:
 //   RESEND_API_KEY + CONTACT_TO (+ CONTACT_FROM)  -> emails the lead to NuLife
 import type { APIRoute } from 'astro';
@@ -14,6 +14,14 @@ const json = (status: number, body: Record<string, unknown>) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 
 const env = (k: string) => (import.meta.env[k] ?? process.env[k] ?? '') as string;
+
+// Wix phone fields expect international format: (216) 555-0100 -> +12165550100
+const toE164 = (p: string) => {
+  const digits = p.replace(/[^\d+]/g, '');
+  if (digits.startsWith('+')) return digits;
+  const n = digits.replace(/\D/g, '');
+  return n.length === 10 ? `+1${n}` : n.length === 11 && n.startsWith('1') ? `+${n}` : p;
+};
 
 async function toWix(d: Record<string, string>) {
   const clientId = env('WIX_CLIENT_ID'), formId = env('WIX_CONTACT_FORM_ID');
@@ -26,7 +34,7 @@ async function toWix(d: Record<string, string>) {
   if (!tok.ok) return { ok: false, reason: `token ${tok.status}` };
   const { access_token } = await tok.json();
   const submissions: Record<string, string> = {};
-  for (const [ours, theirs] of Object.entries(map)) if (d[ours]) submissions[theirs] = d[ours];
+  for (const [ours, theirs] of Object.entries(map)) if (d[ours]) submissions[theirs] = ours === 'phone' ? toE164(d[ours]) : d[ours];
   const res = await fetch('https://www.wixapis.com/form-submission-service/v4/submissions', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: access_token },
     body: JSON.stringify({ submission: { formId, submissions } }),
