@@ -13,7 +13,13 @@ export const prerender = false;
 const json = (status: number, body: Record<string, unknown>) =>
   new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
 
-const env = (k: string) => (import.meta.env[k] ?? process.env[k] ?? '') as string;
+// Defaults for NuLife's Wix (public IDs, not secrets). Vercel env vars override them.
+const DEFAULTS: Record<string, string> = {
+  WIX_CLIENT_ID: '5a9fae06-99b1-4c84-acf4-201c6bbd4c48',
+  WIX_CONTACT_FORM_ID: '79422571-133d-45dd-b807-caa1888ff728',
+  WIX_CONTACT_FIELD_MAP: '{"firstName":"first_name_261a","lastName":"last_name_36fa","email":"email_a185","phone":"phone_a943","interest":"short_answer_6e2d","message":"long_answer_c7a8"}',
+};
+const env = (k: string) => (import.meta.env[k] || process.env[k] || DEFAULTS[k] || '') as string;
 
 // Wix phone fields expect international format: (216) 555-0100 -> +12165550100
 const toE164 = (p: string) => {
