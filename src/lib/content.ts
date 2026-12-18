@@ -1,6 +1,8 @@
 import { createReader } from '@keystatic/core/reader';
 import Markdoc from '@markdoc/markdoc';
 import config from '../../keystatic.config';
+import fs from 'node:fs';
+import path from 'node:path';
 
 export const reader = createReader(process.cwd(), config);
 
@@ -25,4 +27,11 @@ export async function renderMarkdoc(fn: () => Promise<{ node: any }>) {
 
 export async function pageSeo(key: string) {
   return (await reader.collections.seo.read(key)) || { page: key, title: '', description: '', jsonld: '' };
+}
+
+/** srcset with an 800px variant when public/img/<name>-800.webp exists. */
+export function srcset(src?: string | null) {
+  if (!src || !src.endsWith('.webp')) return undefined;
+  const small = src.replace(/\.webp$/, '-800.webp');
+  return fs.existsSync(path.join(process.cwd(), 'public', small)) ? `${small} 800w, ${src} 1600w` : undefined;
 }

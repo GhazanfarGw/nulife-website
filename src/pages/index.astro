@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Pricing from '../components/Pricing.astro';
-import { reader, list, pageSeo, wix } from '../lib/content';
+import { reader, list, pageSeo, wix, srcset } from '../lib/content';
 
 const site = (await reader.singletons.site.read())!;
 const h = (await reader.singletons.home.read())!;
@@ -17,7 +17,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
   <div class="nl-hpar" id="hpar">
     {h.heroVideo
       ? <video class="nl-hvid" autoplay muted loop playsinline preload="auto" poster={h.heroImage || undefined} aria-label="NuLife group class"><source src={h.heroVideo} type="video/mp4"></video>
-      : <img class="nl-himg" src={h.heroImage!} alt="" fetchpriority="high">}
+      : <img class="nl-himg" src={h.heroImage!} srcset={srcset(h.heroImage)} sizes="100vw" alt="" fetchpriority="high">}
   </div>
   <div class="nl-hin">
     <div class="nl-avs"><div>{h.heroAvatars.map((a) => <img src={a!} alt="">)}</div><span set:html={h.heroNote.replace(/\n/g, '<br>')} /></div>
@@ -34,7 +34,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
     <p class="nl-words" data-words>{h.intro}</p>
     <div class="nl-introgrid">
       <div class="nlr"><p>{h.introBody}</p><a class="nl-ul" href="/about-us">Our story</a></div>
-      <div class="nl-twopic">{h.introImages.map((im, i) => <img class={`nlr d${i + 1}`} src={im!} alt="Training at NuLife" loading="lazy" decoding="async">)}</div>
+      <div class="nl-twopic">{h.introImages.map((im, i) => <img class={`nlr d${i + 1}`} src={im!} srcset={srcset(im)} sizes="(max-width: 800px) 50vw, 400px" alt="Training at NuLife" loading="lazy" decoding="async">)}</div>
     </div>
     <div class="nl-stats">{h.stats.map((s, i) => <div class={`nlr${i ? ' d' + i : ''}`}><b>{s.value}</b><span>{s.label}</span></div>)}</div>
   </div>
@@ -47,7 +47,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
     <div class="nl-vwrap nlr">
       {h.lookVideo
         ? <><video id="lookvid" class="nl-look" muted loop playsinline preload="none" poster={h.lookPoster || undefined} aria-label="A look inside NuLife Fitness Camp"><source src={h.lookVideo} type="video/mp4"></video><button class="nl-snd" id="sndbtn" type="button">🔇 Sound on</button></>
-        : <img class="nl-look" src={h.lookPoster!} alt="A look inside NuLife Fitness Camp" loading="lazy">}
+        : <img class="nl-look" src={h.lookPoster!} srcset={srcset(h.lookPoster)} sizes="(max-width: 900px) 100vw, 900px" alt="A look inside NuLife Fitness Camp" loading="lazy">}
     </div>
     <p class="nl-lookcap nlr">A look inside NuLife</p>
   </div>
@@ -56,11 +56,11 @@ const lastWords = (h.heroLines[last] || '').split(' ');
 <section class="nl-progs" aria-label="Programs" id="progstack">
   <div class="nl-pstick" id="pgrow">
     <div class="nl-pword" id="pword" aria-hidden="true"><div>{Array.from({ length: 8 }).map(() => <span>Services</span>)}</div></div>
-    <div class="nl-pcard"><img src={programs[0].entry.cardImage!} alt={`${programs[0].entry.title} at NuLife`} decoding="async"><h3>{programs[0].entry.title}</h3><p>{programs[0].entry.short}</p><a class="nl-kx" href={`/${programs[0].slug}`}>Keep Exploring</a><i class="nl-shade"></i></div>
+    <div class="nl-pcard"><img src={programs[0].entry.cardImage!} srcset={srcset(programs[0].entry.cardImage)} sizes="(max-width: 800px) 100vw, 800px" alt={`${programs[0].entry.title} at NuLife`} decoding="async"><h3>{programs[0].entry.title}</h3><p>{programs[0].entry.short}</p><a class="nl-kx" href={`/${programs[0].slug}`}>Keep Exploring</a><i class="nl-shade"></i></div>
   </div>
   <div class="nl-pspace" id="pspace"></div>
   {programs.slice(1).map((p, i) => (
-    <div class="nl-pslot" style={`z-index:${i + 2}`}><div class="nl-pcard"><img src={p.entry.cardImage!} alt={`${p.entry.title} at NuLife`} loading="lazy" decoding="async"><h3>{p.entry.title}</h3><p>{p.entry.short}</p><a class="nl-kx" href={`/${p.slug}`}>Keep Exploring</a><i class="nl-shade"></i></div></div>
+    <div class="nl-pslot" style={`z-index:${i + 2}`}><div class="nl-pcard"><img src={p.entry.cardImage!} srcset={srcset(p.entry.cardImage)} sizes="(max-width: 800px) 100vw, 800px" alt={`${p.entry.title} at NuLife`} loading="lazy" decoding="async"><h3>{p.entry.title}</h3><p>{p.entry.short}</p><a class="nl-kx" href={`/${p.slug}`}>Keep Exploring</a><i class="nl-shade"></i></div></div>
   ))}
   <div class="nl-pend"></div>
 </section>
@@ -69,7 +69,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
   <div class="nl-dstick">
     <div class="nl-dw a">Discover</div>
     <div class="nl-dinfo"><a class="nl-dpb f" href={`tel:${site.phoneHref}`}>{site.phone}</a><a class="nl-dpb" href={`mailto:${site.email}`}>Email us</a></div>
-    <div class="nl-dimg" id="dimg">{h.discoverImages.map((im, i) => <img src={im!} alt="" loading={i ? 'lazy' : undefined} decoding="async" class={i ? '' : 'on'}>)}</div>
+    <div class="nl-dimg" id="dimg">{h.discoverImages.map((im, i) => <img src={im!} srcset={srcset(im)} sizes="(max-width: 800px) 100vw, 600px" alt="" loading={i ? 'lazy' : undefined} decoding="async" class={i ? '' : 'on'}>)}</div>
     <div class="nl-djoin"><div class="nl-dcirc">{h.social.map((s) => <a href={s.url} target="_blank" rel="noopener"><img src={s.image!} alt={s.alt} loading="lazy"></a>)}</div><a class="nl-pill dk" href={site.instagram} target="_blank" rel="noopener">Follow us <i>→</i></a></div>
     <div class="nl-dw b">Strength</div>
   </div>
@@ -87,7 +87,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
     <h2 class="nl-h2 nlr">Success Stories</h2><img class="nl-slogo" src="/img/logo.webp" alt="NuLife Fitness Camp" loading="lazy">
     <div class="nl-qwrap">{stories.map((q, i) => <blockquote class={`nl-q${i ? '' : ' act'}`}><p>“{q.entry.quote}”</p><small><b>{q.entry.name}</b> · {q.entry.source}</small></blockquote>)}</div>
     <div class="nl-qdots" id="qdots">{stories.map((q, i) => <button type="button" class={i ? '' : 'act'} aria-label={`Story from ${q.entry.name}`}><i>{q.entry.name[0]}</i><span>{q.entry.name}<small>{q.entry.source}</small></span></button>)}</div>
-    <div class="nl-res">{h.results.map((r, i) => <figure class={`nlr${i ? ' d' + i : ''}`}><img src={r.image!} alt={r.caption} loading="lazy" decoding="async"><figcaption>{r.caption}</figcaption></figure>)}</div>
+    <div class="nl-res">{h.results.map((r, i) => <figure class={`nlr${i ? ' d' + i : ''}`}><img src={r.image!} srcset={srcset(r.image)} sizes="(max-width: 800px) 100vw, 400px" alt={r.caption} loading="lazy" decoding="async"><figcaption>{r.caption}</figcaption></figure>)}</div>
   </div>
 </section>
 
