@@ -32,13 +32,15 @@ const menu = [
 ];
 const tag = (v: string | undefined, d: string) => (v === 'off' ? '' : v || d);
 const GA_ID = tag(import.meta.env.PUBLIC_GA_ID, 'G-JDTMRWFDS6');
+// SiteSwitch reporting property (ghazanfar@agcgl.com), runs alongside NuLife's own GA4 property
+const GA2_ID = tag(import.meta.env.PUBLIC_GA2_ID, 'G-YQJNEZEXWM');
 const GTM_ID = tag(import.meta.env.PUBLIC_GTM_ID, 'GTM-NMF5JR2');
 const PIXEL_ID = tag(import.meta.env.PUBLIC_META_PIXEL_ID, '1035596330176223');
-const trackingJs = (GA_ID || GTM_ID || PIXEL_ID) ? `(function(ga,gtm,px){
+const trackingJs = (GA_ID || GTM_ID || PIXEL_ID) ? `(function(ga,gtm,px,ga2){
 if(!/(^|\\.)nulifefitnesscamp\\.com$/.test(location.hostname))return;
 window.dataLayer=window.dataLayer||[];var L=[];
 function add(src){L.push(src)}
-if(ga){window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ga);add('https://www.googletagmanager.com/gtag/js?id='+ga);}
+if(ga){window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ga);if(ga2)gtag('config',ga2);add('https://www.googletagmanager.com/gtag/js?id='+ga);}
 if(gtm){dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});add('https://www.googletagmanager.com/gtm.js?id='+gtm);}
 if(px){var n=window.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!window._fbq)window._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];fbq('init',px);fbq('track','PageView');add('https://connect.facebook.net/en_US/fbevents.js');}
 /* Page views are queued straight away; the tracking scripts load on the first scroll, tap or key press, or after 4 s, so they don't slow the first view. */
@@ -46,7 +48,7 @@ var done=false,ev=['scroll','pointerdown','keydown','touchstart'];
 function go(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,go,{passive:true})});L.forEach(function(u){var t=document.createElement('script');t.async=true;t.src=u;document.head.appendChild(t)})}
 ev.forEach(function(e){addEventListener(e,go,{passive:true})});
 addEventListener('load',function(){setTimeout(go,4000)});
-})(${JSON.stringify(GA_ID)},${JSON.stringify(GTM_ID)},${JSON.stringify(PIXEL_ID)});` : '';
+})(${JSON.stringify(GA_ID)},${JSON.stringify(GTM_ID)},${JSON.stringify(PIXEL_ID)},${JSON.stringify(GA2_ID)});` : '';
 ---
 <!doctype html>
 <html lang="en" class="no-js">
