@@ -309,6 +309,16 @@
       "statusCode": 301
     },
     {
+      "source": "/cart-page",
+      "destination": "https://members.nulifefitnesscamp.com/cart",
+      "statusCode": 301
+    },
+    {
+      "source": "/plans-pricing",
+      "destination": "/membership-options",
+      "statusCode": 301
+    },
+    {
       "source": "/account/:path*",
       "destination": "https://members.nulifefitnesscamp.com/account/:path*",
       "statusCode": 301
@@ -335,11 +345,6 @@
     },
     {
       "source": "/cart",
-      "destination": "https://members.nulifefitnesscamp.com/cart",
-      "statusCode": 301
-    },
-    {
-      "source": "/cart-page",
       "destination": "https://members.nulifefitnesscamp.com/cart",
       "statusCode": 301
     },
@@ -446,11 +451,6 @@
     {
       "source": "/pricing-plans/:path*",
       "destination": "https://members.nulifefitnesscamp.com/pricing-plans/:path*",
-      "statusCode": 301
-    },
-    {
-      "source": "/plans-pricing",
-      "destination": "/membership-options",
       "statusCode": 301
     },
     {

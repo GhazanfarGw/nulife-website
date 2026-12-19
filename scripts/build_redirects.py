@@ -15,11 +15,11 @@ KEEP = ['/', '/about-us', '/contact-us', '/faq', '/membership-options', '/schedu
 NEW = ['/programs', '/coaches', '/blog/:slug', '/keystatic', '/api/contact']
 
 # Wix functions that stay on Wix (same path on the members subdomain)
-WIX = ['/account/:path*', '/members-area/:path*', '/profile/:path*', '/product-page/:path*', '/category/:path*', '/cart', '/cart-page',
+WIX = ['/account/:path*', '/members-area/:path*', '/profile/:path*', '/product-page/:path*', '/category/:path*', '/cart',
        '/checkout/:path*', '/thank-you-page/:path*', '/book-online', '/service-page/:path*', '/booking-calendar/:path*', '/booking-form/:path*',
        '/nulifetv', '/nulife-monthly-tv', '/nulifetv-f-a-q', '/the-body-collection', '/28-day-upload', '/60-day-upload', '/28-day-uploads',
        '/ebooks', '/post/:path*', '/meal-sheet', '/privacy-policy', '/website-terms-conditions', '/_files/:path*', '/challenge-page/:path*',
-       '/pricing-plans/:path*', '/plans-pricing', '/event-details/:slug/form', '/event-info/:path*']
+       '/pricing-plans/:path*', '/event-details/:slug/form', '/event-info/:path*']
 
 # Retired / duplicate pages -> closest live page (one hop)
 RETIRE = {
@@ -29,6 +29,8 @@ RETIRE = {
     '/nulife-covid-19': '/faq', '/instagram': '/', '/app-download': '/join-nulife', '/cruisedetails': '/special-events',
     '/fundraiser-details': '/special-events', '/step-101-challenge': '/challenges', '/inquiry-services-page': '/contact-us',
     '/events-calendar': '/special-events', '/nulife-fit-gear': '/shop', '/event-details/:slug': '/special-events',
+    # 404 on Wix's members address after launch (19 Dec 2026), so sent to working pages instead
+    '/cart-page': MEMBERS + '/cart', '/plans-pricing': '/membership-options',
 }
 # The 39 redirects set up in Wix today (old -> final destination, as Wix resolves them)
 WIX_EXISTING = {
