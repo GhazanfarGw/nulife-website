@@ -1,0 +1,68 @@
+User-agent: *
+# Content-Signal tells AI systems how they may use this site's content. To change it, go to SEO & GEO > Robots.txt Editor
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: *?lightbox=
+# Pages rebuilt on www.nulifefitnesscamp.com (SiteSwitch, Dec 2026): keep the old Wix copies out of search
+Disallow: /$
+Disallow: /about-us$
+Disallow: /contact-us$
+Disallow: /faq$
+Disallow: /membership-options$
+Disallow: /schedules$
+Disallow: /fitness-classes-cleveland$
+Disallow: /bootcamp-classes-cleveland$
+Disallow: /indoor-cycling-cleveland$
+Disallow: /strength-training-cleveland$
+Disallow: /24-hour-gym-cleveland$
+Disallow: /online-fitness-classes$
+Disallow: /challenges$
+Disallow: /28-day-transformation-challenge$
+Disallow: /60-day-transformation-challenge$
+Disallow: /burn-zone$
+Disallow: /3d-body-scan$
+Disallow: /join-nulife$
+Disallow: /personal-training$
+Disallow: /free-day-pass$
+Disallow: /gym-rules$
+Disallow: /special-events$
+Disallow: /shop$
+Disallow: /blog$
+Disallow: /old-join-nulife$
+Disallow: /joinold$
+Disallow: /old-membership-options$
+Disallow: /old-home$
+Disallow: /old-28-day-challenge$
+Disallow: /247-gym-access$
+Disallow: /24-7-access$
+Disallow: /testing-code-for-class-calendar$
+Disallow: /reference-page$
+Disallow: /challenges-1$
+Disallow: /loyalty$
+Disallow: /nulife-covid-19$
+Disallow: /instagram$
+Disallow: /app-download$
+Disallow: /cruisedetails$
+Disallow: /fundraiser-details$
+Disallow: /step-101-challenge$
+Disallow: /inquiry-services-page$
+Disallow: /events-calendar$
+Disallow: /nulife-fit-gear$
+
+# Optimization for Google Ads Bot
+User-agent: AdsBot-Google-Mobile
+User-agent: AdsBot-Google
+Disallow: /_partials*
+Disallow: /pro-gallery-webapp/v1/galleries/*
+
+# Block PetalBot
+User-agent: PetalBot
+Disallow: /
+
+# Crawl delay for overly enthusiastic bots
+User-agent: dotbot
+Crawl-delay: 10
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+Sitemap: https://members.nulifefitnesscamp.com/sitemap.xml
