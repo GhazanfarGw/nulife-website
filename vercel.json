@@ -340,7 +340,7 @@
     },
     {
       "source": "/cart-page",
-      "destination": "https://members.nulifefitnesscamp.com/cart-page",
+      "destination": "https://members.nulifefitnesscamp.com/cart",
       "statusCode": 301
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "source": "/plans-pricing",
-      "destination": "https://members.nulifefitnesscamp.com/plans-pricing",
+      "destination": "/membership-options",
       "statusCode": 301
     },
     {
