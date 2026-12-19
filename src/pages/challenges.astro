@@ -3,6 +3,10 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Cta from '../components/Cta.astro';
 import MemberNote from '../components/MemberNote.astro';
+import Challenges2027 from '../components/Challenges2027.astro';
+import c27 from '../data/challenges2027.json';
+const T = c27.types as Record<string, any>;
+const f = (d: string, y = false) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', ...(y ? { year: 'numeric' } : {}), timeZone: 'UTC' });
 import { reader, list, pageSeo, wix } from '../lib/content';
 const s = await pageSeo('challenges');
 const site = (await reader.singletons.site.read())!;
@@ -12,8 +16,20 @@ const ch = await list('challenges');
  <PageHero image="/img/ch-team.webp" crumb="Fitness challenges" title="Real results in weeks, not months" text="Kickstart your transformation with a structured 28-day or 60-day program. Work out in the gym or at home.">
   <div class="nl-btns"><a class="nl-pill pu" href="/28-day-transformation-challenge">28 Day Challenge <i>→</i></a><a class="nl-pill" href="/60-day-transformation-challenge">60 Day Challenge <i>→</i></a><a class="nl-pill" href={wix('{wix}/28-day-upload')}>Upload your photos <i>→</i></a></div>
  </PageHero>
- <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Challenges</p><h2 class="nl-h2 nlr">Current & recent challenges</h2>
-  <div style="margin:22px 0 8px"><MemberNote href="/membership-options" /></div>
+ <Challenges2027 />
+ <section class="nl-sec cr" id="calendar"><div class="nl-wrap"><p class="nl-kick">Two challenges</p><h2 class="nl-h2 nlr">28 days or 60 days</h2>
+  <div class="nl-facts27">{['28', '60'].map((k) => (
+   <div><span class="nl-kick" style="margin:0">{T[k].label}</span><p style="font-size:56px;font-weight:600;letter-spacing:-.04em;line-height:1;margin:8px 0">{k}<small style="font-size:16px;margin-left:6px">days</small></p><p style="color:#5d5858;font-size:15px">{T[k].text}</p>
+    <dl><div><dt>Fee</dt><dd>{T[k].feeLong}</dd></div><div><dt>Membership</dt><dd>Active NuLife membership required</dd></div><div><dt>Workouts</dt><dd>{T[k].workouts}</dd></div><div><dt>Weigh-in</dt><dd>{T[k].weighIn}</dd></div><div><dt>{k === '60' ? 'Winners get' : 'Winner gets'}</dt><dd>{T[k].prize}</dd></div></dl>
+    <a class="nl-pill pu" style="margin-top:18px" href={T[k].page}>{k} day challenge <i>→</i></a></div>))}</div>
+  <h2 class="nl-h2 nlr" style="margin-top:70px">2027 challenge calendar</h2>
+  <p style="color:#5d5858;margin-top:8px">You can be in one challenge at a time. When two start dates are open, choose the one that fits your schedule.</p>
+  <table class="nl-cal27"><thead><tr><th>Challenge</th><th>Dates</th><th>How you take part</th><th>Fee</th></tr></thead><tbody>
+   {c27.calendar.map((c) => <tr data-end={c[2]}><td><a href={T[c[0]].page}><b>{c[4]}</b></a></td><td>{f(c[1])} – {f(c[2], true)}</td><td>{c[3] === 'virtual' ? <span class="tg">Virtual only</span> : <><span class="tg">In person</span><span class="tg">Virtual</span></>}</td><td>{T[c[0]].fee} + membership</td></tr>)}
+  </tbody></table>
+  <script is:inline>(function(){var n=new Date();document.querySelectorAll('.nl-cal27 tr[data-end]').forEach(function(r){if(new Date(r.getAttribute('data-end')+'T23:59:59')<n)r.classList.add('past')})})();</script>
+ </div></section>
+ <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Challenges</p><h2 class="nl-h2 nlr">Recent challenges</h2>
   <div class="nl-cards3">{ch.map((c) => (
    <div class={`nl-cbx nlr ${c.entry.status === 'open' ? 'lav' : 'cr'}`}>
     {c.entry.image && <img src={c.entry.image} alt={c.entry.title} loading="lazy">}

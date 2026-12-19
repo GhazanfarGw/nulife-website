@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Pricing from '../components/Pricing.astro';
+import Challenges2027 from '../components/Challenges2027.astro';
 import { reader, list, pageSeo, wix, srcset } from '../lib/content';
 
 const site = (await reader.singletons.site.read())!;
@@ -29,6 +30,7 @@ const lastWords = (h.heroLines[last] || '').split(' ');
   {h.badge.show && <div class="nl-badge"><span class="nl-stars">★★★★★</span><b>{h.badge.rating}</b><small>{h.badge.text}</small></div>}
 </section>
 
+<Challenges2027 />
 <section class="nl-intro">
   <div class="nl-wrap">
     <p class="nl-words" data-words>{h.intro}</p>

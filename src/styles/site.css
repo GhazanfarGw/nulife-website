@@ -344,3 +344,33 @@ main.home{background:var(--ink)}
  .nl-calm-types i{font-style:normal}
 }
 @media (max-width:767px){.nl-hidem{display:none}}
+/* New for 2027 challenges */
+.nl-ch27{background:var(--grad);color:#fff;padding:clamp(70px,9vw,120px) 0}
+.nl-ch27-tag{display:inline-block;background:#f5c518;color:#1a1717;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:6px 14px}
+.nl-ch27 h2{font-size:clamp(38px,5vw,70px);font-weight:600;letter-spacing:-.03em;line-height:1;margin:16px 0 12px}
+.nl-ch27-in{color:#d9cde6;max-width:560px;font-size:16px}
+.nl-ch27-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px;max-width:900px}
+.nl-ch27-c{background:#fff;color:var(--ink);border-radius:24px;padding:24px;display:grid;gap:6px;align-content:start;transition:transform .3s var(--ease)}
+.nl-ch27-c:hover{transform:translateY(-4px)}
+.nl-ch27-c .big{font-size:clamp(46px,5vw,70px);font-weight:600;letter-spacing:-.04em;line-height:.95}
+.nl-ch27-c .big small{font-size:.3em;letter-spacing:0;margin-left:6px}
+.nl-ch27-c p{font-size:14px;color:#5d5858;margin:0}.nl-ch27-c p b{color:var(--ink)}
+.nl-ch27-c .go{margin-top:10px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pu2)}
+.nl-ch27-nx{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;max-width:900px;margin-top:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:24px;padding:20px 24px}
+.nl-ch27-nx>div{display:grid;gap:2px}
+.nl-ch27-nx small{color:#d9cde6;font-size:13px}.nl-ch27-nx b{font-size:24px;font-weight:700}
+.nl-ch27-nx em{font-style:normal;font-size:28px;font-weight:700;color:#f5c518}
+.nl-ch27-mn{max-width:900px;margin-top:14px}
+@media (max-width:640px){.nl-ch27-cards{grid-template-columns:1fr 1fr;gap:10px}.nl-ch27-c{padding:18px}.nl-ch27-nx .nl-pill{width:100%;justify-content:space-between}}
+/* 2027 calendar */
+.nl-cal27{width:100%;border-collapse:collapse;margin-top:26px;font-size:15px}
+.nl-cal27 th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#6f6a6a;padding:10px 12px;border-bottom:2px solid #e6dfd5}
+.nl-cal27 td{padding:14px 12px;border-bottom:1px solid #e6dfd5}
+.nl-cal27 .tg{display:inline-block;font-size:11px;font-weight:700;border-radius:99px;padding:3px 10px;margin:2px 4px 2px 0;background:#f3ecfb;color:#5b1f8f}
+.nl-cal27 .past td{color:#a9a3a3}
+@media (max-width:640px){.nl-cal27 thead{display:none}.nl-cal27 tr{display:grid;padding:12px 0;border-bottom:1px solid #e6dfd5}.nl-cal27 td{border:0;padding:2px 0}}
+.nl-facts27{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px}
+.nl-facts27>div{background:#fff;border-radius:24px;padding:28px}
+.nl-facts27 dl{margin:14px 0 0;border-top:1px solid #e6dfd5}
+.nl-facts27 dl div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #e6dfd5;font-size:14px}
+.nl-facts27 dt{color:#6f6a6a}.nl-facts27 dd{margin:0;font-weight:600;text-align:right}

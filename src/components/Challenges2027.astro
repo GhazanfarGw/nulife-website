@@ -1,0 +1,43 @@
+---
+// "New for 2027" challenges block (homepage + challenges page). The next start date is worked out in the
+// visitor's browser from the calendar, so it moves on by itself as each challenge starts.
+import data from '../data/challenges2027.json';
+import MemberNote from './MemberNote.astro';
+const t = data.types as Record<string, any>;
+const first = data.calendar.find((c) => new Date(c[1] + 'T00:00:00') > new Date()) || data.calendar[0];
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
+---
+<section class="nl-ch27" aria-labelledby="ch27h">
+ <div class="nl-wrap">
+  <span class="nl-ch27-tag">🏆 New for 2027</span>
+  <h2 id="ch27h">NuLife Challenges</h2>
+  <p class="nl-ch27-in">{data.intro}</p>
+  <div class="nl-ch27-cards">
+   {['60', '28'].map((k) => (
+    <a class="nl-ch27-c" href={t[k].page}>
+     <div class="big">{k}<small>days</small></div>
+     <p><b>{t[k].fee}</b> · {t[k].freq}</p>
+     <p set:html={`Win ${t[k].cardPrize}`} />
+     <span class="go">Details →</span>
+    </a>))}
+  </div>
+  <div class="nl-ch27-nx" data-ch27={JSON.stringify(data.calendar)}>
+   <div><small>Next start · <span data-n="name">{first[4]}</span></small><b data-n="date">{fmt(first[1])}</b><span data-n="days"></span></div>
+   <a class="nl-pill" href={t[first[0]].page} data-n="link">Join a challenge <i>→</i></a>
+  </div>
+  <div class="nl-ch27-mn"><MemberNote href="/membership-options" /></div>
+ </div>
+</section>
+<script is:inline>
+ (function(){
+  var box = document.querySelector('[data-ch27]'); if (!box) return;
+  var cal = JSON.parse(box.getAttribute('data-ch27')), now = new Date(); now.setHours(0,0,0,0);
+  var next = null; for (var i = 0; i < cal.length; i++) { var s = new Date(cal[i][1] + 'T00:00:00'); if (s > now) { next = cal[i]; break; } }
+  if (!next) { box.style.display = 'none'; return; }
+  var s = new Date(next[1] + 'T00:00:00'), d = Math.round((s - now) / 864e5);
+  box.querySelector('[data-n="name"]').textContent = next[4];
+  box.querySelector('[data-n="date"]').textContent = s.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  box.querySelector('[data-n="days"]').innerHTML = '<em>' + d + '</em> ' + (d === 1 ? 'day to sign up' : 'days to sign up');
+  box.querySelector('[data-n="link"]').setAttribute('href', next[0] === '60' ? '/60-day-transformation-challenge' : '/28-day-transformation-challenge');
+ })();
+</script>
