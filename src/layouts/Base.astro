@@ -36,10 +36,16 @@ const GTM_ID = tag(import.meta.env.PUBLIC_GTM_ID, 'GTM-NMF5JR2');
 const PIXEL_ID = tag(import.meta.env.PUBLIC_META_PIXEL_ID, '1035596330176223');
 const trackingJs = (GA_ID || GTM_ID || PIXEL_ID) ? `(function(ga,gtm,px){
 if(!/(^|\\.)nulifefitnesscamp\\.com$/.test(location.hostname))return;
-window.dataLayer=window.dataLayer||[];
-if(ga){window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ga);var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+ga;document.head.appendChild(g);}
-if(gtm){dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtm.js?id='+gtm;document.head.appendChild(t);}
-if(px){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',px);fbq('track','PageView');}
+window.dataLayer=window.dataLayer||[];var L=[];
+function add(src){L.push(src)}
+if(ga){window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',ga);add('https://www.googletagmanager.com/gtag/js?id='+ga);}
+if(gtm){dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});add('https://www.googletagmanager.com/gtm.js?id='+gtm);}
+if(px){var n=window.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!window._fbq)window._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];fbq('init',px);fbq('track','PageView');add('https://connect.facebook.net/en_US/fbevents.js');}
+/* Page views are queued straight away; the tracking scripts load on the first scroll, tap or key press, or after 4 s, so they don't slow the first view. */
+var done=false,ev=['scroll','pointerdown','keydown','touchstart'];
+function go(){if(done)return;done=true;ev.forEach(function(e){removeEventListener(e,go,{passive:true})});L.forEach(function(u){var t=document.createElement('script');t.async=true;t.src=u;document.head.appendChild(t)})}
+ev.forEach(function(e){addEventListener(e,go,{passive:true})});
+addEventListener('load',function(){setTimeout(go,4000)});
 })(${JSON.stringify(GA_ID)},${JSON.stringify(GTM_ID)},${JSON.stringify(PIXEL_ID)});` : '';
 ---
 <!doctype html>
