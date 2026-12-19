@@ -1,16 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
-import { reader, pageSeo } from '../lib/content';
+import { reader, pageSeo, list } from '../lib/content';
 const s = await pageSeo('schedules');
 const sc = (await reader.singletons.schedule.read())!;
+const progs = await list('programs');
 ---
 <Base title={s.title} description={s.description} jsonld={s.jsonld} nav="schedule">
  <PageHero image="/img/nucamp-home.webp" crumb="Class schedule" title="Book your class" text={sc.intro} />
  <section class="nl-sec"><div class="nl-wrap">
-  <div class="nl-chead" style="margin-bottom:0"><div><p class="nl-kick">Live schedule</p><h2 class="nl-h2">This week's classes</h2></div><a class="nl-pill dk" href={sc.bookUrl} target="_blank" rel="noopener">Book online <i>→</i></a></div>
-  <iframe id="gmiframe" class="nl-cal gmiframe" src={sc.calendarUrl} title="NuLife class calendar"></iframe>
-  <script is:inline src="https://nulifefitness.gymmasteronline.com/portal/static/js/hostpage.js"></script>
+  <div class="nl-chead" style="margin-bottom:0"><div><p class="nl-kick">Live schedule</p><h2 class="nl-h2">This week's classes</h2></div><a class="nl-pill dk nl-hidem" href={sc.bookUrl} target="_blank" rel="noopener">Book online <i>→</i></a></div>
+  <div class="nl-calwrap"><iframe id="gmiframe" class="nl-cal gmiframe" data-src={sc.calendarUrl} title="NuLife class calendar"></iframe></div>
+  <div class="nl-calm">
+   <p class="nl-calm-t">See this week's classes</p>
+   <p>Open the live schedule to see every class this week, day by day, and book your spot.</p>
+   <a class="nl-pill pu" href={sc.calendarUrl} target="_blank" rel="noopener">View this week's schedule <i>→</i></a>
+   <a class="nl-pill dk" href={sc.bookUrl} target="_blank" rel="noopener">Sign in &amp; book <i>→</i></a>
+   <div class="nl-calm-types"><p class="nl-calm-k">Class types</p>{progs.map((o) => <a href={`/${o.slug}`}>{o.entry.title} <i>→</i></a>)}</div>
+  </div>
+  <script is:inline>
+   (function(){
+    // GymMaster's calendar can't be shown inside a page on phones (it sends visitors to its own site),
+    // so the embedded calendar is only loaded on larger screens. Phones get the panel above instead.
+    if (!window.matchMedia('(min-width: 768px)').matches) return;
+    var f = document.getElementById('gmiframe'); f.src = f.getAttribute('data-src');
+    var sc = document.createElement('script'); sc.src = 'https://nulifefitness.gymmasteronline.com/portal/static/js/hostpage.js'; document.body.appendChild(sc);
+   })();
+  </script>
   <p style="margin-top:16px;color:#6f6a6a;font-size:14px">Classes and times change week to week. Booking opens in the NuLife member portal. <a href="/free-day-pass" style="text-decoration:underline">New here? Get a free day pass.</a></p>
  </div></section>
 </Base>

@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Cta from '../components/Cta.astro';
+import MemberNote from '../components/MemberNote.astro';
 import { reader, list, pageSeo, wix } from '../lib/content';
 const s = await pageSeo('challenges');
 const site = (await reader.singletons.site.read())!;
@@ -12,6 +13,7 @@ const ch = await list('challenges');
   <div class="nl-btns"><a class="nl-pill pu" href="/28-day-transformation-challenge">28 Day Challenge <i>→</i></a><a class="nl-pill" href="/60-day-transformation-challenge">60 Day Challenge <i>→</i></a><a class="nl-pill" href={wix('{wix}/28-day-upload')}>Upload your photos <i>→</i></a></div>
  </PageHero>
  <section class="nl-sec"><div class="nl-wrap"><p class="nl-kick">Challenges</p><h2 class="nl-h2 nlr">Current & recent challenges</h2>
+  <div style="margin:22px 0 8px"><MemberNote href="/membership-options" /></div>
   <div class="nl-cards3">{ch.map((c) => (
    <div class={`nl-cbx nlr ${c.entry.status === 'open' ? 'lav' : 'cr'}`}>
     {c.entry.image && <img src={c.entry.image} alt={c.entry.title} loading="lazy">}

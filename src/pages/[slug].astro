@@ -3,6 +3,8 @@
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Cta from '../components/Cta.astro';
+import Pricing from '../components/Pricing.astro';
+import MemberNote from '../components/MemberNote.astro';
 import { reader, list, wix, isExternal, renderMarkdoc } from '../lib/content';
 
 export async function getStaticPaths() {
@@ -22,6 +24,7 @@ if (kind === 'program') {
   html = await renderMarkdoc(pg.content);
 }
 const s = (p || pg).seo;
+const isChallenge = kind === 'page' && slug.endsWith('-challenge');
 ---
 {p && (
 <Base title={s.title || `${p.title} | NuLife Fitness Camp`} description={s.description} jsonld={s.jsonld} nav="programs" image={p.cardImage}>
@@ -56,7 +59,9 @@ const s = (p || pg).seo;
   <PageHero image={pg.heroImage || undefined} crumb={pg.crumb} title={pg.title} text={pg.intro}>
     {pg.buttons.length > 0 && <div class="nl-btns">{pg.buttons.map((b: any, i: number) => <a class={`nl-pill${i ? '' : ' pu'}`} href={wix(b.url)} {...ext(b.url)}>{b.label} <i>→</i></a>)}</div>}
   </PageHero>
+  {isChallenge && <section class="nl-sec" style="padding-bottom:0"><div class="nl-wrap"><MemberNote /></div></section>}
   <section class="nl-sec"><div class="nl-wrap nl-prose" set:html={html} /></section>
+  {isChallenge && <section id="membership" style="padding:18px 0;background:#fff" aria-label="Membership options"><Pricing /></section>}
   {pg.showCta && <section class="nl-sec" style="padding-top:0"><div class="nl-wrap"><Cta /></div></section>}
 </Base>
 )}

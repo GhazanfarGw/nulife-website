@@ -1,0 +1,11 @@
+---
+// Shown on challenge pages: the challenge fee is on top of a NuLife membership.
+const { href = '#membership' } = Astro.props as { href?: string };
+---
+<div class="nl-memnote" role="note">
+  <div>
+    <p class="nl-memnote-t">Membership required</p>
+    <p>Challenges are open to NuLife members. The challenge fee is paid in addition to an active NuLife membership. Not a member yet? Pick a membership first, then register for your challenge.</p>
+  </div>
+  <a class="nl-pill pu" href={href}>See membership options <i>→</i></a>
+</div>
