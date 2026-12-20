@@ -16,7 +16,7 @@ const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US'
    {['60', '28'].map((k) => (
     <a class="nl-ch27-c" href={t[k].page}>
      <div class="big">{k}<small>days</small></div>
-     <p><b>{t[k].fee}</b> · {t[k].freq}</p>
+     <p><b>{t[k].fee}</b> + membership · {t[k].freq}</p>
      <p set:html={`Win ${t[k].cardPrize}`} />
      <span class="go">Details →</span>
     </a>))}
