@@ -374,3 +374,9 @@ main.home{background:var(--ink)}
 .nl-facts27 dl{margin:14px 0 0;border-top:1px solid #e6dfd5}
 .nl-facts27 dl div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #e6dfd5;font-size:14px}
 .nl-facts27 dt{color:#6f6a6a}.nl-facts27 dd{margin:0;font-weight:600;text-align:right}
+.nl-reg{font-weight:700;color:#5b1f8f;white-space:nowrap}
+.nl-soon{font-size:13px;color:#8a8484;white-space:nowrap}
+.nl-su{margin-top:22px;border-top:1px solid #e6dfd5}
+.nl-su-r{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #e6dfd5}
+.nl-su-r b{display:block;font-size:17px}.nl-su-r span{color:#6f6a6a;font-size:14px}
+@media (max-width:640px){.nl-su-r{flex-direction:column;align-items:flex-start}.nl-su-r .nl-pill{width:100%;justify-content:space-between}}
