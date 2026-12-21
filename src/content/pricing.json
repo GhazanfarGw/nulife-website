@@ -50,6 +50,19 @@
           "ctaUrl": "/contact-us"
         },
         {
+          "name": "Sauna Membership",
+          "price": "$30",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Infrared sauna access",
+            "Locker rooms & showers"
+          ],
+          "note": "Billed monthly",
+          "ctaLabel": "Get sauna access",
+          "ctaUrl": "/contact-us"
+        },
+        {
           "name": "Single Class",
           "price": "$10",
           "unit": "/class",
