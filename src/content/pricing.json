@@ -23,7 +23,7 @@
         },
         {
           "name": "Unlimited Pay-as-you-go",
-          "price": "$89",
+          "price": "$79",
           "unit": "/mo",
           "badge": "",
           "features": [
@@ -72,6 +72,7 @@
           "name": "Unlimited Cycling",
           "price": "$70",
           "unit": "/mo",
+          "memberPrice": "$39",
           "badge": "",
           "features": [
             "Unlimited Hip Hop Cycling classes",
@@ -86,6 +87,7 @@
           "name": "Single Ride",
           "price": "$15",
           "unit": "/ride",
+          "memberPrice": "$10",
           "badge": "",
           "features": [
             "One Hip Hop Cycling class",

@@ -11,7 +11,7 @@ const pr = (await reader.singletons.pricing.read())!;
         {t.plans.map((p) => (
           <div class={`nl-plan${p.badge ? '' : ' out'}`}>
             <header><h3>{p.name}</h3>{p.badge && <span class="nl-tag">{p.badge}</span>}</header>
-            <div class="nl-amt">{p.price} <small>{p.unit}</small></div>
+            <div class={`nl-amt${p.memberPrice ? ' has-mem' : ''}`}>{p.price} <small>{p.unit}</small>{p.memberPrice && <span class="nl-mem">NuLife members: <b>{p.memberPrice}</b>{p.unit}</span>}</div>
             <ul>{p.features.map((f) => <li>{f}</li>)}</ul>
             <a class="nl-pill" href={wix(p.ctaUrl)} {...(isExternal(p.ctaUrl) ? { rel: 'noopener' } : {})}>{p.ctaLabel} <i>→</i></a>
             {p.note && <em>{p.note}</em>}

@@ -380,3 +380,6 @@ main.home{background:var(--ink)}
 .nl-su-r{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid #e6dfd5}
 .nl-su-r b{display:block;font-size:17px}.nl-su-r span{color:#6f6a6a;font-size:14px}
 @media (max-width:640px){.nl-su-r{flex-direction:column;align-items:flex-start}.nl-su-r .nl-pill{width:100%;justify-content:space-between}}
+
+.nl-amt .nl-mem{display:block;font-size:14px;font-weight:500;letter-spacing:0;color:var(--mut);margin-top:8px}
+.nl-amt .nl-mem b{color:#fff;font-weight:700;font-size:17px}

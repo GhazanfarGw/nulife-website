@@ -108,6 +108,7 @@ export default config({
                 name: fields.text({ label: 'Plan name' }),
                 price: fields.text({ label: 'Price', description: 'e.g. $70' }),
                 unit: fields.text({ label: 'Unit', description: 'e.g. /mo' }),
+                memberPrice: fields.text({ label: 'Member price (optional)', description: 'e.g. $39 — shown as "NuLife members: $39/mo"' }),
                 badge: fields.text({ label: 'Badge (optional)' }),
                 features: fields.array(fields.text({ label: 'Feature' }), { label: 'Features', itemLabel: (p) => p.value }),
                 note: fields.text({ label: 'Small print' }),
