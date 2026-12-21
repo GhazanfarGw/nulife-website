@@ -36,6 +36,33 @@
           "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/membership/1a6809c911d50b2ed13e2be362a80aa3"
         },
         {
+          "name": "24 Hour Gym Access",
+          "price": "$24.99",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Train anytime, day or night",
+            "Full use of equipment and training space",
+            "Follow your own routine or add classes"
+          ],
+          "note": "For 24/7 gym members",
+          "ctaLabel": "Get 24/7 access",
+          "ctaUrl": "/contact-us"
+        },
+        {
+          "name": "Sauna Membership",
+          "price": "$30",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Infrared sauna access",
+            "Locker rooms & showers"
+          ],
+          "note": "Billed monthly",
+          "ctaLabel": "Get sauna access",
+          "ctaUrl": "/contact-us"
+        },
+        {
           "name": "Single Class",
           "price": "$10",
           "unit": "/class",
