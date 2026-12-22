@@ -43,5 +43,7 @@
   ["28", "2027-11-29", "2027-12-26", "both", "December 28 Day", "28-day-challenge-december-2027"]
  ],
  "bookingBase": "https://members.nulifefitnesscamp.com/service-page/",
- "payUrl": { "60": "https://form.jotform.com/222346839066159" }
+ "payUrl": { "60": "https://form.jotform.com/222346839066159" },
+ "payField": "challengeStart",
+ "payRound": {"60-day-challenge-january-2027-group-1": "January Group 1 (Jan 4 - Mar 7, 2027)", "60-day-challenge-january-2027-group-2": "January Group 2 (Jan 18 - Mar 21, 2027)", "60-day-challenge-september-2027-group-1": "September Group 1 (Sep 6 - Nov 7, 2027)", "60-day-challenge-september-2027-group-2": "September Group 2 (Sep 20 - Nov 21, 2027)"}
 }

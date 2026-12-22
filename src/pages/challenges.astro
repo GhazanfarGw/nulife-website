@@ -5,6 +5,7 @@ import Cta from '../components/Cta.astro';
 import MemberNote from '../components/MemberNote.astro';
 import Challenges2027 from '../components/Challenges2027.astro';
 import c27 from '../data/challenges2027.json';
+import { payLink } from '../lib/payLink';
 const T = c27.types as Record<string, any>;
 const f = (d: string, y = false) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', ...(y ? { year: 'numeric' } : {}), timeZone: 'UTC' });
 import { reader, list, pageSeo, wix } from '../lib/content';
@@ -25,7 +26,7 @@ const ch = await list('challenges');
   <h2 class="nl-h2 nlr" style="margin-top:70px">2027 challenge calendar</h2>
   <p style="color:#5d5858;margin-top:8px">You can be in one challenge at a time. When two start dates are open, choose the one that fits your schedule.</p>
   <table class="nl-cal27"><thead><tr><th>Challenge</th><th>Dates</th><th>How you take part</th><th>Fee</th><th>Sign up</th></tr></thead><tbody>
-   {c27.calendar.map((c) => <tr data-end={c[2]}><td><a href={T[c[0]].page}><b>{c[4]}</b></a></td><td>{f(c[1])} – {f(c[2], true)}</td><td>{c[3] === 'virtual' ? <span class="tg">Virtual only</span> : <><span class="tg">In person</span><span class="tg">Virtual</span></>}</td><td>{T[c[0]].fee} + membership</td><td>{c[5] ? <a class="nl-reg" href={(c27 as any).payUrl?.[c[0]] || (c27 as any).bookingBase + c[5]}>Register &amp; pay →</a> : <span class="nl-soon">Opens soon</span>}</td></tr>)}
+   {c27.calendar.map((c) => <tr data-end={c[2]}><td><a href={T[c[0]].page}><b>{c[4]}</b></a></td><td>{f(c[1])} – {f(c[2], true)}</td><td>{c[3] === 'virtual' ? <span class="tg">Virtual only</span> : <><span class="tg">In person</span><span class="tg">Virtual</span></>}</td><td>{T[c[0]].fee} + membership</td><td>{c[5] ? <a class="nl-reg" href={payLink(c)}>Register &amp; pay →</a> : <span class="nl-soon">Opens soon</span>}</td></tr>)}
   </tbody></table>
   <script is:inline>(function(){var n=new Date();document.querySelectorAll('.nl-cal27 tr[data-end]').forEach(function(r){if(new Date(r.getAttribute('data-end')+'T23:59:59')<n)r.classList.add('past')})})();</script>
  </div></section>

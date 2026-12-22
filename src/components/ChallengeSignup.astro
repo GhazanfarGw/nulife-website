@@ -2,6 +2,7 @@
 // Sign-up list on a challenge page: every upcoming 2027 round of this challenge, each with its own
 // Wix booking page, so the fee is paid (and recorded) against that exact round.
 import data from '../data/challenges2027.json';
+import { payLink } from '../lib/payLink';
 const { kind } = Astro.props as { kind: '60' | '28' };
 const t = (data.types as any)[kind];
 const rows = data.calendar.filter((c) => c[0] === kind);
@@ -15,7 +16,7 @@ const f = (d: string, y = false) => new Date(d + 'T12:00:00Z').toLocaleDateStrin
   {rows.map((c) => (
    <div class="nl-su-r" data-end={c[2]}>
     <div><b>{c[4]}</b><span>{f(c[1])} – {f(c[2], true)} · {c[3] === 'virtual' ? 'Virtual only' : 'In person or virtual'}</span></div>
-    {c[5] ? <a class="nl-pill pu" href={(data as any).payUrl?.[c[0]] || (data as any).bookingBase + c[5]}>Register &amp; pay {t.fee} <i>→</i></a> : <span class="nl-soon">Sign-up opens soon</span>}
+    {c[5] ? <a class="nl-pill pu" href={payLink(c)}>Register &amp; pay {t.fee} <i>→</i></a> : <span class="nl-soon">Sign-up opens soon</span>}
    </div>))}
  </div>
  <script is:inline>(function(){var n=new Date();document.querySelectorAll('.nl-su-r[data-end]').forEach(function(r){if(new Date(r.getAttribute('data-end')+'T23:59:59')<n)r.style.display='none'})})();</script>
