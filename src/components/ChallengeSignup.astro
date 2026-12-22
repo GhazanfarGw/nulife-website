@@ -10,12 +10,12 @@ const f = (d: string, y = false) => new Date(d + 'T12:00:00Z').toLocaleDateStrin
 <section class="nl-sec" id="signup" style="padding-bottom:0"><div class="nl-wrap">
  <p class="nl-kick">Sign up for 2027</p>
  <h2 class="nl-h2">Choose your start date</h2>
- <p style="color:#5d5858;margin-top:8px">Each date has its own sign-up and payment, so your {t.fee} fee is recorded against the challenge you join. An active NuLife membership is required.</p>
+ {kind === '60' ? <p style="color:#5d5858;margin-top:8px">Pick your start date and pay the challenge fee online: $60 in full, or $30 now and $30 within 30 days. An active NuLife membership is required.</p> : <p style="color:#5d5858;margin-top:8px">Each date has its own sign-up and payment, so your {t.fee} fee is recorded against the challenge you join. An active NuLife membership is required.</p>}
  <div class="nl-su">
   {rows.map((c) => (
    <div class="nl-su-r" data-end={c[2]}>
     <div><b>{c[4]}</b><span>{f(c[1])} – {f(c[2], true)} · {c[3] === 'virtual' ? 'Virtual only' : 'In person or virtual'}</span></div>
-    {c[5] ? <a class="nl-pill pu" href={(data as any).bookingBase + c[5]}>Register &amp; pay {t.fee} <i>→</i></a> : <span class="nl-soon">Sign-up opens soon</span>}
+    {c[5] ? <a class="nl-pill pu" href={(data as any).payUrl?.[c[0]] || (data as any).bookingBase + c[5]}>Register &amp; pay {t.fee} <i>→</i></a> : <span class="nl-soon">Sign-up opens soon</span>}
    </div>))}
  </div>
  <script is:inline>(function(){var n=new Date();document.querySelectorAll('.nl-su-r[data-end]').forEach(function(r){if(new Date(r.getAttribute('data-end')+'T23:59:59')<n)r.style.display='none'})})();</script>

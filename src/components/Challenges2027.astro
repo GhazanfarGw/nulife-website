@@ -4,7 +4,7 @@
 import data from '../data/challenges2027.json';
 import MemberNote from './MemberNote.astro';
 const t = data.types as Record<string, any>;
-const B = (c: any[]) => (c[5] ? (data as any).bookingBase + c[5] : t[c[0]].page);
+const B = (c: any[]) => (c[5] ? ((data as any).payUrl?.[c[0]] || (data as any).bookingBase + c[5]) : t[c[0]].page);
 const first = data.calendar.find((c) => new Date(c[1] + 'T00:00:00') > new Date()) || data.calendar[0];
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
 ---
@@ -22,7 +22,7 @@ const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US'
      <span class="go">Details →</span>
     </a>))}
   </div>
-  <div class="nl-ch27-nx" data-ch27={JSON.stringify(data.calendar)} data-base={(data as any).bookingBase}>
+  <div class="nl-ch27-nx" data-ch27={JSON.stringify(data.calendar)} data-base={(data as any).bookingBase} data-pay={JSON.stringify((data as any).payUrl || {})}>
    <div><small>Next start · <span data-n="name">{first[4]}</span></small><b data-n="date">{fmt(first[1])}</b><span data-n="days"></span></div>
    <a class="nl-pill" href={B(first)} data-n="link">{first[5] ? 'Register & pay' : 'Join a challenge'} <i>→</i></a>
   </div>
@@ -40,7 +40,7 @@ const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US'
   box.querySelector('[data-n="date"]').textContent = s.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
   box.querySelector('[data-n="days"]').innerHTML = '<em>' + d + '</em> ' + (d === 1 ? 'day to sign up' : 'days to sign up');
   var a = box.querySelector('[data-n="link"]');
-  if (next[5]) { a.setAttribute('href', box.getAttribute('data-base') + next[5]); a.firstChild.textContent = 'Register & pay '; }
+  if (next[5]) { a.setAttribute('href', (JSON.parse(box.getAttribute('data-pay') || '{}')[next[0]]) || box.getAttribute('data-base') + next[5]); a.firstChild.textContent = 'Register & pay '; }
   else { a.setAttribute('href', next[0] === '60' ? '/60-day-transformation-challenge' : '/28-day-transformation-challenge'); a.firstChild.textContent = 'Join a challenge '; }
  })();
 </script>

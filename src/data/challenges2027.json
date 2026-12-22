@@ -5,7 +5,7 @@
    "label": "Full transformation",
    "page": "/60-day-transformation-challenge",
    "fee": "$60",
-   "feeLong": "$60, paid when you register",
+   "feeLong": "$60 in full, or $30 now and $30 within 30 days",
    "freq": "5× a week",
    "workouts": "5× a week minimum",
    "weighIn": "Every week, by Sunday",
@@ -42,5 +42,6 @@
   ["28", "2027-11-01", "2027-11-28", "virtual", "November 28 Day", "28-day-challenge-november-2027-virtual"],
   ["28", "2027-11-29", "2027-12-26", "both", "December 28 Day", "28-day-challenge-december-2027"]
  ],
- "bookingBase": "https://members.nulifefitnesscamp.com/service-page/"
+ "bookingBase": "https://members.nulifefitnesscamp.com/service-page/",
+ "payUrl": { "60": "https://form.jotform.com/222346839066159" }
 }
