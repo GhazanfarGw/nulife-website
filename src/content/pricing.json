@@ -62,6 +62,36 @@
           "note": "New members only",
           "ctaLabel": "Get my free pass",
           "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/signup/details/22a568d5bbafd4c02668d4231ea0f4c4"
+        },
+        {
+          "name": "24/7 Gym Access",
+          "price": "$24.99",
+          "unit": "/mo",
+          "badge": "New",
+          "features": [
+            "Secure 24/7 key fob entry",
+            "Strength equipment & free weights",
+            "Cardio equipment, rowers & battle ropes",
+            "Infrared sauna",
+            "Showers & lockers"
+          ],
+          "note": "Intro rate for the first 3 months, then $29.99/mo · gym only, no classes",
+          "ctaLabel": "Get 24/7 access",
+          "ctaUrl": "https://nulifefitness.gymmasteronline.com/portal/signup/details/03054eb3cbee25c96b416df85af64cff"
+        },
+        {
+          "name": "Sauna Membership",
+          "price": "$30",
+          "unit": "/mo",
+          "badge": "",
+          "features": [
+            "Infrared sauna access",
+            "Recover and relax after training",
+            "Monthly membership"
+          ],
+          "note": "Ask the front desk or contact us to join",
+          "ctaLabel": "Ask about sauna",
+          "ctaUrl": "/contact-us"
         }
       ]
     },
